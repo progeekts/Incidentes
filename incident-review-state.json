@@ -44,8 +44,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-11-27T09:43:44+01:00",
-      "nextCheck": "2026-11-28T09:43:44+01:00",
+      "lastChecked": "2026-11-28T21:13:38+01:00",
+      "nextCheck": "2026-11-29T21:13:38+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -149,8 +149,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-11-27T09:43:44+01:00",
-      "nextCheck": "2026-11-28T09:43:44+01:00",
+      "lastChecked": "2026-11-28T21:13:38+01:00",
+      "nextCheck": "2026-11-29T21:13:38+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -218,8 +218,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-11-27T09:43:44+01:00",
-      "nextCheck": "2026-11-28T09:43:44+01:00",
+      "lastChecked": "2026-11-28T21:13:38+01:00",
+      "nextCheck": "2026-11-29T21:13:38+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -233,8 +233,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-11-27T09:43:44+01:00",
-      "nextCheck": "2026-11-28T09:43:44+01:00",
+      "lastChecked": "2026-11-28T21:13:38+01:00",
+      "nextCheck": "2026-11-29T21:13:38+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -451,8 +451,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-11-27T09:43:44+01:00",
-      "nextCheck": "2026-11-28T09:43:44+01:00",
+      "lastChecked": "2026-11-28T21:13:38+01:00",
+      "nextCheck": "2026-11-29T21:13:38+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -468,8 +468,8 @@
       ]
     }
   },
-  "lastRun": "2026-11-28T08:58:00+01:00",
-  "lastRunCount": 10,
+  "lastRun": "2026-11-28T21:13:38+01:00",
+  "lastRunCount": 5,
   "pendingCount": 11,
   "policy": {
     "editorialChangesAutomatic": false,
