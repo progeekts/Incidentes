@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-11-30T09:34:55+01:00",
+  "lastReview": "2026-12-01T03:23:19+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
@@ -102,6 +102,22 @@
       "summary": "Chantajes de sextorsión a través de correos electrónicos Mar, 10/03/2026 - 09:35 Aviso Recursos Afectados Cualquier usuario que haya recibido un correo electrónico y haya seguido las instrucciones que indica el ciberdelincuente en el correo. Descripción Se ha detectado una campaña masiva de correos electrónicos de sextorsión que amenaza con difundir supuestos vídeos íntimos a los contactos del destinatario. Los estafadores exigen pagos en Bitcoin"
     },
     {
+      "id": "95e7f7abf35cb478fe52",
+      "source": "INCIBE-CERT",
+      "title": "Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/verificacion-incorrecta-de-la-firma-criptografica-en-mendix-oidc-provider-de",
+      "published": "Mon, 30 Nov 2026 08:14:58 +0000",
+      "summary": "Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens Lun, 30/11/2026 - 09:14 Aviso SCI Recursos Afectados Mendix OIDC Provider compatible con Mendix 9, en versiones anteriores a 4.3.0. Mendix OIDC Provider compatible con Mendix 10 o Mendix 11, en versiones anteriores a 6.0.0. Descripción Siemens ha publicado 1 vulnerabilidad de severidad crítica en Mendix OIDC Provider. Un atacante remoto sin autenticar que obtuvie"
+    },
+    {
+      "id": "e009c1cac576f69956ff",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-la-familia-matrix-de-bosch",
+      "published": "Mon, 30 Nov 2026 08:14:56 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch Lun, 30/11/2026 - 09:14 Aviso SCI Recursos Afectados Bosch MATRIX Software 2000 EMA. Bosch MATRIX Software 3000. Bosch MATRIX Software 5000. Bosch MATRIX Zeitwirtschaft für 50 MA. Bosch MATRIX Zeitwirtschaft für 100 MA. Para los fallos de certificados, están afectadas las versiones anteriores a 4.6, la rama 4.6 anterior a 4.6.8 y la rama 4.7 anterior a 4.7.5. Para Java4Shell, e"
+    },
+    {
       "id": "ac86d89b2032c83573ac",
       "source": "INCIBE-CERT",
       "title": "Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss",
@@ -164,22 +180,6 @@
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-mosquitto-de-eclipse-foundation",
       "published": "Thu, 19 Nov 2026 09:19:47 +0000",
       "summary": "Múltiples vulnerabilidades en Mosquitto de Eclipse Foundation Jue, 19/11/2026 - 10:19 Aviso SCI Recursos Afectados Mosquitto 2.1.0 a 2.1.2. El fallo crítico requiere un servidor MQTT con la implementación WebSocket integrada habilitada. Mosquitto 2.0.0 a 2.0.22 y, para la divulgación de memoria, también 1.5 a 1.6.13. El alcance varía según el fallo. Descripción Eclipse Mosquitto ha publicado 7 vulnerabilidades, 1 de severidad crítica, 1 alta, 3 m"
-    },
-    {
-      "id": "09c7f2906d932359dbcb",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en IndustrialPI 4 de Pilz",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-industrialpi-4-de-pilz",
-      "published": "Wed, 18 Nov 2026 08:58:36 +0000",
-      "summary": "Múltiples vulnerabilidades en IndustrialPI 4 de Pilz Mié, 18/11/2026 - 09:58 Aviso SCI Recursos Afectados IndustrialPI 4 con el paquete libapache2-mod-php8.2 en una versión anterior a 8.2.35-1 y alguna de las siguientes imágenes de IndustrialPI OS: 10.06.2025 23.06.2025 25.12.2025 15.06.2026 Descripción Pilz, en coordinación con CERT@VDE, ha publicado 2 vulnerabilidades, 1 de severidad crítica y 1 alta, en el intérprete PHP que utiliza la interfa"
-    },
-    {
-      "id": "c50dc7f9e12607eca291",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de Phoenix Contact",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-phoenix-10",
-      "published": "Wed, 18 Nov 2026 08:58:35 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de Phoenix Contact Mié, 18/11/2026 - 09:58 Aviso SCI Recursos Afectados Las versiones indicadas corresponden al firmware del equipo. Los siguientes modelos están afectados por PHP2Shell y BlastRADIUS, salvo los 4 identificados al final como afectados únicamente por BlastRADIUS. FL NAT y FL SWITCH con versiones anteriores a 3.60: FL NAT: 2008, 2208 y 2304-2GC-2SFP. FL SWITCH 20xx y 21xx: 2005, 2008, 2008F, 2"
     },
     {
       "id": "b82fa404dbc62b4dc34e",
@@ -260,6 +260,22 @@
       "url": "https://cert.europa.eu/publications/security-advisories/2026-013/",
       "published": "Tue, 22 Sep 2026 18:52:36 CEST",
       "summary": "On 22 September 2026, F5 published an advisory addressing a critical vulnerability affecting its BIG-IP APM product. The vendor confirmed active exploitation in the wild. CERT-EU recommends taking appropriate actions as soon as possible."
+    },
+    {
+      "id": "1a4a41cfd9dea6d0b71b",
+      "source": "CISA",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "published": "Mon, 30 Nov 26 12:00:00 +0000",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the fe"
+    },
+    {
+      "id": "0b0740aaeb421a037419",
+      "source": "CISA",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "published": "Mon, 30 Nov 26 12:00:00 +0000",
+      "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities. As of November 2026, CISA has observed and resp"
     },
     {
       "id": "a939823268298b2351a6",
@@ -484,22 +500,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/10/13/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "published": "Tue, 13 Oct 26 12:00:00 +0000",
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-96951 Microsoft Windows Command Injection Vulnerability CVE-2026-104935 Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp; Binding Operatio"
-    },
-    {
-      "id": "5439bcbc2ee60006abf8",
-      "source": "CISA",
-      "title": "CISA Urges Patching Newly Exploited Vulnerabilities in Ivanti Connect Secure",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/10/13/cisa-urges-patching-newly-exploited-vulnerabilities-ivanti-connect-secure",
-      "published": "Tue, 13 Oct 26 12:00:00 +0000",
-      "summary": "Update October 30, 2026 : CISA has updated this Alert to: (1) include CVE-2026-111357 and CVE-2026-118527 and reflect their addition to the Known Exploited Vulnerabilities (KEV) Catalog on October 30, 2026; and (2) update the affected Ivanti Connect Secure versions.&nbsp; CISA is aware of Ivanti’s disclosure of newly exploited vulnerabilities, CVE-2026-104935 , CVE-2026-111357 , and CVE-2026-118527 , affecting Ivanti Connect Secure versions 25.1."
-    },
-    {
-      "id": "f9b447af38c377a8babe",
-      "source": "CISA",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/10/04/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "published": "Sun, 04 Oct 26 12:00:00 +0000",
-      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-88779 Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing"
     }
   ]
 }
