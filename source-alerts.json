@@ -1,10 +1,10 @@
 {
-  "lastReview": "2026-12-01T03:23:19+01:00",
+  "lastReview": "2026-12-02T03:50:01+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "The read operation timed out"
     },
     "INCIBE-CERT": {
       "ok": true,
@@ -102,6 +102,14 @@
       "summary": "Chantajes de sextorsión a través de correos electrónicos Mar, 10/03/2026 - 09:35 Aviso Recursos Afectados Cualquier usuario que haya recibido un correo electrónico y haya seguido las instrucciones que indica el ciberdelincuente en el correo. Descripción Se ha detectado una campaña masiva de correos electrónicos de sextorsión que amenaza con difundir supuestos vídeos íntimos a los contactos del destinatario. Los estafadores exigen pagos en Bitcoin"
     },
     {
+      "id": "89ee975a0354df47301f",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de CODESYS",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-codesys-5",
+      "published": "Tue, 01 Dec 2026 08:24:19 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de CODESYS Mar, 01/12/2026 - 09:24 Aviso SCI Recursos Afectados Versiones desde la 3.0.0.0 incluida y anteriores a la 3.5.22.50 de los siguientes productos: CODESYS Control RTE (SL), CODESYS Control RTE (for Beckhoff CX) SL y CODESYS Control Win (SL). CODESYS Runtime Toolkit, CODESYS Embedded Target Visu Toolkit, CODESYS Remote Target Visu y CODESYS Safety SIL2. CODESYS Gateway, CODESYS Edge Gateway for Win"
+    },
+    {
       "id": "95e7f7abf35cb478fe52",
       "source": "INCIBE-CERT",
       "title": "Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens",
@@ -172,14 +180,6 @@
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/condicion-de-carrera-en-openplc-runtime-de-autonomy-logic",
       "published": "Fri, 20 Nov 2026 08:57:05 +0000",
       "summary": "Condición de carrera en OpenPLC Runtime de Autonomy Logic Vie, 20/11/2026 - 09:57 Aviso SCI Recursos Afectados OpenPLC Runtime, versión 4.2.4 y anteriores. Descripción Noureddin Lutfi ha informado sobre 1 vulnerabilidad de severidad crítica en OpenPLC Runtime. Durante la configuración inicial, un atacante con acceso de red podría crear una cuenta de administrador sin autenticarse y obtener el control del entorno de ejecución del PLC. Identificado"
-    },
-    {
-      "id": "148abf3949d1fd522cde",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en Mosquitto de Eclipse Foundation",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-mosquitto-de-eclipse-foundation",
-      "published": "Thu, 19 Nov 2026 09:19:47 +0000",
-      "summary": "Múltiples vulnerabilidades en Mosquitto de Eclipse Foundation Jue, 19/11/2026 - 10:19 Aviso SCI Recursos Afectados Mosquitto 2.1.0 a 2.1.2. El fallo crítico requiere un servidor MQTT con la implementación WebSocket integrada habilitada. Mosquitto 2.0.0 a 2.0.22 y, para la divulgación de memoria, también 1.5 a 1.6.13. El alcance varía según el fallo. Descripción Eclipse Mosquitto ha publicado 7 vulnerabilidades, 1 de severidad crítica, 1 alta, 3 m"
     },
     {
       "id": "b82fa404dbc62b4dc34e",
