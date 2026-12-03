@@ -1,9 +1,100 @@
 {
-  "lastGenerated": "2026-12-02T03:50:51+01:00",
-  "sourceReview": "2026-12-02T03:50:01+01:00",
+  "lastGenerated": "2026-12-03T08:38:20+01:00",
+  "sourceReview": "2026-12-03T08:38:05+01:00",
   "count": 46,
   "disclaimer": "Candidatos encontrados en fuentes externas. No son incidentes confirmados ni exfiltraciones demostradas.",
   "items": [
+    {
+      "id": "f7bb5370f767abfc69f3",
+      "title": "Múltiples vulnerabilidades en DCMTK de OFFIS",
+      "source": "INCIBE-CERT",
+      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-dcmtk-de-offis",
+      "published": "2026-12-02",
+      "categoryHint": "vulnerabilidad",
+      "summary": "Múltiples vulnerabilidades en DCMTK de OFFIS Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados OFFIS DCMTK (DICOM Toolkit) desde 3.5.4 hasta 3.7.0, ambas versiones incluidas. Descripción Abhinav Agarwal ha informado sobre 2 vulnerabilidades en DCMTK de OFFIS, 1 de severidad crítica y 1 media. Un atacante sin autenticar podría borrar o sustituir ",
+      "status": "pendiente",
+      "verification": "No verificado individualmente",
+      "firstSeen": "2026-12-03T08:38:20+01:00",
+      "lastSeen": "2026-12-03T08:38:20+01:00"
+    },
+    {
+      "id": "b0bd4f83b0befee1803a",
+      "title": "Múltiples vulnerabilidades en productos de Innovar Healthcare",
+      "source": "INCIBE-CERT",
+      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-innovar-healthcare",
+      "published": "2026-12-02",
+      "categoryHint": "vulnerabilidad",
+      "summary": "Múltiples vulnerabilidades en productos de Innovar Healthcare Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados Innovar Healthcare BridgeLink anterior a 26.3.1. NextGen Healthcare Mirth Connect anterior a 4.7.0 para el fallo crítico. Se incluye hasta 4.7.1 para los fallos relativos al almacén de claves y a la política de contraseñas. En Mirth Co",
+      "status": "pendiente",
+      "verification": "No verificado individualmente",
+      "firstSeen": "2026-12-03T08:38:20+01:00",
+      "lastSeen": "2026-12-03T08:38:20+01:00"
+    },
+    {
+      "id": "67bfd040261621a2bab4",
+      "title": "Credenciales embebidas en los medidores SevenExcellence de METTLER TOLEDO",
+      "source": "INCIBE-CERT",
+      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/credenciales-embebidas-en-los-medidores-sevenexcellence-de-mettler-toledo",
+      "published": "2026-12-02",
+      "categoryHint": "otro",
+      "summary": "Credenciales embebidas en los medidores SevenExcellence de METTLER TOLEDO Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados Medidores SevenExcellence S400, S470, S475, S479, S500, S700, S900 y S975 con firmware desde 2.2.1 hasta 4.3.7, ambas versiones incluidas. En la versión 4.3.7, la cuenta de control remoto está desactivada de forma predeterm",
+      "status": "pendiente",
+      "verification": "No verificado individualmente",
+      "firstSeen": "2026-12-03T08:38:20+01:00",
+      "lastSeen": "2026-12-03T08:38:20+01:00"
+    },
+    {
+      "id": "5dfd7e3512c0a0457b5b",
+      "title": "Múltiples vulnerabilidades en productos de Phoenix Contact",
+      "source": "INCIBE-CERT",
+      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-phoenix-11",
+      "published": "2026-12-02",
+      "categoryHint": "vulnerabilidad",
+      "summary": "Múltiples vulnerabilidades en productos de Phoenix Contact Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados TC ROUTER 4002T-4G EU (1234352), 4102T-4G EU WLAN (1234353) y 4202T-4G EU WLAN (1234354), con firmware anterior a 5.0.72.105. FL TIMESERVER NTP (1107132), con firmware anterior a 5.0.71.105. CLOUD CLIENT 2002T-4G EU (1234355), 2002T-WLAN ",
+      "status": "pendiente",
+      "verification": "No verificado individualmente",
+      "firstSeen": "2026-12-03T08:38:20+01:00",
+      "lastSeen": "2026-12-03T08:38:20+01:00"
+    },
+    {
+      "id": "31a1900387281cd27a9e",
+      "title": "Desbordamiento de búfer en AL1590 de ifm",
+      "source": "INCIBE-CERT",
+      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-al1590-de-ifm",
+      "published": "2026-12-02",
+      "categoryHint": "otro",
+      "summary": "Desbordamiento de búfer en AL1590 de ifm Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados ifm AL1590 con firmware 1.7.0.2 o anterior. Descripción ifm, en colaboración con CERT@VDE, ha informado sobre 1 vulnerabilidad de severidad crítica en el dispositivo AL1590. Si el equipo procesara datos comprimidos con Brotli controlados por un atacante, e",
+      "status": "pendiente",
+      "verification": "No verificado individualmente",
+      "firstSeen": "2026-12-03T08:38:20+01:00",
+      "lastSeen": "2026-12-03T08:38:20+01:00"
+    },
+    {
+      "id": "19e59f682512ccc9d93a",
+      "title": "Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller",
+      "source": "INCIBE-CERT",
+      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmueller",
+      "published": "2026-12-02",
+      "categoryHint": "vulnerabilidad",
+      "summary": "Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados u-link VPN-Client para Windows desde 2.0.0 incluida hasta 3.0.31 excluida, distribuido con las siguientes referencias: U-LINK-50-DEVICES-1Y (2870090000), U-LINK-100-DEVICES-1Y (2870100000), U-LINK-250-DEVICES-1Y (2870110000) y U-LINK-",
+      "status": "pendiente",
+      "verification": "No verificado individualmente",
+      "firstSeen": "2026-12-03T08:38:20+01:00",
+      "lastSeen": "2026-12-03T08:38:20+01:00"
+    },
+    {
+      "id": "16279423d6dd96ac90eb",
+      "title": "Múltiples vulnerabilidades en AirLink OS de Semtech",
+      "source": "INCIBE-CERT",
+      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-airlink-os-de-semtech",
+      "published": "2026-12-02",
+      "categoryHint": "vulnerabilidad",
+      "summary": "Múltiples vulnerabilidades en AirLink OS de Semtech Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados AirLink OS anterior a 6.1.0.39 para el fallo de confianza en certificados. El fallo de autenticación afecta a esas mismas versiones cuando el equipo funciona en modo AMM. AirLink OS desde 5.0.0 incluida hasta 6.1.0.39 excluida para el fallo del ",
+      "status": "pendiente",
+      "verification": "No verificado individualmente",
+      "firstSeen": "2026-12-03T08:38:20+01:00",
+      "lastSeen": "2026-12-03T08:38:20+01:00"
+    },
     {
       "id": "89ee975a0354df47301f",
       "title": "Múltiples vulnerabilidades en productos de CODESYS",
@@ -15,7 +106,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-02T03:50:51+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "e009c1cac576f69956ff",
@@ -28,7 +119,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-01T03:23:29+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "95e7f7abf35cb478fe52",
@@ -41,7 +132,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-01T03:23:29+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "1a4a41cfd9dea6d0b71b",
@@ -54,7 +145,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-01T03:23:29+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "0b0740aaeb421a037419",
@@ -67,7 +158,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-01T03:23:29+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "a939823268298b2351a6",
@@ -80,20 +171,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-27T22:24:30+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
-    },
-    {
-      "id": "ac86d89b2032c83573ac",
-      "title": "Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss",
-      "source": "INCIBE-CERT",
-      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfoss",
-      "published": "2026-11-26",
-      "categoryHint": "otro",
-      "summary": "Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss Jue, 26/11/2026 - 09:34 Aviso SCI Recursos Afectados Controladores Danfoss de la serie AK-SM 8xxA con firmware 5.4.0 o anterior. Descripción Carlo Meijer, de Midnight Blue, ha informado sobre 1 vulnerabilidad de severidad crítica en los controladores de refrigeración AK-SM 8xxA de Danfo",
-      "status": "pendiente",
-      "verification": "No verificado individualmente",
-      "firstSeen": "2026-11-27T09:43:44+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "c0fdeca5bfd2c130fa49",
@@ -106,59 +184,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-25T22:46:34+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
-    },
-    {
-      "id": "960b439603310866af7a",
-      "title": "Desbordamiento de memoria en productos de Schneider Electric",
-      "source": "INCIBE-CERT",
-      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-memoria-en-productos-de-schneider-electric",
-      "published": "2026-11-25",
-      "categoryHint": "otro",
-      "summary": "Desbordamiento de memoria en productos de Schneider Electric Mié, 25/11/2026 - 09:46 Aviso SCI Recursos Afectados Energy Management System Plus y EcoStruxure Energy Operation, todas las versiones. PowerChute Network Shutdown, 5.2 y anteriores. PowerChute Serial Shutdown, 1.6 y anteriores. PowerChute Network Advanced, 1.0.0 y 1.0.1. EcoStruxure IT D",
-      "status": "pendiente",
-      "verification": "No verificado individualmente",
-      "firstSeen": "2026-11-25T22:46:34+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
-    },
-    {
-      "id": "0835143488621c535f3e",
-      "title": "Uso de memoria liberada en ctrlX OS de Bosch",
-      "source": "INCIBE-CERT",
-      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-memoria-liberada-en-ctrlx-os-de-bosch",
-      "published": "2026-11-25",
-      "categoryHint": "otro",
-      "summary": "Uso de memoria liberada en ctrlX OS de Bosch Mié, 25/11/2026 - 09:46 Aviso SCI Recursos Afectados ctrlX OS, de 1.20.0 a 1.20.27, ambas incluidas. ctrlX OS, de 2.6.0 a 2.6.23, ambas incluidas. ctrlX OS, de 3.6.0 a 3.6.11, ambas incluidas. ctrlX OS, desde 4.6.0 hasta las versiones anteriores a 4.6.9. Descripción Bosch ha publicado 1 vulnerabilidad de",
-      "status": "pendiente",
-      "verification": "No verificado individualmente",
-      "firstSeen": "2026-11-25T22:46:34+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
-    },
-    {
-      "id": "d01926c4b5b041ff2456",
-      "title": "Falta de autenticación en cámaras industriales de ifm",
-      "source": "INCIBE-CERT",
-      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/falta-de-autenticacion-en-camaras-industriales-de-ifm",
-      "published": "2026-11-24",
-      "categoryHint": "otro",
-      "summary": "Falta de autenticación en cámaras industriales de ifm Mar, 24/11/2026 - 09:44 Aviso SCI Recursos Afectados O3D300, O3D302, O3D310, O3D312, O3D314 y O3D354: firmware 1.71.10735 y 1.90.119. O3D301, O3D303, O3D305, O3D311, O3D353 y O3D355: firmware 1.71.10735 y 1.90.107. O3D304: firmware 1.90.119. O3D361: firmware 1.20.6381. O3DP01, O3DP03, O3DP21 y O",
-      "status": "pendiente",
-      "verification": "No verificado individualmente",
-      "firstSeen": "2026-11-24T11:00:16+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
-    },
-    {
-      "id": "6a0950f23b106c8a3706",
-      "title": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
-      "source": "INCIBE-CERT",
-      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis",
-      "published": "2026-11-24",
-      "categoryHint": "vulnerabilidad",
-      "summary": "Múltiples vulnerabilidades en productos de Wiesemann &amp; Theis Mar, 24/11/2026 - 09:44 Aviso SCI Recursos Afectados Los siguientes equipos están expuestos cuando tienen habilitado el servidor web integrado y ejecutan una versión vulnerable de PHP: FTP Data Station 3 (50543): firmware anterior a 1.31. Motherbox (50504): firmware anterior a 1.51. L",
-      "status": "pendiente",
-      "verification": "No verificado individualmente",
-      "firstSeen": "2026-11-24T11:00:16+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "165729c3cbfbb2e3eb18",
@@ -171,20 +197,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-24T23:31:46+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
-    },
-    {
-      "id": "e27e42239d4f33f92a77",
-      "title": "Uso de credenciales predeterminadas en controladores de refrigeración de Danfoss",
-      "source": "INCIBE-CERT",
-      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-predeterminadas-en-controladores-de-refrigeracion-de-danfoss",
-      "published": "2026-11-23",
-      "categoryHint": "otro",
-      "summary": "Uso de credenciales predeterminadas en controladores de refrigeración de Danfoss Lun, 23/11/2026 - 09:46 Aviso SCI Recursos Afectados Danfoss AK-SC 355, todas las versiones. Danfoss AK-SM 800 Series de la generación anterior, todas las versiones. Descripción Danfoss ha publicado 1 vulnerabilidad de severidad crítica en sus controladores de refriger",
-      "status": "pendiente",
-      "verification": "No verificado individualmente",
-      "firstSeen": "2026-11-24T00:58:56+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "75ea09ea3e752e0248bf",
@@ -197,7 +210,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-24T00:58:56+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "b22eec5809ce5c9c44d6",
@@ -210,20 +223,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-20T21:28:51+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
-    },
-    {
-      "id": "9c8f63912d951ec94526",
-      "title": "Condición de carrera en OpenPLC Runtime de Autonomy Logic",
-      "source": "INCIBE-CERT",
-      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/condicion-de-carrera-en-openplc-runtime-de-autonomy-logic",
-      "published": "2026-11-20",
-      "categoryHint": "otro",
-      "summary": "Condición de carrera en OpenPLC Runtime de Autonomy Logic Vie, 20/11/2026 - 09:57 Aviso SCI Recursos Afectados OpenPLC Runtime, versión 4.2.4 y anteriores. Descripción Noureddin Lutfi ha informado sobre 1 vulnerabilidad de severidad crítica en OpenPLC Runtime. Durante la configuración inicial, un atacante con acceso de red podría crear una cuenta d",
-      "status": "pendiente",
-      "verification": "No verificado individualmente",
-      "firstSeen": "2026-11-20T21:28:51+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "3f2768aeffe25faeeca9",
@@ -236,7 +236,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T21:38:48+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "3c0757dea93563cf21aa",
@@ -249,7 +249,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T21:38:48+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "2bf6e3b53184cd104c37",
@@ -262,7 +262,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T21:38:48+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "37902359fb183e156991",
@@ -275,7 +275,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-17T22:00:47+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "2b90ef71fb0880376bf8",
@@ -288,7 +288,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T08:37:57+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "7b5dacba886b8db54898",
@@ -301,7 +301,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-14T07:34:40+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "19fffa6cad9e873bd6ac",
@@ -314,7 +314,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-12T21:00:41+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "f4b34728a6f8e3261976",
@@ -327,7 +327,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-11T07:36:01+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "b13d0e78edd1a3e70a4e",
@@ -340,7 +340,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T23:27:25+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "2e68c4969154600586c3",
@@ -353,7 +353,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "c5bfeedc9f8814604d6b",
@@ -366,7 +366,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "53ca9309f14b041c6790",
@@ -379,7 +379,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "f635e51b46992649ab09",
@@ -392,7 +392,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "e24342c52a0b2ee1fe64",
@@ -405,7 +405,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "22d2ccd53543886c59b8",
@@ -418,7 +418,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "f7763a757c0c37e729db",
@@ -431,7 +431,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "f6b4dc44bc2f931c0e19",
@@ -444,7 +444,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "ce87e3f627c6f42f08a7",
@@ -457,7 +457,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "87bf34b6e070a9474032",
@@ -470,7 +470,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "f778ef1a30ddc9386885",
@@ -483,7 +483,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "d88e90fd82c805ab4f49",
@@ -496,7 +496,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "a4ea87f3b4cf50baec42",
@@ -509,7 +509,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "ae4608a27522a7cf45cb",
@@ -522,7 +522,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "90ef0f2bf47ec9ed6075",
@@ -535,7 +535,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "f0618fbb3f3a2bffb49e",
@@ -548,7 +548,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "c06f589c9cb09cf5cbc2",
@@ -561,7 +561,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "616ea1fba64001b4db81",
@@ -574,7 +574,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "897e03545f1ebc4d3302",
@@ -587,7 +587,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     },
     {
       "id": "3d7f7c58cbe0781568d5",
@@ -600,7 +600,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:24:24+01:00",
-      "lastSeen": "2026-12-02T03:50:51+01:00"
+      "lastSeen": "2026-12-03T08:38:20+01:00"
     }
   ]
 }

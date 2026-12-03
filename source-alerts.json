@@ -1,10 +1,10 @@
 {
-  "lastReview": "2026-12-02T03:50:01+01:00",
+  "lastReview": "2026-12-03T08:38:05+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": false,
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 10
     },
     "INCIBE-CERT": {
       "ok": true,
@@ -102,6 +102,62 @@
       "summary": "Chantajes de sextorsión a través de correos electrónicos Mar, 10/03/2026 - 09:35 Aviso Recursos Afectados Cualquier usuario que haya recibido un correo electrónico y haya seguido las instrucciones que indica el ciberdelincuente en el correo. Descripción Se ha detectado una campaña masiva de correos electrónicos de sextorsión que amenaza con difundir supuestos vídeos íntimos a los contactos del destinatario. Los estafadores exigen pagos en Bitcoin"
     },
     {
+      "id": "16279423d6dd96ac90eb",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en AirLink OS de Semtech",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-airlink-os-de-semtech",
+      "published": "Wed, 02 Dec 2026 08:41:31 +0000",
+      "summary": "Múltiples vulnerabilidades en AirLink OS de Semtech Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados AirLink OS anterior a 6.1.0.39 para el fallo de confianza en certificados. El fallo de autenticación afecta a esas mismas versiones cuando el equipo funciona en modo AMM. AirLink OS desde 5.0.0 incluida hasta 6.1.0.39 excluida para el fallo del gestor de contenedores. AirLink OS anterior a 6.2.0 para el fallo del núcleo Linux. Esto incluye la "
+    },
+    {
+      "id": "5dfd7e3512c0a0457b5b",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de Phoenix Contact",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-phoenix-11",
+      "published": "Wed, 02 Dec 2026 08:41:30 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de Phoenix Contact Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados TC ROUTER 4002T-4G EU (1234352), 4102T-4G EU WLAN (1234353) y 4202T-4G EU WLAN (1234354), con firmware anterior a 5.0.72.105. FL TIMESERVER NTP (1107132), con firmware anterior a 5.0.71.105. CLOUD CLIENT 2002T-4G EU (1234355), 2002T-WLAN (1234360) y 2102T-4G EU WLAN (1234357), hasta 4.6.73.105 incluida. TC EXTENDER 4001 ETH-1S (2702253)"
+    },
+    {
+      "id": "f7bb5370f767abfc69f3",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en DCMTK de OFFIS",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-dcmtk-de-offis",
+      "published": "Wed, 02 Dec 2026 08:41:29 +0000",
+      "summary": "Múltiples vulnerabilidades en DCMTK de OFFIS Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados OFFIS DCMTK (DICOM Toolkit) desde 3.5.4 hasta 3.7.0, ambas versiones incluidas. Descripción Abhinav Agarwal ha informado sobre 2 vulnerabilidades en DCMTK de OFFIS, 1 de severidad crítica y 1 media. Un atacante sin autenticar podría borrar o sustituir objetos DICOM en un área de almacenamiento de solo lectura. El segundo fallo podría hacer que la lim"
+    },
+    {
+      "id": "b0bd4f83b0befee1803a",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de Innovar Healthcare",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-innovar-healthcare",
+      "published": "Wed, 02 Dec 2026 08:41:28 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de Innovar Healthcare Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados Innovar Healthcare BridgeLink anterior a 26.3.1. NextGen Healthcare Mirth Connect anterior a 4.7.0 para el fallo crítico. Se incluye hasta 4.7.1 para los fallos relativos al almacén de claves y a la política de contraseñas. En Mirth Connect, la afectación del almacén de claves se limita a la imagen oficial de Docker. Open Integration"
+    },
+    {
+      "id": "19e59f682512ccc9d93a",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmueller",
+      "published": "Wed, 02 Dec 2026 08:41:27 +0000",
+      "summary": "Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados u-link VPN-Client para Windows desde 2.0.0 incluida hasta 3.0.31 excluida, distribuido con las siguientes referencias: U-LINK-50-DEVICES-1Y (2870090000), U-LINK-100-DEVICES-1Y (2870100000), U-LINK-250-DEVICES-1Y (2870110000) y U-LINK-500-DEVICES-1Y (2870120000). U-LINK-1-CONNECTION-1Y (2870130000), U-LINK-CNSERVER-1Y (2870140000), U"
+    },
+    {
+      "id": "31a1900387281cd27a9e",
+      "source": "INCIBE-CERT",
+      "title": "Desbordamiento de búfer en AL1590 de ifm",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-al1590-de-ifm",
+      "published": "Wed, 02 Dec 2026 08:41:26 +0000",
+      "summary": "Desbordamiento de búfer en AL1590 de ifm Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados ifm AL1590 con firmware 1.7.0.2 o anterior. Descripción ifm, en colaboración con CERT@VDE, ha informado sobre 1 vulnerabilidad de severidad crítica en el dispositivo AL1590. Si el equipo procesara datos comprimidos con Brotli controlados por un atacante, este podría provocar la caída del proceso, leer o alterar datos de su memoria o ejecutar código con l"
+    },
+    {
+      "id": "67bfd040261621a2bab4",
+      "source": "INCIBE-CERT",
+      "title": "Credenciales embebidas en los medidores SevenExcellence de METTLER TOLEDO",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/credenciales-embebidas-en-los-medidores-sevenexcellence-de-mettler-toledo",
+      "published": "Wed, 02 Dec 2026 08:41:24 +0000",
+      "summary": "Credenciales embebidas en los medidores SevenExcellence de METTLER TOLEDO Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados Medidores SevenExcellence S400, S470, S475, S479, S500, S700, S900 y S975 con firmware desde 2.2.1 hasta 4.3.7, ambas versiones incluidas. En la versión 4.3.7, la cuenta de control remoto está desactivada de forma predeterminada cuando el medidor funciona en modo autónomo. Descripción METTLER TOLEDO, en colaboración con C"
+    },
+    {
       "id": "89ee975a0354df47301f",
       "source": "INCIBE-CERT",
       "title": "Múltiples vulnerabilidades en productos de CODESYS",
@@ -124,62 +180,6 @@
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-la-familia-matrix-de-bosch",
       "published": "Mon, 30 Nov 2026 08:14:56 +0000",
       "summary": "Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch Lun, 30/11/2026 - 09:14 Aviso SCI Recursos Afectados Bosch MATRIX Software 2000 EMA. Bosch MATRIX Software 3000. Bosch MATRIX Software 5000. Bosch MATRIX Zeitwirtschaft für 50 MA. Bosch MATRIX Zeitwirtschaft für 100 MA. Para los fallos de certificados, están afectadas las versiones anteriores a 4.6, la rama 4.6 anterior a 4.6.8 y la rama 4.7 anterior a 4.7.5. Para Java4Shell, e"
-    },
-    {
-      "id": "ac86d89b2032c83573ac",
-      "source": "INCIBE-CERT",
-      "title": "Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfoss",
-      "published": "Thu, 26 Nov 2026 08:34:01 +0000",
-      "summary": "Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss Jue, 26/11/2026 - 09:34 Aviso SCI Recursos Afectados Controladores Danfoss de la serie AK-SM 8xxA con firmware 5.4.0 o anterior. Descripción Carlo Meijer, de Midnight Blue, ha informado sobre 1 vulnerabilidad de severidad crítica en los controladores de refrigeración AK-SM 8xxA de Danfoss. Un atacante remoto sin autenticar podría corromper la memoria del servidor web del controlador y"
-    },
-    {
-      "id": "960b439603310866af7a",
-      "source": "INCIBE-CERT",
-      "title": "Desbordamiento de memoria en productos de Schneider Electric",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-memoria-en-productos-de-schneider-electric",
-      "published": "Wed, 25 Nov 2026 08:46:49 +0000",
-      "summary": "Desbordamiento de memoria en productos de Schneider Electric Mié, 25/11/2026 - 09:46 Aviso SCI Recursos Afectados Energy Management System Plus y EcoStruxure Energy Operation, todas las versiones. PowerChute Network Shutdown, 5.2 y anteriores. PowerChute Serial Shutdown, 1.6 y anteriores. PowerChute Network Advanced, 1.0.0 y 1.0.1. EcoStruxure IT Data Center Expert, desde 9.0, en el servidor físico AP9475 y en los dispositivos virtuales para VMwa"
-    },
-    {
-      "id": "0835143488621c535f3e",
-      "source": "INCIBE-CERT",
-      "title": "Uso de memoria liberada en ctrlX OS de Bosch",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-memoria-liberada-en-ctrlx-os-de-bosch",
-      "published": "Wed, 25 Nov 2026 08:46:48 +0000",
-      "summary": "Uso de memoria liberada en ctrlX OS de Bosch Mié, 25/11/2026 - 09:46 Aviso SCI Recursos Afectados ctrlX OS, de 1.20.0 a 1.20.27, ambas incluidas. ctrlX OS, de 2.6.0 a 2.6.23, ambas incluidas. ctrlX OS, de 3.6.0 a 3.6.11, ambas incluidas. ctrlX OS, desde 4.6.0 hasta las versiones anteriores a 4.6.9. Descripción Bosch ha publicado 1 vulnerabilidad de severidad crítica en el procesamiento de conexiones IPv4 de ctrlX OS. Un atacante remoto sin autent"
-    },
-    {
-      "id": "6a0950f23b106c8a3706",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis",
-      "published": "Tue, 24 Nov 2026 08:44:24 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de Wiesemann &amp; Theis Mar, 24/11/2026 - 09:44 Aviso SCI Recursos Afectados Los siguientes equipos están expuestos cuando tienen habilitado el servidor web integrado y ejecutan una versión vulnerable de PHP: FTP Data Station 3 (50543): firmware anterior a 1.31. Motherbox (50504): firmware anterior a 1.51. La tabla de afectados lo denomina Motherbox 4 y el fabricante distribuye la actualización de esa refe"
-    },
-    {
-      "id": "d01926c4b5b041ff2456",
-      "source": "INCIBE-CERT",
-      "title": "Falta de autenticación en cámaras industriales de ifm",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/falta-de-autenticacion-en-camaras-industriales-de-ifm",
-      "published": "Tue, 24 Nov 2026 08:44:22 +0000",
-      "summary": "Falta de autenticación en cámaras industriales de ifm Mar, 24/11/2026 - 09:44 Aviso SCI Recursos Afectados O3D300, O3D302, O3D310, O3D312, O3D314 y O3D354: firmware 1.71.10735 y 1.90.119. O3D301, O3D303, O3D305, O3D311, O3D353 y O3D355: firmware 1.71.10735 y 1.90.107. O3D304: firmware 1.90.119. O3D361: firmware 1.20.6381. O3DP01, O3DP03, O3DP21 y O3DP23: firmware 2.10.16. O3X120 y O3X130: firmware 2.0.10412. Descripción Chris Steeves en coodinaci"
-    },
-    {
-      "id": "e27e42239d4f33f92a77",
-      "source": "INCIBE-CERT",
-      "title": "Uso de credenciales predeterminadas en controladores de refrigeración de Danfoss",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-predeterminadas-en-controladores-de-refrigeracion-de-danfoss",
-      "published": "Mon, 23 Nov 2026 08:46:38 +0000",
-      "summary": "Uso de credenciales predeterminadas en controladores de refrigeración de Danfoss Lun, 23/11/2026 - 09:46 Aviso SCI Recursos Afectados Danfoss AK-SC 355, todas las versiones. Danfoss AK-SM 800 Series de la generación anterior, todas las versiones. Descripción Danfoss ha publicado 1 vulnerabilidad de severidad crítica en sus controladores de refrigeración. Un atacante con acceso a la interfaz de gestión podría utilizar una contraseña predeterminada"
-    },
-    {
-      "id": "9c8f63912d951ec94526",
-      "source": "INCIBE-CERT",
-      "title": "Condición de carrera en OpenPLC Runtime de Autonomy Logic",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/condicion-de-carrera-en-openplc-runtime-de-autonomy-logic",
-      "published": "Fri, 20 Nov 2026 08:57:05 +0000",
-      "summary": "Condición de carrera en OpenPLC Runtime de Autonomy Logic Vie, 20/11/2026 - 09:57 Aviso SCI Recursos Afectados OpenPLC Runtime, versión 4.2.4 y anteriores. Descripción Noureddin Lutfi ha informado sobre 1 vulnerabilidad de severidad crítica en OpenPLC Runtime. Durante la configuración inicial, un atacante con acceso de red podría crear una cuenta de administrador sin autenticarse y obtener el control del entorno de ejecución del PLC. Identificado"
     },
     {
       "id": "b82fa404dbc62b4dc34e",
