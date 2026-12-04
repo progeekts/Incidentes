@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-04T09:00:16+01:00",
+  "lastReview": "2026-12-04T21:56:47+01:00",
   "sourceStatus": {
     "GitHub Advisory Database": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "CISA KEV": {
       "ok": true,
-      "count": 1811
+      "count": 1814
     }
   },
   "note": "Catálogo parcial y acumulativo: 300 advisories por consulta (máximo histórico local 1200). La ausencia en CISA KEV no implica ausencia de explotación.",
@@ -135,6 +135,24 @@
       "exploited": false,
       "exploitationStatus": "No confirmado por este catálogo",
       "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-w3gc-668g-rf8f",
+      "cve": "CVE-2026-137197",
+      "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+      "product": "cross-spawn",
+      "ecosystem": "npm",
+      "severity": "high",
+      "cvss": 8.1,
+      "published": "2026-12-04",
+      "fixed": "6.0.8, 7.1.1",
+      "affected": "< 6.0.8, >= 7.0.0, < 7.1.1",
+      "summary": "### Impact  On Windows, cross-spawn runs commands that aren't executables, such as batch files (`.bat` and `.cmd`), through `cmd.exe`, and escapes their arguments for it. Batch files need a stricter escaping, because `cmd.exe` parses their arguments a second time. 7.1.0 and 6.0.7 fixed that escaping ([GHSA-ghv9-86vm-4v8m](https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-ghv9-86vm-4v8m)), but it only applies when cross-spawn detects that the command is a batch file.  The detection could be bypassed when the command isn't w",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
       "source": "GitHub Advisory Database",
       "highlight": false
     },

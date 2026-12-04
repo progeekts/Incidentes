@@ -1,14 +1,14 @@
 {
-  "lastReview": "2026-12-04T08:59:19+01:00",
+  "lastReview": "2026-12-04T21:56:13+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": false,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "ok": true,
+      "count": 10
     },
     "INCIBE-CERT": {
-      "ok": false,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "ok": true,
+      "count": 10
     },
     "CERT-EU": {
       "ok": true,
@@ -102,6 +102,38 @@
       "summary": "Chantajes de sextorsión a través de correos electrónicos Mar, 10/03/2026 - 09:35 Aviso Recursos Afectados Cualquier usuario que haya recibido un correo electrónico y haya seguido las instrucciones que indica el ciberdelincuente en el correo. Descripción Se ha detectado una campaña masiva de correos electrónicos de sextorsión que amenaza con difundir supuestos vídeos íntimos a los contactos del destinatario. Los estafadores exigen pagos en Bitcoin"
     },
     {
+      "id": "2cf4ee751e813a24ee26",
+      "source": "INCIBE-CERT",
+      "title": "Desbordamiento de búfer en productos de B&R",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-productos-de-br",
+      "published": "Fri, 04 Dec 2026 08:36:01 +0000",
+      "summary": "Desbordamiento de búfer en productos de B&amp;R Vie, 04/12/2026 - 09:36 Aviso SCI Recursos Afectados mapp View: versiones anteriores a 6.8.2 (solo el componente de ingeniería de B&amp;R Automation Studio; las aplicaciones compiladas no están afectadas). APROL: todas las versiones. PPC80, PPT50, PPC50, PPT80, PFT51, PFT50, PPT30 y Terminal OS: todas las versiones, únicamente el navegador Chromium. Descripción B&amp;R ha publicado 1 vulnerabilidad "
+    },
+    {
+      "id": "8055712e5e920fa26517",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de Helmholz",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-helmholz-4",
+      "published": "Thu, 03 Dec 2026 10:40:00 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de Helmholz Jue, 03/12/2026 - 11:40 Aviso SCI Recursos Afectados REX200 y REX250, con firmware desde la versión 6.0.0 hasta las anteriores a la 9.0.0. Descripción Helmholz, en coordinación con CERT@VDE, ha publicado 6 vulnerabilidades en los routers industriales REX200 y REX250, 1 de severidad crítica, 4 altas y 1 media. Un atacante remoto sin autenticar podría modificar la configuración del equipo mediante"
+    },
+    {
+      "id": "383e8321988641de18cd",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de MB connect line",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-mb-connect-line-5",
+      "published": "Thu, 03 Dec 2026 10:39:59 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de MB connect line Jue, 03/12/2026 - 11:39 Aviso SCI Recursos Afectados mbNET y mbNET.rokey, con firmware desde la versión 6.0.0 hasta las anteriores a la 9.0.0. mbNET.mini, con firmware desde la versión 3.0.0 hasta las anteriores a la 3.0.4. Descripción MB connect line en coordinación con CERT@VDE, ha publicado 6 vulnerabilidades en los routers industriales de MB connect line, 1 de severidad crítica, 4 alt"
+    },
+    {
+      "id": "184385a55f46ddbbcf67",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de ABB",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-abb-10",
+      "published": "Thu, 03 Dec 2026 10:39:57 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de ABB Jue, 03/12/2026 - 11:39 Aviso SCI Recursos Afectados MNS Digital Gateway/MLink HW2/3, versión 1TGE131172R0010 y anteriores. ABB Ability Edgenius Gateway y Edgenius Server, versión 3.2.4.1 y anteriores, cuando utilicen Dashboard, Streaming Calculation Engine, Structuring Tool o Principal Manager. ABB Ability APM Predict, versión 25.2.1 y anteriores. ABB Ability AssetInsight 2.0 y 2.1 sobre OPTIMAX 6.3"
+    },
+    {
       "id": "16279423d6dd96ac90eb",
       "source": "INCIBE-CERT",
       "title": "Múltiples vulnerabilidades en AirLink OS de Semtech",
@@ -148,38 +180,6 @@
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-al1590-de-ifm",
       "published": "Wed, 02 Dec 2026 08:41:26 +0000",
       "summary": "Desbordamiento de búfer en AL1590 de ifm Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados ifm AL1590 con firmware 1.7.0.2 o anterior. Descripción ifm, en colaboración con CERT@VDE, ha informado sobre 1 vulnerabilidad de severidad crítica en el dispositivo AL1590. Si el equipo procesara datos comprimidos con Brotli controlados por un atacante, este podría provocar la caída del proceso, leer o alterar datos de su memoria o ejecutar código con l"
-    },
-    {
-      "id": "67bfd040261621a2bab4",
-      "source": "INCIBE-CERT",
-      "title": "Credenciales embebidas en los medidores SevenExcellence de METTLER TOLEDO",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/credenciales-embebidas-en-los-medidores-sevenexcellence-de-mettler-toledo",
-      "published": "Wed, 02 Dec 2026 08:41:24 +0000",
-      "summary": "Credenciales embebidas en los medidores SevenExcellence de METTLER TOLEDO Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados Medidores SevenExcellence S400, S470, S475, S479, S500, S700, S900 y S975 con firmware desde 2.2.1 hasta 4.3.7, ambas versiones incluidas. En la versión 4.3.7, la cuenta de control remoto está desactivada de forma predeterminada cuando el medidor funciona en modo autónomo. Descripción METTLER TOLEDO, en colaboración con C"
-    },
-    {
-      "id": "89ee975a0354df47301f",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de CODESYS",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-codesys-5",
-      "published": "Tue, 01 Dec 2026 08:24:19 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de CODESYS Mar, 01/12/2026 - 09:24 Aviso SCI Recursos Afectados Versiones desde la 3.0.0.0 incluida y anteriores a la 3.5.22.50 de los siguientes productos: CODESYS Control RTE (SL), CODESYS Control RTE (for Beckhoff CX) SL y CODESYS Control Win (SL). CODESYS Runtime Toolkit, CODESYS Embedded Target Visu Toolkit, CODESYS Remote Target Visu y CODESYS Safety SIL2. CODESYS Gateway, CODESYS Edge Gateway for Win"
-    },
-    {
-      "id": "95e7f7abf35cb478fe52",
-      "source": "INCIBE-CERT",
-      "title": "Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/verificacion-incorrecta-de-la-firma-criptografica-en-mendix-oidc-provider-de",
-      "published": "Mon, 30 Nov 2026 08:14:58 +0000",
-      "summary": "Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens Lun, 30/11/2026 - 09:14 Aviso SCI Recursos Afectados Mendix OIDC Provider compatible con Mendix 9, en versiones anteriores a 4.3.0. Mendix OIDC Provider compatible con Mendix 10 o Mendix 11, en versiones anteriores a 6.0.0. Descripción Siemens ha publicado 1 vulnerabilidad de severidad crítica en Mendix OIDC Provider. Un atacante remoto sin autenticar que obtuvie"
-    },
-    {
-      "id": "e009c1cac576f69956ff",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-la-familia-matrix-de-bosch",
-      "published": "Mon, 30 Nov 2026 08:14:56 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch Lun, 30/11/2026 - 09:14 Aviso SCI Recursos Afectados Bosch MATRIX Software 2000 EMA. Bosch MATRIX Software 3000. Bosch MATRIX Software 5000. Bosch MATRIX Zeitwirtschaft für 50 MA. Bosch MATRIX Zeitwirtschaft für 100 MA. Para los fallos de certificados, están afectadas las versiones anteriores a 4.6, la rama 4.6 anterior a 4.6.8 y la rama 4.7 anterior a 4.7.5. Para Java4Shell, e"
     },
     {
       "id": "b82fa404dbc62b4dc34e",
@@ -262,6 +262,14 @@
       "summary": "On 22 September 2026, F5 published an advisory addressing a critical vulnerability affecting its BIG-IP APM product. The vendor confirmed active exploitation in the wild. CERT-EU recommends taking appropriate actions as soon as possible."
     },
     {
+      "id": "b9e90edbbeed782f4681",
+      "source": "CISA",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "published": "Fri, 04 Dec 26 12:00:00 +0000",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are"
+    },
+    {
       "id": "d76a77e192dd094aa812",
       "source": "CISA",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -334,20 +342,20 @@
       "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2024-10441 Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability CVE-2026-40217 BerriAI LiteLLM Unprotected Alternate Channel Vulnerability CVE-2026-90436 Apache Axis Unsafe Reflection Vulnerability CVE-2026-90817 Vanderbilt University Research Electronic Data Capture"
     },
     {
-      "id": "2b90ef71fb0880376bf8",
-      "source": "CISA",
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "published": "Tue, 17 Nov 26 12:00:00 +0000",
-      "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938 . This critical memory-corruption vulnerability, known as “Java4Shell,” affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution. Actions to take CISA"
-    },
-    {
       "id": "37902359fb183e156991",
       "source": "CISA",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
       "published": "Tue, 17 Nov 26 12:00:00 +0000",
       "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on "
+    },
+    {
+      "id": "2b90ef71fb0880376bf8",
+      "source": "CISA",
+      "title": "Critical Java Vulnerability Requires Immediate Patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+      "published": "Tue, 17 Nov 26 12:00:00 +0000",
+      "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938 . This critical memory-corruption vulnerability, known as “Java4Shell,” affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution. Actions to take CISA"
     },
     {
       "id": "7b5dacba886b8db54898",
@@ -470,14 +478,6 @@
       "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-96652 Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability CVE-2026-96654 Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability CVE-2026-96655 Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability CVE-2026-96656 Plex Media Server External "
     },
     {
-      "id": "ae4608a27522a7cf45cb",
-      "source": "CISA",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "published": "Fri, 16 Oct 26 12:00:00 +0000",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2025-61624 Fortinet Multiple Products Path Traversal Vulnerability CVE-2026-102764 BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp;"
-    },
-    {
       "id": "90ef0f2bf47ec9ed6075",
       "source": "CISA",
       "title": "CISA Urges Patching Critical Vulnerability in BeyondTrust Remote Support",
@@ -486,20 +486,20 @@
       "summary": "CISA is aware of critical authentication bypass vulnerability CVE-2026-102764 , affecting BeyondTrust Remote Support (formerly Bomgar) versions 26.2.3 and earlier. Patches are available for supported versions (24.3.1 and later); organizations using older versions must upgrade first. Cyber threat actors are actively exploiting the vulnerability to gain initial access, then establishing persistence, escalating privileges, and moving laterally. CISA"
     },
     {
+      "id": "ae4608a27522a7cf45cb",
+      "source": "CISA",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "published": "Fri, 16 Oct 26 12:00:00 +0000",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2025-61624 Fortinet Multiple Products Path Traversal Vulnerability CVE-2026-102764 BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp;"
+    },
+    {
       "id": "f0618fbb3f3a2bffb49e",
       "source": "CISA",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog",
       "published": "Thu, 15 Oct 26 12:00:00 +0000",
       "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-21589 Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability&nbsp; This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Se"
-    },
-    {
-      "id": "616ea1fba64001b4db81",
-      "source": "CISA",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/10/14/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "published": "Wed, 14 Oct 26 12:00:00 +0000",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2026-0322 Palo Alto Networks PAN-OS Code Injection Vulnerability&nbsp; CVE-2026-76519 Cisco Secure Email Gateway Relative Path Traversal Vulnerability CVE-2026-105133 Ahsay AhsayCBS Improper Authentication Vulnerability&nbsp; CVE-2026-105134 Ahsay AhsayCBS Command Injection Vulnerability&nbsp; These ty"
     }
   ]
 }
