@@ -1,7 +1,7 @@
 {
-  "lastGenerated": "2026-12-06T08:43:15+01:00",
-  "sourceReview": "2026-12-06T08:42:53+01:00",
-  "count": 46,
+  "lastGenerated": "2026-12-06T21:39:00+01:00",
+  "sourceReview": "2026-12-06T21:38:08+01:00",
+  "count": 45,
   "publicationPolicy": "Solo cola de revisión. Prohibida la incorporación automática a incidents.json, incidents.js o RSS editorial.",
   "items": [
     {
@@ -14,27 +14,6 @@
       "categoryHint": "otro",
       "score": 60,
       "reason": "Revisar el aviso y comprobar que describe un caso concreto, no una guía general.",
-      "status": "pendiente de verificación humana",
-      "evidenceCount": 1,
-      "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",
-      "requires": [
-        "Confirmar hecho y fecha con fuente primaria",
-        "Identificar organización y alcance real",
-        "Distinguir acceso, exposición y exfiltración",
-        "Añadir recomendaciones comprobables",
-        "Aprobar ficha editorial antes de publicar"
-      ]
-    },
-    {
-      "id": "3d7f7c58cbe0781568d5",
-      "title": "2026-015: Critical Vulnerability in Multiple Atlassian Products",
-      "source": "CERT-EU",
-      "sourceType": "official",
-      "sourceUrl": "https://cert.europa.eu/publications/security-advisories/2026-015",
-      "published": "2026-10-07",
-      "categoryHint": "vulnerabilidad",
-      "score": 43,
-      "reason": "Puede describir una vulnerabilidad; normalmente debe permanecer en Security Advisories.",
       "status": "pendiente de verificación humana",
       "evidenceCount": 1,
       "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",
