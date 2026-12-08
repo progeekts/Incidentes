@@ -44,13 +44,13 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-07T09:26:11+01:00",
-      "nextCheck": "2026-12-08T09:26:11+01:00",
+      "lastChecked": "2026-12-08T19:40:18+01:00",
+      "nextCheck": "2026-12-09T19:40:18+01:00",
       "pendingEvidence": [],
       "sources": [
         {
           "ok": false,
-          "reason": "Contenido demasiado grande para comparación",
+          "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>",
           "url": "https://www.incibe.es/ciudadania/avisos/correos-y-sms-suplantan-la-dgt-para-robar-tus-datos-con-falsas-multas"
         }
       ]
@@ -59,8 +59,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-04T21:56:47+01:00",
-      "nextCheck": "2026-12-07T21:56:47+01:00",
+      "lastChecked": "2026-12-08T19:40:18+01:00",
+      "nextCheck": "2026-12-11T19:40:18+01:00",
       "pendingEvidence": [
         "https://corp.helpfeel.com/en/news/news-20260916",
         "https://corp.helpfeel.com/en/news/news-20260925"
@@ -73,7 +73,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "8003b16a8e35d1cdbe102398b70e94238f110e58591ebd82ee2fcad10fb82869",
+          "sha256": "0c421fca8be225e7f49ff2ebc0bdad9dfb92a3729ee2a488d25c37c0f599e452",
           "url": "https://corp.helpfeel.com/en/news/news-20260916"
         },
         {
@@ -83,7 +83,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "b580ec290bdd9e5bbe557ef0e092648773f3c0f2bf2705f9b14b4d27f2977552",
+          "sha256": "3cbf43892bf33b1ebb9b814dbd2f9a288df99245ec05ad1e4f7159cb922853ab",
           "url": "https://corp.helpfeel.com/en/news/news-20260925"
         }
       ]
@@ -92,8 +92,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-07T09:26:11+01:00",
-      "nextCheck": "2026-12-08T09:26:11+01:00",
+      "lastChecked": "2026-12-08T19:40:18+01:00",
+      "nextCheck": "2026-12-09T19:40:18+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -149,8 +149,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-07T09:26:11+01:00",
-      "nextCheck": "2026-12-08T09:26:11+01:00",
+      "lastChecked": "2026-12-08T19:40:18+01:00",
+      "nextCheck": "2026-12-09T19:40:18+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -169,8 +169,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-04T21:56:47+01:00",
-      "nextCheck": "2026-12-07T21:56:47+01:00",
+      "lastChecked": "2026-12-08T19:40:18+01:00",
+      "nextCheck": "2026-12-11T19:40:18+01:00",
       "pendingEvidence": [
         "https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8153669&companycode=services&lang=en-GB"
       ],
@@ -180,7 +180,7 @@
           "changed": false,
           "etag": "",
           "httpStatus": 200,
-          "lastModified": "Fri, 04 Dec 2026 20:56:50 GMT",
+          "lastModified": "Tue, 08 Dec 2026 18:40:19 GMT",
           "ok": true,
           "sha256": "39bff9c3464f32468b194cec6a45b6e6e74b4d6c30e8b4f652d532312d47eb2e",
           "url": "https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8153669&companycode=services&lang=en-GB"
@@ -218,8 +218,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-07T09:26:11+01:00",
-      "nextCheck": "2026-12-08T09:26:11+01:00",
+      "lastChecked": "2026-12-08T19:40:18+01:00",
+      "nextCheck": "2026-12-09T19:40:18+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -233,8 +233,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-07T09:26:11+01:00",
-      "nextCheck": "2026-12-08T09:26:11+01:00",
+      "lastChecked": "2026-12-08T19:40:18+01:00",
+      "nextCheck": "2026-12-09T19:40:18+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -336,18 +336,18 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-04T21:56:47+01:00",
-      "nextCheck": "2026-12-07T21:56:47+01:00",
+      "lastChecked": "2026-12-08T19:40:18+01:00",
+      "nextCheck": "2026-12-11T19:40:18+01:00",
       "pendingEvidence": [
         "https://workos.com/security/bulletins/october-30th-2026-data-security-incident"
       ],
       "sources": [
         {
           "baseline": false,
-          "changed": true,
+          "changed": false,
           "etag": "",
           "httpStatus": 200,
-          "lastModified": "Tue, 01 Dec 2026 19:57:36 GMT",
+          "lastModified": "Sun, 06 Dec 2026 15:05:21 GMT",
           "ok": true,
           "sha256": "ebfc4c395187118ec218691fbf21cb8f7adc6467abd85404973c87b72dd96715",
           "url": "https://workos.com/security/bulletins/october-30th-2026-data-security-incident"
@@ -358,8 +358,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-04T21:56:47+01:00",
-      "nextCheck": "2026-12-07T21:56:47+01:00",
+      "lastChecked": "2026-12-08T19:40:18+01:00",
+      "nextCheck": "2026-12-11T19:40:18+01:00",
       "pendingEvidence": [
         "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/",
         "https://www.cyberdaily.au/security/14410-digicert-discloses-security-event-says-customer-data-exposed"
@@ -372,7 +372,7 @@
           "httpStatus": 200,
           "lastModified": "Thu, 05 Nov 2026 16:12:46 GMT",
           "ok": true,
-          "sha256": "4ab4ad910c3927d543d30adf7f1ed7a32e0692a3e15b0f1b002d2b02dd0e7172",
+          "sha256": "366d8c1505f75bb2715b43de957dddea40fc9852afaf2eab75c458a402e3b743",
           "url": "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/"
         },
         {
@@ -382,7 +382,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "2a771edaa9705ed5b7ed559d784202b305301b48c4b098c55bc87ccb371b95c0",
+          "sha256": "9216c7ee35ae1125ce123601fd5b7920aa8ef30cbdd9cbcdb378cbf6bc90b440",
           "url": "https://www.cyberdaily.au/security/14410-digicert-discloses-security-event-says-customer-data-exposed"
         }
       ]
@@ -391,8 +391,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-04T21:56:47+01:00",
-      "nextCheck": "2026-12-07T21:56:47+01:00",
+      "lastChecked": "2026-12-08T19:40:18+01:00",
+      "nextCheck": "2026-12-11T19:40:18+01:00",
       "pendingEvidence": [
         "https://support.msecure.com/en/support/discussions/topics/36000038998/page/1?url_locale=en",
         "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
@@ -405,7 +405,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "2ad4da53a67265fb69558ff5a33e68f7387993b3240a6f66d76dfa63ced35f8e",
+          "sha256": "c54418195afc7b0b60dd6ef404e5be76aafd3a768e9798035a4a416c12938c15",
           "url": "https://support.msecure.com/en/support/discussions/topics/36000038998/page/1?url_locale=en"
         },
         {
@@ -415,7 +415,7 @@
           "httpStatus": 200,
           "lastModified": "Wed, 04 Nov 2026 16:00:19 GMT",
           "ok": true,
-          "sha256": "637eae744d769acf84c7531777a24a174cbc494413f8b0aef8c35197650a679a",
+          "sha256": "ce00b02828e998f0517bb6130c3982d852e0c9423a3c4ba28cda64c65f3d2877",
           "url": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
         }
       ]
@@ -468,7 +468,7 @@
       ]
     }
   },
-  "lastRun": "2026-12-08T03:12:20+01:00",
+  "lastRun": "2026-12-08T19:40:18+01:00",
   "lastRunCount": 10,
   "pendingCount": 11,
   "policy": {
@@ -478,6 +478,6 @@
     "maxSourcesPerIncident": 2,
     "note": "Las señales por cambios remotos requieren verificación; no actualizan los incidentes."
   },
-  "remainingDue": 5,
+  "remainingDue": 0,
   "version": 1
 }

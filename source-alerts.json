@@ -1,14 +1,14 @@
 {
-  "lastReview": "2026-12-08T03:12:06+01:00",
+  "lastReview": "2026-12-08T19:39:28+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "INCIBE-CERT": {
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "CERT-EU": {
       "ok": true,
