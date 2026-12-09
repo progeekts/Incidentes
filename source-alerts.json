@@ -1,14 +1,14 @@
 {
-  "lastReview": "2026-12-08T19:39:28+01:00",
+  "lastReview": "2026-12-09T12:35:17+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": false,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "ok": true,
+      "count": 10
     },
     "INCIBE-CERT": {
-      "ok": false,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "ok": true,
+      "count": 10
     },
     "CERT-EU": {
       "ok": true,
@@ -102,6 +102,30 @@
       "summary": "Chantajes de sextorsión a través de correos electrónicos Mar, 10/03/2026 - 09:35 Aviso Recursos Afectados Cualquier usuario que haya recibido un correo electrónico y haya seguido las instrucciones que indica el ciberdelincuente en el correo. Descripción Se ha detectado una campaña masiva de correos electrónicos de sextorsión que amenaza con difundir supuestos vídeos íntimos a los contactos del destinatario. Los estafadores exigen pagos en Bitcoin"
     },
     {
+      "id": "22f482185f593b8a5aa2",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de Schneider Electric",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-schneider-15",
+      "published": "Wed, 09 Dec 2026 09:27:11 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de Schneider Electric Mié, 09/12/2026 - 10:27 Aviso SCI Recursos Afectados CODESYS Control. Todas las versiones de Battery Energy Storage System (BESS), EcoStruxure Microgrid Operations – Medium (EMO-M), Modicon LMC078, M241, M251, M258/LMC058, M262 y M660, y PacDrive 3 LMC Eco, Pro y Pro2. Brotli. CIPOptimize 25.1 y 26.1, EcoSUI WebHMI anterior a 5.1.0.0, Plant iT y Plant Integrate iT desde 9.70, Plant iT "
+    },
+    {
+      "id": "d50f69dd2a87c9650077",
+      "source": "INCIBE-CERT",
+      "title": "Uso de memoria liberada en productos de WAGO",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-memoria-liberada-en-productos-de-wago",
+      "published": "Wed, 09 Dec 2026 09:20:24 +0000",
+      "summary": "Uso de memoria liberada en productos de WAGO Mié, 09/12/2026 - 10:20 Aviso SCI Recursos Afectados Equipos con wago_os_linux y firmware anterior a 4.10.4 (FW32). Los signos de interrogación representan las variantes de las referencias del fabricante. CC100 (0751-9?0?). Edge Controller (0752-8303-8000-0002). PFC100 G2 (0750-811?-????-????) y PFC200 G2 (0750-821?-????-????). PFC300 (0750-8302). TP600 (0762-420?-8000-000?, 0762-430?-8000-000?, 0762-5"
+    },
+    {
+      "id": "f143e92e4e611ecde4f9",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en HEOS de Harman",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-heos-de-harman",
+      "published": "Wed, 09 Dec 2026 09:15:10 +0000",
+      "summary": "Múltiples vulnerabilidades en HEOS de Harman Mié, 09/12/2026 - 10:15 Aviso SCI Recursos Afectados Dispositivos HEOS basados en la plataforma AIOS-6 con firmware anterior a 3.139.175. Descripción Harman, en coordinación con CERT@VDE, ha publicado 2 vulnerabilidades de severidad crítica en el proceso de actualización de HEOS. Un atacante sin autenticar con acceso de red al equipo podría instalar una versión manipulada del sistema, ejecutar código c"
+    },
+    {
       "id": "2cf4ee751e813a24ee26",
       "source": "INCIBE-CERT",
       "title": "Desbordamiento de búfer en productos de B&R",
@@ -158,28 +182,12 @@
       "summary": "Múltiples vulnerabilidades en DCMTK de OFFIS Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados OFFIS DCMTK (DICOM Toolkit) desde 3.5.4 hasta 3.7.0, ambas versiones incluidas. Descripción Abhinav Agarwal ha informado sobre 2 vulnerabilidades en DCMTK de OFFIS, 1 de severidad crítica y 1 media. Un atacante sin autenticar podría borrar o sustituir objetos DICOM en un área de almacenamiento de solo lectura. El segundo fallo podría hacer que la lim"
     },
     {
-      "id": "b0bd4f83b0befee1803a",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de Innovar Healthcare",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-innovar-healthcare",
-      "published": "Wed, 02 Dec 2026 08:41:28 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de Innovar Healthcare Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados Innovar Healthcare BridgeLink anterior a 26.3.1. NextGen Healthcare Mirth Connect anterior a 4.7.0 para el fallo crítico. Se incluye hasta 4.7.1 para los fallos relativos al almacén de claves y a la política de contraseñas. En Mirth Connect, la afectación del almacén de claves se limita a la imagen oficial de Docker. Open Integration"
-    },
-    {
-      "id": "19e59f682512ccc9d93a",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmueller",
-      "published": "Wed, 02 Dec 2026 08:41:27 +0000",
-      "summary": "Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados u-link VPN-Client para Windows desde 2.0.0 incluida hasta 3.0.31 excluida, distribuido con las siguientes referencias: U-LINK-50-DEVICES-1Y (2870090000), U-LINK-100-DEVICES-1Y (2870100000), U-LINK-250-DEVICES-1Y (2870110000) y U-LINK-500-DEVICES-1Y (2870120000). U-LINK-1-CONNECTION-1Y (2870130000), U-LINK-CNSERVER-1Y (2870140000), U"
-    },
-    {
-      "id": "31a1900387281cd27a9e",
-      "source": "INCIBE-CERT",
-      "title": "Desbordamiento de búfer en AL1590 de ifm",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-al1590-de-ifm",
-      "published": "Wed, 02 Dec 2026 08:41:26 +0000",
-      "summary": "Desbordamiento de búfer en AL1590 de ifm Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados ifm AL1590 con firmware 1.7.0.2 o anterior. Descripción ifm, en colaboración con CERT@VDE, ha informado sobre 1 vulnerabilidad de severidad crítica en el dispositivo AL1590. Si el equipo procesara datos comprimidos con Brotli controlados por un atacante, este podría provocar la caída del proceso, leer o alterar datos de su memoria o ejecutar código con l"
+      "id": "fc5d3cebeb67143e814a",
+      "source": "CERT-EU",
+      "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+      "published": "Wed, 09 Dec 2026 10:16:02 CET",
+      "summary": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code execution vulnerability in ASP.NET on .NET Framework - CVE-2026-145705 (dubbed iis2bleed), a high severity information disclosure vulnerability in HTTP.sys that can leak \"web.config\" contents. When Microsoft published"
     },
     {
       "id": "9ceaf7931d7edcb5080d",
@@ -254,14 +262,6 @@
       "summary": "On 5 October 2026, Atlassian published a security advisory addressing a critical arbitrary file access vulnerability. It affects Bitbucket Data Center, Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center, Crowd Data Center, Crucible and Fisheye. CERT-EU strongly recommends upgrading all affected installations to a fixed version as soon as possible, starting with instances accessible from the "
     },
     {
-      "id": "4f7cf02e8c7473e632a3",
-      "source": "CERT-EU",
-      "title": "2026-014: Critical Vulnerabilities in Citrix NetScaler ADC and Gateway",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-014/",
-      "published": "Sun, 27 Sep 2026 19:40:52 CEST",
-      "summary": "On 27 September 2026, Citrix published a security bulletin addressing 8 vulnerabilities affecting customer-managed Citrix NetScaler ADC and Citrix NetScaler Gateway, among which 2 critical unauthenticated Remote Code Execution (RCE) vulnerabilities. Citrix has confirmed active exploitation of these 2 critical vulnerabilities in the wild. CERT-EU recommends updating affected software and running a compromise assessment on those exposed on the inte"
-    },
-    {
       "id": "0e3642a4ec95bde4f42a",
       "source": "CISA",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -291,7 +291,7 @@
       "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
       "published": "Mon, 30 Nov 26 12:00:00 +0000",
-      "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities. As of November 2026, CISA has observed and resp"
+      "summary": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity.&nbsp; Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI"
     },
     {
       "id": "1a4a41cfd9dea6d0b71b",
