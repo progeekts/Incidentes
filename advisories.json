@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-10T04:14:30+01:00",
+  "lastReview": "2026-12-10T23:58:07+01:00",
   "sourceStatus": {
     "GitHub Advisory Database": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "CISA KEV": {
       "ok": true,
-      "count": 1821
+      "count": 1825
     }
   },
   "note": "Catálogo parcial y acumulativo: 300 advisories por consulta (máximo histórico local 1200). La ausencia en CISA KEV no implica ausencia de explotación.",
@@ -279,6 +279,24 @@
       "exploited": false,
       "exploitationStatus": "No confirmado por este catálogo",
       "url": "https://github.com/advisories/GHSA-f3q6-ghr7-mw27",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-c5hg-8685-jpp7",
+      "cve": "CVE-2026-133296",
+      "title": "Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
+      "product": "Microsoft.AspNetCore.App.Runtime.linux-arm, Microsoft.AspNetCore.App.Runtime.linux-arm64, Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+      "ecosystem": "nuget",
+      "severity": "low",
+      "cvss": 3.7,
+      "published": "2026-12-10",
+      "fixed": "10.0.16, 11.0.1",
+      "affected": "= 11.0.0, >= 10.0.0, < 10.0.16",
+      "summary": "## Executive summary  Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.  Kestrel request-body minimum data rate enforcement for HTTP/2 and HTTP/3 can be evaded by slow streams on a connection, allowing a denial of service.  ## Announcement  Announcement for this issue can be found at https://github.com/dotnet/announcements/issues/540  ## CVSS Details  - **Version:** 3.1 - **Severity:** Low - **Score:** 3.7 ",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-c5hg-8685-jpp7",
       "source": "GitHub Advisory Database",
       "highlight": false
     },
