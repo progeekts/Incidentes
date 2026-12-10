@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-09T12:35:17+01:00",
+  "lastReview": "2026-12-10T04:14:18+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
@@ -102,6 +102,22 @@
       "summary": "Chantajes de sextorsión a través de correos electrónicos Mar, 10/03/2026 - 09:35 Aviso Recursos Afectados Cualquier usuario que haya recibido un correo electrónico y haya seguido las instrucciones que indica el ciberdelincuente en el correo. Descripción Se ha detectado una campaña masiva de correos electrónicos de sextorsión que amenaza con difundir supuestos vídeos íntimos a los contactos del destinatario. Los estafadores exigen pagos en Bitcoin"
     },
     {
+      "id": "a1d12e6fe72d5b94ef45",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de METZ CONNECT",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-metz-connect",
+      "published": "Wed, 09 Dec 2026 10:42:49 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de METZ CONNECT Mié, 09/12/2026 - 11:42 Aviso SCI Recursos Afectados EWIO2-BM (110904), EWIO2-M (110930) y EWIO2-M-BM (110935) con firmware anterior a 3.0.0. Descripción kta1kri ha informado sobre 8 vulnerabilidades, 4 de severidad crítica, 1 alta y 3 medias, en el firmware EWIO2 de METZ CONNECT, en coordinación con CERT@VDE. Un atacante podría eludir la autenticación, obtener credenciales, manipular las co"
+    },
+    {
+      "id": "66ac8227f1ae3e624960",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis-0",
+      "published": "Wed, 09 Dec 2026 10:21:28 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de Wiesemann &amp; Theis Mié, 09/12/2026 - 11:21 Aviso SCI Recursos Afectados Controladores con MariaDB instalado y las siguientes versiones de firmware . FTP Data Station 3 (50543), anteriores a 1.31. Motherbox 3 (50504), anteriores a 1.51. pure.box 3 (50518), Serial (50520), USB (50519) y Serial / USB (50521), anteriores a 1.84. pure.box 5 2xNW (50525), anteriores a 2.00. rule.box Digital (57920), Serial "
+    },
+    {
       "id": "22f482185f593b8a5aa2",
       "source": "INCIBE-CERT",
       "title": "Múltiples vulnerabilidades en productos de Schneider Electric",
@@ -164,22 +180,6 @@
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-airlink-os-de-semtech",
       "published": "Wed, 02 Dec 2026 08:41:31 +0000",
       "summary": "Múltiples vulnerabilidades en AirLink OS de Semtech Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados AirLink OS anterior a 6.1.0.39 para el fallo de confianza en certificados. El fallo de autenticación afecta a esas mismas versiones cuando el equipo funciona en modo AMM. AirLink OS desde 5.0.0 incluida hasta 6.1.0.39 excluida para el fallo del gestor de contenedores. AirLink OS anterior a 6.2.0 para el fallo del núcleo Linux. Esto incluye la "
-    },
-    {
-      "id": "5dfd7e3512c0a0457b5b",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de Phoenix Contact",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-phoenix-11",
-      "published": "Wed, 02 Dec 2026 08:41:30 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de Phoenix Contact Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados TC ROUTER 4002T-4G EU (1234352), 4102T-4G EU WLAN (1234353) y 4202T-4G EU WLAN (1234354), con firmware anterior a 5.0.72.105. FL TIMESERVER NTP (1107132), con firmware anterior a 5.0.71.105. CLOUD CLIENT 2002T-4G EU (1234355), 2002T-WLAN (1234360) y 2102T-4G EU WLAN (1234357), hasta 4.6.73.105 incluida. TC EXTENDER 4001 ETH-1S (2702253)"
-    },
-    {
-      "id": "f7bb5370f767abfc69f3",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en DCMTK de OFFIS",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-dcmtk-de-offis",
-      "published": "Wed, 02 Dec 2026 08:41:29 +0000",
-      "summary": "Múltiples vulnerabilidades en DCMTK de OFFIS Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados OFFIS DCMTK (DICOM Toolkit) desde 3.5.4 hasta 3.7.0, ambas versiones incluidas. Descripción Abhinav Agarwal ha informado sobre 2 vulnerabilidades en DCMTK de OFFIS, 1 de severidad crítica y 1 media. Un atacante sin autenticar podría borrar o sustituir objetos DICOM en un área de almacenamiento de solo lectura. El segundo fallo podría hacer que la lim"
     },
     {
       "id": "fc5d3cebeb67143e814a",
@@ -260,6 +260,14 @@
       "url": "https://cert.europa.eu/publications/security-advisories/2026-015/",
       "published": "Wed, 07 Oct 2026 09:52:48 CEST",
       "summary": "On 5 October 2026, Atlassian published a security advisory addressing a critical arbitrary file access vulnerability. It affects Bitbucket Data Center, Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center, Crowd Data Center, Crucible and Fisheye. CERT-EU strongly recommends upgrading all affected installations to a fixed version as soon as possible, starting with instances accessible from the "
+    },
+    {
+      "id": "c7da010ead1f8a499c44",
+      "source": "CISA",
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "published": "Wed, 09 Dec 26 12:00:00 +0000",
+      "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability&nbsp; CVE-2026-131530 &nbsp;Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability&nbsp; CVE-2026-142748 Micro"
     },
     {
       "id": "0e3642a4ec95bde4f42a",
@@ -454,20 +462,20 @@
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog and updated the PHP Alert, Critical Vulnerabilities in PHP Require Immediate Patching : &nbsp; CVE-2026-109618 – PHP Memory Corruption Vulnerability&nbsp; CVE-2026-109619 – PHP Stale Internal Request-State Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal ent"
     },
     {
-      "id": "87bf34b6e070a9474032",
-      "source": "CISA",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "published": "Fri, 23 Oct 26 12:00:00 +0000",
-      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-114625 Arista VeloCloud Orchestrator SQL Injection Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes "
-    },
-    {
       "id": "ce87e3f627c6f42f08a7",
       "source": "CISA",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog-0",
       "published": "Fri, 23 Oct 26 12:00:00 +0000",
       "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-110447 Collabora Online – Built-in CODE Server OS Command Injection Vulnerability&nbsp; This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Bas"
+    },
+    {
+      "id": "87bf34b6e070a9474032",
+      "source": "CISA",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/10/23/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "published": "Fri, 23 Oct 26 12:00:00 +0000",
+      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-114625 Arista VeloCloud Orchestrator SQL Injection Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes "
     },
     {
       "id": "f778ef1a30ddc9386885",
@@ -492,14 +500,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "published": "Fri, 16 Oct 26 12:00:00 +0000",
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2025-61624 Fortinet Multiple Products Path Traversal Vulnerability CVE-2026-102764 BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp;"
-    },
-    {
-      "id": "90ef0f2bf47ec9ed6075",
-      "source": "CISA",
-      "title": "CISA Urges Patching Critical Vulnerability in BeyondTrust Remote Support",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/10/16/cisa-urges-patching-critical-vulnerability-beyondtrust-remote-support",
-      "published": "Fri, 16 Oct 26 12:00:00 +0000",
-      "summary": "CISA is aware of critical authentication bypass vulnerability CVE-2026-102764 , affecting BeyondTrust Remote Support (formerly Bomgar) versions 26.2.3 and earlier. Patches are available for supported versions (24.3.1 and later); organizations using older versions must upgrade first. Cyber threat actors are actively exploiting the vulnerability to gain initial access, then establishing persistence, escalating privileges, and moving laterally. CISA"
     }
   ]
 }
