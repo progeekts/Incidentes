@@ -1,14 +1,14 @@
 {
-  "lastReview": "2026-12-10T23:56:46+01:00",
+  "lastReview": "2026-12-11T16:16:50+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": false,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "ok": true,
+      "count": 10
     },
     "INCIBE-CERT": {
-      "ok": false,
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 10
     },
     "CERT-EU": {
       "ok": true,
@@ -102,6 +102,62 @@
       "summary": "Chantajes de sextorsión a través de correos electrónicos Mar, 10/03/2026 - 09:35 Aviso Recursos Afectados Cualquier usuario que haya recibido un correo electrónico y haya seguido las instrucciones que indica el ciberdelincuente en el correo. Descripción Se ha detectado una campaña masiva de correos electrónicos de sextorsión que amenaza con difundir supuestos vídeos íntimos a los contactos del destinatario. Los estafadores exigen pagos en Bitcoin"
     },
     {
+      "id": "4936b21d7e6a32cae0d7",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en PowerPanel Business Edition de CyberPower",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-powerpanel-business-edition-de-cyberpower",
+      "published": "Fri, 11 Dec 2026 09:29:43 +0000",
+      "summary": "Múltiples vulnerabilidades en PowerPanel Business Edition de CyberPower Vie, 11/12/2026 - 10:29 Aviso SCI Recursos Afectados CyberPower PowerPanel Business Edition (PPBE), versión 4.12.4. Descripción Nathe ha informado a CyberPower Systems y a CISA sobre 2 vulnerabilidades en PowerPanel Business Edition (PPBE), 1 de severidad crítica y 1 alta. Un usuario autenticado podría cargar archivos de cualquier tipo en el sistema. En Windows, un administra"
+    },
+    {
+      "id": "b87cb7fcf4d3ea72bf57",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en SkyView HDX EFIS de Dynon",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-skyview-hdx-efis-de-dynon",
+      "published": "Fri, 11 Dec 2026 09:25:04 +0000",
+      "summary": "Múltiples vulnerabilidades en SkyView HDX EFIS de Dynon Vie, 11/12/2026 - 10:25 Aviso SCI Recursos Afectados SkyView HDX SV-HDX1100, versión 16.7.2.12073 y anteriores. SkyView HDX SV-HDX800, versión 16.7.2.12073 y anteriores. Descripción Dolev Aviv, de CYVIATION, ha informado a CISA sobre 4 vulnerabilidades de severidad alta en el sistema electrónico de instrumentos de vuelo SkyView HDX de Dynon. Un atacante con acceso local o a la red adyacente "
+    },
+    {
+      "id": "bab3472dd7a60fdf45aa",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en Logger1000A de Sungrow",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-logger1000a-de-sungrow",
+      "published": "Fri, 11 Dec 2026 09:19:40 +0000",
+      "summary": "Múltiples vulnerabilidades en Logger1000A de Sungrow Vie, 11/12/2026 - 10:19 Aviso SCI Recursos Afectados Sungrow Logger1000A con versiones de firmware anteriores a LOGGER-SV300.001.00.P065B002. Descripción Sungrow ha publicado 4 vulnerabilidades en el registrador de datos Logger1000A, 3 de severidad crítica y 1 alta según los vectores CVSS 4.0 de CISA. Un investigador anónimo informó de los fallos a esta agencia. Un atacante podría acceder sin a"
+    },
+    {
+      "id": "5d71a963972515722570",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en SureLine de Sunhillo",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-sureline-de-sunhillo",
+      "published": "Fri, 11 Dec 2026 09:14:00 +0000",
+      "summary": "Múltiples vulnerabilidades en SureLine de Sunhillo Vie, 11/12/2026 - 10:14 Aviso SCI Recursos Afectados Sunhillo SureLine, todas las versiones anteriores a la 9.1.5. Descripción Ian Brenner, Shannon Francis y Brian O'Hare, de FAA AIS, han informado a CISA sobre 3 de las 6 vulnerabilidades que afectan a SureLine de Sunhillo. Bruno Alvarenga, Rafael Salema, Allan Victor, Mateus Romão y Ewerton Reis han identificado las otras 3. De las 6 vulnerabili"
+    },
+    {
+      "id": "5783b6efaf24724c7f00",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de Janitza",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-janitza",
+      "published": "Fri, 11 Dec 2026 09:01:17 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de Janitza Vie, 11/12/2026 - 10:01 Aviso SCI Recursos Afectados Serie UMG 500 PRO, modelos UMG 509-PRO y UMG 512-PRO, con firmware r5.030 o anterior. Serie UMG 600 PRO, modelos UMG 604-PRO y UMG 605-PRO, con firmware r5.030 o anterior. Descripción Janitza, en coordinación con CERT@VDE, ha publicado 2 vulnerabilidades de severidad crítica en los analizadores de redes eléctricas de las series UMG 500 PRO y UM"
+    },
+    {
+      "id": "ff277b8ca618f207539d",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en HikCentral Professional de Hikvision",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hikcentral-professional-de-hikvision",
+      "published": "Thu, 10 Dec 2026 09:04:54 +0000",
+      "summary": "Múltiples vulnerabilidades en HikCentral Professional de Hikvision Jue, 10/12/2026 - 10:04 Aviso SCI Recursos Afectados Las versiones afectadas de HikCentral Professional dependen de la vulnerabilidad. Los intervalos incluyen ambos extremos. Desde V2.0 hasta V3.1.1 para CVE-2026-57591 y CVE-2026-57594. Desde V2.3.0 hasta V3.1.1 para CVE-2026-57593. Desde V2.6.0 hasta V3.1.1 para CVE-2026-57592. Descripción @quynv35 y @nhiephon, de Apex Orion, Pan"
+    },
+    {
+      "id": "a62a7c820752dae4068c",
+      "source": "INCIBE-CERT",
+      "title": "Boletín de seguridad de Siemens: diciembre de 2026",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-siemens",
+      "published": "Wed, 09 Dec 2026 12:21:12 +0000",
+      "summary": "Boletín de seguridad de Siemens: diciembre de 2026 Mié, 09/12/2026 - 13:21 Aviso SCI Recursos Afectados debsbom, versiones anteriores a V0.11.0. SIMATIC Drive Controller CPU 1504D TF y 1507D TF, todas las versiones. SIMATIC ET 200SP Open Controller CPU 1515SP PC, PC2 y PC3, incluidas las variantes SIPLUS, todas las versiones afectadas indicadas por el fabricante. SIMATIC S7-1200 G2 CPU 1212C, 1212FC, 1214C y 1214FC, versiones anteriores a V4.2. S"
+    },
+    {
       "id": "a1d12e6fe72d5b94ef45",
       "source": "INCIBE-CERT",
       "title": "Múltiples vulnerabilidades en productos de METZ CONNECT",
@@ -124,62 +180,6 @@
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-schneider-15",
       "published": "Wed, 09 Dec 2026 09:27:11 +0000",
       "summary": "Múltiples vulnerabilidades en productos de Schneider Electric Mié, 09/12/2026 - 10:27 Aviso SCI Recursos Afectados CODESYS Control. Todas las versiones de Battery Energy Storage System (BESS), EcoStruxure Microgrid Operations – Medium (EMO-M), Modicon LMC078, M241, M251, M258/LMC058, M262 y M660, y PacDrive 3 LMC Eco, Pro y Pro2. Brotli. CIPOptimize 25.1 y 26.1, EcoSUI WebHMI anterior a 5.1.0.0, Plant iT y Plant Integrate iT desde 9.70, Plant iT "
-    },
-    {
-      "id": "d50f69dd2a87c9650077",
-      "source": "INCIBE-CERT",
-      "title": "Uso de memoria liberada en productos de WAGO",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-memoria-liberada-en-productos-de-wago",
-      "published": "Wed, 09 Dec 2026 09:20:24 +0000",
-      "summary": "Uso de memoria liberada en productos de WAGO Mié, 09/12/2026 - 10:20 Aviso SCI Recursos Afectados Equipos con wago_os_linux y firmware anterior a 4.10.4 (FW32). Los signos de interrogación representan las variantes de las referencias del fabricante. CC100 (0751-9?0?). Edge Controller (0752-8303-8000-0002). PFC100 G2 (0750-811?-????-????) y PFC200 G2 (0750-821?-????-????). PFC300 (0750-8302). TP600 (0762-420?-8000-000?, 0762-430?-8000-000?, 0762-5"
-    },
-    {
-      "id": "f143e92e4e611ecde4f9",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en HEOS de Harman",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-heos-de-harman",
-      "published": "Wed, 09 Dec 2026 09:15:10 +0000",
-      "summary": "Múltiples vulnerabilidades en HEOS de Harman Mié, 09/12/2026 - 10:15 Aviso SCI Recursos Afectados Dispositivos HEOS basados en la plataforma AIOS-6 con firmware anterior a 3.139.175. Descripción Harman, en coordinación con CERT@VDE, ha publicado 2 vulnerabilidades de severidad crítica en el proceso de actualización de HEOS. Un atacante sin autenticar con acceso de red al equipo podría instalar una versión manipulada del sistema, ejecutar código c"
-    },
-    {
-      "id": "2cf4ee751e813a24ee26",
-      "source": "INCIBE-CERT",
-      "title": "Desbordamiento de búfer en productos de B&R",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-productos-de-br",
-      "published": "Fri, 04 Dec 2026 08:36:01 +0000",
-      "summary": "Desbordamiento de búfer en productos de B&amp;R Vie, 04/12/2026 - 09:36 Aviso SCI Recursos Afectados mapp View: versiones anteriores a 6.8.2 (solo el componente de ingeniería de B&amp;R Automation Studio; las aplicaciones compiladas no están afectadas). APROL: todas las versiones. PPC80, PPT50, PPC50, PPT80, PFT51, PFT50, PPT30 y Terminal OS: todas las versiones, únicamente el navegador Chromium. Descripción B&amp;R ha publicado 1 vulnerabilidad "
-    },
-    {
-      "id": "8055712e5e920fa26517",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de Helmholz",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-helmholz-4",
-      "published": "Thu, 03 Dec 2026 10:40:00 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de Helmholz Jue, 03/12/2026 - 11:40 Aviso SCI Recursos Afectados REX200 y REX250, con firmware desde la versión 6.0.0 hasta las anteriores a la 9.0.0. Descripción Helmholz, en coordinación con CERT@VDE, ha publicado 6 vulnerabilidades en los routers industriales REX200 y REX250, 1 de severidad crítica, 4 altas y 1 media. Un atacante remoto sin autenticar podría modificar la configuración del equipo mediante"
-    },
-    {
-      "id": "383e8321988641de18cd",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de MB connect line",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-mb-connect-line-5",
-      "published": "Thu, 03 Dec 2026 10:39:59 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de MB connect line Jue, 03/12/2026 - 11:39 Aviso SCI Recursos Afectados mbNET y mbNET.rokey, con firmware desde la versión 6.0.0 hasta las anteriores a la 9.0.0. mbNET.mini, con firmware desde la versión 3.0.0 hasta las anteriores a la 3.0.4. Descripción MB connect line en coordinación con CERT@VDE, ha publicado 6 vulnerabilidades en los routers industriales de MB connect line, 1 de severidad crítica, 4 alt"
-    },
-    {
-      "id": "184385a55f46ddbbcf67",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de ABB",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-abb-10",
-      "published": "Thu, 03 Dec 2026 10:39:57 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de ABB Jue, 03/12/2026 - 11:39 Aviso SCI Recursos Afectados MNS Digital Gateway/MLink HW2/3, versión 1TGE131172R0010 y anteriores. ABB Ability Edgenius Gateway y Edgenius Server, versión 3.2.4.1 y anteriores, cuando utilicen Dashboard, Streaming Calculation Engine, Structuring Tool o Principal Manager. ABB Ability APM Predict, versión 25.2.1 y anteriores. ABB Ability AssetInsight 2.0 y 2.1 sobre OPTIMAX 6.3"
-    },
-    {
-      "id": "16279423d6dd96ac90eb",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en AirLink OS de Semtech",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-airlink-os-de-semtech",
-      "published": "Wed, 02 Dec 2026 08:41:31 +0000",
-      "summary": "Múltiples vulnerabilidades en AirLink OS de Semtech Mié, 02/12/2026 - 09:41 Aviso SCI Recursos Afectados AirLink OS anterior a 6.1.0.39 para el fallo de confianza en certificados. El fallo de autenticación afecta a esas mismas versiones cuando el equipo funciona en modo AMM. AirLink OS desde 5.0.0 incluida hasta 6.1.0.39 excluida para el fallo del gestor de contenedores. AirLink OS anterior a 6.2.0 para el fallo del núcleo Linux. Esto incluye la "
     },
     {
       "id": "ded8e2bcb331244d7e26",
