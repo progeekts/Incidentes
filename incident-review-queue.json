@@ -1,6 +1,6 @@
 {
-  "lastGenerated": "2026-12-11T16:17:31+01:00",
-  "sourceReview": "2026-12-11T16:16:50+01:00",
+  "lastGenerated": "2026-12-12T10:42:52+01:00",
+  "sourceReview": "2026-12-12T10:42:22+01:00",
   "count": 50,
   "publicationPolicy": "Solo cola de revisión. Prohibida la incorporación automática a incidents.json, incidents.js o RSS editorial.",
   "items": [
@@ -35,27 +35,6 @@
       "categoryHint": "otro",
       "score": 43,
       "reason": "Revisar el aviso y comprobar que describe un caso concreto, no una guía general.",
-      "status": "pendiente de verificación humana",
-      "evidenceCount": 1,
-      "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",
-      "requires": [
-        "Confirmar hecho y fecha con fuente primaria",
-        "Identificar organización y alcance real",
-        "Distinguir acceso, exposición y exfiltración",
-        "Añadir recomendaciones comprobables",
-        "Aprobar ficha editorial antes de publicar"
-      ]
-    },
-    {
-      "id": "f778ef1a30ddc9386885",
-      "title": "Critical Vulnerabilities in PHP Require Immediate Patching",
-      "source": "CISA",
-      "sourceType": "official",
-      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/10/21/critical-vulnerabilities-php-require-immediate-patching",
-      "published": "2026-10-21",
-      "categoryHint": "vulnerabilidad",
-      "score": 43,
-      "reason": "Puede describir una vulnerabilidad; normalmente debe permanecer en Security Advisories.",
       "status": "pendiente de verificación humana",
       "evidenceCount": 1,
       "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",
@@ -803,11 +782,11 @@
       ]
     },
     {
-      "id": "0578992c795c5f0e1365",
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-      "source": "CISA",
+      "id": "2e6b2b76825afe6d7ee2",
+      "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+      "source": "CERT-EU",
       "sourceType": "official",
-      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "sourceUrl": "https://cert.europa.eu/publications/security-advisories/2026-027",
       "published": "2026-12-10",
       "categoryHint": "vulnerabilidad",
       "score": 43,
@@ -824,11 +803,11 @@
       ]
     },
     {
-      "id": "2e6b2b76825afe6d7ee2",
-      "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
-      "source": "CERT-EU",
+      "id": "507423f05a0cbf790ed8",
+      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+      "source": "CISA",
       "sourceType": "official",
-      "sourceUrl": "https://cert.europa.eu/publications/security-advisories/2026-027",
+      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
       "published": "2026-12-10",
       "categoryHint": "vulnerabilidad",
       "score": 43,
@@ -997,6 +976,27 @@
       "source": "INCIBE-CERT",
       "sourceType": "official",
       "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-sureline-de-sunhillo",
+      "published": "2026-12-11",
+      "categoryHint": "vulnerabilidad",
+      "score": 43,
+      "reason": "Puede describir una vulnerabilidad; normalmente debe permanecer en Security Advisories.",
+      "status": "pendiente de verificación humana",
+      "evidenceCount": 1,
+      "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",
+      "requires": [
+        "Confirmar hecho y fecha con fuente primaria",
+        "Identificar organización y alcance real",
+        "Distinguir acceso, exposición y exfiltración",
+        "Añadir recomendaciones comprobables",
+        "Aprobar ficha editorial antes de publicar"
+      ]
+    },
+    {
+      "id": "747319368ff03fcda81b",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "CISA",
+      "sourceType": "official",
+      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
       "published": "2026-12-11",
       "categoryHint": "vulnerabilidad",
       "score": 43,
