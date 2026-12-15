@@ -1,21 +1,47 @@
 {
-  "lastGenerated": "2026-12-14T15:22:24+01:00",
-  "sourceReview": "2026-12-14T15:21:20+01:00",
+  "lastGenerated": "2026-12-15T15:02:12+01:00",
+  "sourceReview": "2026-12-15T15:02:00+01:00",
   "count": 49,
   "disclaimer": "Candidatos encontrados en fuentes externas. No son incidentes confirmados ni exfiltraciones demostradas.",
   "items": [
     {
+      "id": "dd06adff2df5304d6e1a",
+      "title": "Múltiples vulnerabilidades en productos de Siemens",
+      "source": "INCIBE-CERT",
+      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-2",
+      "published": "2026-12-15",
+      "categoryHint": "vulnerabilidad",
+      "summary": "Múltiples vulnerabilidades en productos de Siemens Mar, 15/12/2026 - 09:21 Aviso SCI Recursos Afectados Las siguientes familias están afectadas por CVE-2026-142748 y CVE-2026-145705: Desigo CC, todas las versiones de las ramas V8, V9 y V10. SENTRON Powermanager, todas las versiones de las ramas V8, V9 y V10. SiPass, todas las versiones. Siveillance",
+      "status": "pendiente",
+      "verification": "No verificado individualmente",
+      "firstSeen": "2026-12-15T15:02:12+01:00",
+      "lastSeen": "2026-12-15T15:02:12+01:00"
+    },
+    {
+      "id": "4bd97124bb8962d19fff",
+      "title": "Evasión de autenticación en GX Works3 de Mitsubishi Electric",
+      "source": "INCIBE-CERT",
+      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric",
+      "published": "2026-12-15",
+      "categoryHint": "otro",
+      "summary": "Evasión de autenticación en GX Works3 de Mitsubishi Electric Mar, 15/12/2026 - 09:21 Aviso SCI Recursos Afectados GX Works3, todas las versiones. Descripción Arnav Gavli ha informado sobre 1 vulnerabilidad de severidad crítica en la función Block Password de GX Works3. Un atacante local con acceso a los archivos del proyecto podría eludir la protec",
+      "status": "pendiente",
+      "verification": "No verificado individualmente",
+      "firstSeen": "2026-12-15T15:02:12+01:00",
+      "lastSeen": "2026-12-15T15:02:12+01:00"
+    },
+    {
       "id": "38e359730ccf8f8cfa42",
-      "title": "Inyección de código en FactoryTalk Services Platform de Rockwell Automation",
+      "title": "[Actualización 15/12/2026] Inyección de código en FactoryTalk Services Platform de Rockwell Automation",
       "source": "INCIBE-CERT",
       "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-factorytalk-services-platform-de-rockwell-automation",
       "published": "2026-12-14",
       "categoryHint": "otro",
-      "summary": "Inyección de código en FactoryTalk Services Platform de Rockwell Automation Lun, 14/12/2026 - 09:26 Aviso SCI Recursos Afectados FactoryTalk Services Platform, versiones 6.60 y 17.00, cuando se haya instalado HistorianME Security Web Service o FactoryTalk System Status Portal y el sistema no disponga de la corrección de Microsoft .NET Framework. De",
+      "summary": "[Actualización 15/12/2026] Inyección de código en FactoryTalk Services Platform de Rockwell Automation Lun, 14/12/2026 - 09:26 Aviso SCI Recursos Afectados FactoryTalk Services Platform, versiones 6.60 y 17.00, cuando se haya instalado HistorianME Security Web Service o FactoryTalk System Status Portal y el sistema no disponga de la corrección de M",
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-14T15:22:24+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "bab3472dd7a60fdf45aa",
@@ -28,7 +54,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-11T16:17:31+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "b87cb7fcf4d3ea72bf57",
@@ -41,7 +67,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-11T16:17:31+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "747319368ff03fcda81b",
@@ -54,7 +80,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-12T10:42:52+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "5d71a963972515722570",
@@ -67,7 +93,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-11T16:17:31+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "5783b6efaf24724c7f00",
@@ -80,7 +106,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-11T16:17:31+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "4936b21d7e6a32cae0d7",
@@ -93,7 +119,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-11T16:17:31+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "ff277b8ca618f207539d",
@@ -106,7 +132,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-11T16:17:31+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "dc2b27ca8faded0f6608",
@@ -119,7 +145,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-10T23:58:07+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "dbb53dc85fcc30d5cefa",
@@ -132,7 +158,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-09T12:35:26+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "cc403c986b315675c906",
@@ -145,7 +171,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-10T23:58:07+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "523ccae46c240b1aaee5",
@@ -158,7 +184,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-10T23:58:07+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "507423f05a0cbf790ed8",
@@ -167,11 +193,11 @@
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
       "published": "2026-12-10",
       "categoryHint": "vulnerabilidad",
-      "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE",
+      "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp; Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, ",
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-12T10:42:52+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "2e6b2b76825afe6d7ee2",
@@ -184,7 +210,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-10T23:58:07+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "c7da010ead1f8a499c44",
@@ -197,7 +223,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-10T04:14:30+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "a62a7c820752dae4068c",
@@ -210,33 +236,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-11T16:17:31+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
-    },
-    {
-      "id": "a1d12e6fe72d5b94ef45",
-      "title": "Múltiples vulnerabilidades en productos de METZ CONNECT",
-      "source": "INCIBE-CERT",
-      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-metz-connect",
-      "published": "2026-12-09",
-      "categoryHint": "vulnerabilidad",
-      "summary": "Múltiples vulnerabilidades en productos de METZ CONNECT Mié, 09/12/2026 - 11:42 Aviso SCI Recursos Afectados EWIO2-BM (110904), EWIO2-M (110930) y EWIO2-M-BM (110935) con firmware anterior a 3.0.0. Descripción kta1kri ha informado sobre 8 vulnerabilidades, 4 de severidad crítica, 1 alta y 3 medias, en el firmware EWIO2 de METZ CONNECT, en coordinac",
-      "status": "pendiente",
-      "verification": "No verificado individualmente",
-      "firstSeen": "2026-12-10T04:14:30+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
-    },
-    {
-      "id": "66ac8227f1ae3e624960",
-      "title": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
-      "source": "INCIBE-CERT",
-      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis-0",
-      "published": "2026-12-09",
-      "categoryHint": "vulnerabilidad",
-      "summary": "Múltiples vulnerabilidades en productos de Wiesemann &amp; Theis Mié, 09/12/2026 - 11:21 Aviso SCI Recursos Afectados Controladores con MariaDB instalado y las siguientes versiones de firmware . FTP Data Station 3 (50543), anteriores a 1.31. Motherbox 3 (50504), anteriores a 1.51. pure.box 3 (50518), Serial (50520), USB (50519) y Serial / USB (5052",
-      "status": "pendiente",
-      "verification": "No verificado individualmente",
-      "firstSeen": "2026-12-10T04:14:30+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "5c361243f35c9adfa931",
@@ -249,7 +249,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-08T03:12:20+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "0e3642a4ec95bde4f42a",
@@ -262,7 +262,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-08T03:12:20+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "b9e90edbbeed782f4681",
@@ -275,7 +275,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-04T21:56:47+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "d76a77e192dd094aa812",
@@ -288,7 +288,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-04T09:00:16+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "1a4a41cfd9dea6d0b71b",
@@ -301,7 +301,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-01T03:23:29+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "0b0740aaeb421a037419",
@@ -314,7 +314,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-01T03:23:29+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "a939823268298b2351a6",
@@ -327,7 +327,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-27T22:24:30+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "c0fdeca5bfd2c130fa49",
@@ -340,7 +340,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-25T22:46:34+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "165729c3cbfbb2e3eb18",
@@ -353,7 +353,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-24T23:31:46+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "75ea09ea3e752e0248bf",
@@ -366,7 +366,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-24T00:58:56+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "b22eec5809ce5c9c44d6",
@@ -379,7 +379,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-20T21:28:51+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "3f2768aeffe25faeeca9",
@@ -392,7 +392,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T21:38:48+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "3c0757dea93563cf21aa",
@@ -405,7 +405,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T21:38:48+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "2bf6e3b53184cd104c37",
@@ -418,7 +418,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T21:38:48+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "37902359fb183e156991",
@@ -431,7 +431,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-17T22:00:47+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "2b90ef71fb0880376bf8",
@@ -444,7 +444,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T08:37:57+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "7b5dacba886b8db54898",
@@ -457,7 +457,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-14T07:34:40+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "19fffa6cad9e873bd6ac",
@@ -470,7 +470,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-12T21:00:41+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "f4b34728a6f8e3261976",
@@ -483,7 +483,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-11T07:36:01+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "b13d0e78edd1a3e70a4e",
@@ -496,7 +496,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T23:27:25+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "2e68c4969154600586c3",
@@ -509,7 +509,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "c5bfeedc9f8814604d6b",
@@ -522,7 +522,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "53ca9309f14b041c6790",
@@ -535,7 +535,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "f635e51b46992649ab09",
@@ -548,7 +548,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "e24342c52a0b2ee1fe64",
@@ -561,7 +561,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "22d2ccd53543886c59b8",
@@ -574,7 +574,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "f7763a757c0c37e729db",
@@ -587,7 +587,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "f6b4dc44bc2f931c0e19",
@@ -600,7 +600,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "ce87e3f627c6f42f08a7",
@@ -613,7 +613,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "87bf34b6e070a9474032",
@@ -626,7 +626,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     },
     {
       "id": "d88e90fd82c805ab4f49",
@@ -639,7 +639,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-14T15:22:24+01:00"
+      "lastSeen": "2026-12-15T15:02:12+01:00"
     }
   ]
 }

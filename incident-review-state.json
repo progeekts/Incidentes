@@ -4,8 +4,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-13T22:49:38+01:00",
-      "nextCheck": "2026-12-14T22:49:38+01:00",
+      "lastChecked": "2026-12-15T15:02:12+01:00",
+      "nextCheck": "2026-12-16T15:02:12+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -19,8 +19,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-13T22:49:38+01:00",
-      "nextCheck": "2026-12-14T22:49:38+01:00",
+      "lastChecked": "2026-12-15T15:02:12+01:00",
+      "nextCheck": "2026-12-16T15:02:12+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -59,8 +59,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-12T10:42:52+01:00",
-      "nextCheck": "2026-12-15T10:42:52+01:00",
+      "lastChecked": "2026-12-15T15:02:12+01:00",
+      "nextCheck": "2026-12-18T15:02:12+01:00",
       "pendingEvidence": [
         "https://corp.helpfeel.com/en/news/news-20260916",
         "https://corp.helpfeel.com/en/news/news-20260925"
@@ -73,7 +73,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "ed10e9f72da9384eac1de808e325661a596bdf4a17e66a9166d1ce41a026b5af",
+          "sha256": "36cde13d89a965d5a63b1b739f5d5083c56545b7eecf8da4fa97e49940152344",
           "url": "https://corp.helpfeel.com/en/news/news-20260916"
         },
         {
@@ -83,7 +83,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "702a48cc95a31d4eeef4a7cfbe162716bed8903a502ccff19e992d339635d5d5",
+          "sha256": "44b335d068f26b66c68a4b880c8da972814d6771b8d0b24d0e0ae11e4b6a4f2c",
           "url": "https://corp.helpfeel.com/en/news/news-20260925"
         }
       ]
@@ -112,8 +112,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-13T22:49:38+01:00",
-      "nextCheck": "2026-12-14T22:49:38+01:00",
+      "lastChecked": "2026-12-15T15:02:12+01:00",
+      "nextCheck": "2026-12-16T15:02:12+01:00",
       "pendingEvidence": [
         "https://cert.europa.eu/publications/security-advisories/2026-014/"
       ],
@@ -125,7 +125,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "3106d6043061ec22506fc5d38573b83ddc70f9d64024edf2b40d40b8780b1ddb",
+          "sha256": "fc0c47cf8f4346dec36c62aec7fc043ff4f4ec38174bc8114b56afe408f63fd3",
           "url": "https://cert.europa.eu/publications/security-advisories/2026-014/"
         }
       ]
@@ -134,8 +134,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-13T22:49:38+01:00",
-      "nextCheck": "2026-12-14T22:49:38+01:00",
+      "lastChecked": "2026-12-15T15:02:12+01:00",
+      "nextCheck": "2026-12-16T15:02:12+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -191,8 +191,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-13T22:49:38+01:00",
-      "nextCheck": "2026-12-14T22:49:38+01:00",
+      "lastChecked": "2026-12-15T15:02:12+01:00",
+      "nextCheck": "2026-12-16T15:02:12+01:00",
       "pendingEvidence": [
         "https://cert.europa.eu/publications/security-advisories/2026-017/"
       ],
@@ -204,7 +204,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "d2b00bb83e235c4bd8fba58910a0b8b6dea9ea176608888ca996a10a44e12c75",
+          "sha256": "fb797d4cb02f618c66ad358aa248ddbdd08e9be9616fb5d2c759b2ae53bdffd1",
           "url": "https://cert.europa.eu/publications/security-advisories/2026-017/"
         },
         {
@@ -248,8 +248,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-13T22:49:38+01:00",
-      "nextCheck": "2026-12-14T22:49:38+01:00",
+      "lastChecked": "2026-12-15T15:02:12+01:00",
+      "nextCheck": "2026-12-16T15:02:12+01:00",
       "pendingEvidence": [
         "https://cert.europa.eu/publications/security-advisories/2026-019/",
         "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/"
@@ -262,7 +262,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "46dc7b46d45f1c40307e1d0f733b084de5b2dedd3fac356bdd65f18b415012a8",
+          "sha256": "acf755c6860a79a9d847e1d0b3e074104b971629cba31e07ad35b4e95186be38",
           "url": "https://cert.europa.eu/publications/security-advisories/2026-019/"
         },
         {
@@ -281,8 +281,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-13T22:49:38+01:00",
-      "nextCheck": "2026-12-14T22:49:38+01:00",
+      "lastChecked": "2026-12-15T15:02:12+01:00",
+      "nextCheck": "2026-12-16T15:02:12+01:00",
       "pendingEvidence": [
         "https://cert.europa.eu/publications/security-advisories/2026-016/"
       ],
@@ -294,7 +294,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "8f6559a5da3214a2f04573eec7c999f4b54a681589d69a5a17def18113386a50",
+          "sha256": "4ab77cc85e3d060926d371dbcf180641d6ac9fd69f4eb18a6a50d57ac5a6922f",
           "url": "https://cert.europa.eu/publications/security-advisories/2026-016/"
         }
       ]
@@ -303,8 +303,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-13T22:49:38+01:00",
-      "nextCheck": "2026-12-14T22:49:38+01:00",
+      "lastChecked": "2026-12-15T15:02:12+01:00",
+      "nextCheck": "2026-12-16T15:02:12+01:00",
       "pendingEvidence": [
         "https://cert.europa.eu/publications/security-advisories/2026-018/",
         "https://www.php.net/archive/2026.php#2026-10-20-1"
@@ -317,7 +317,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "90d6ea9e193490d14c5e68fbf6c0645f8733f00a6337bf7fed755508f484d3fb",
+          "sha256": "232e1597778ad53c16d74b2dcdbbf00fe5330e099ef9dcd5b29d61cd0a1d8a64",
           "url": "https://cert.europa.eu/publications/security-advisories/2026-018/"
         },
         {
@@ -424,8 +424,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-13T22:49:38+01:00",
-      "nextCheck": "2026-12-14T22:49:38+01:00",
+      "lastChecked": "2026-12-15T15:02:12+01:00",
+      "nextCheck": "2026-12-16T15:02:12+01:00",
       "pendingEvidence": [
         "https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/"
       ],
@@ -442,7 +442,7 @@
           "httpStatus": 200,
           "lastModified": "Fri, 06 Nov 2026 14:09:58 GMT",
           "ok": true,
-          "sha256": "9a71467ff7f5028649cd1f0fc7f4dc6de563fe93b7bdeb15b67a46eccdfb6010",
+          "sha256": "a7f8d0dd586028349853f9a3ed2dd563c98688627f75ba16345e57bed694e580",
           "url": "https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/"
         }
       ]
@@ -468,8 +468,8 @@
       ]
     }
   },
-  "lastRun": "2026-12-14T15:22:24+01:00",
-  "lastRunCount": 6,
+  "lastRun": "2026-12-15T15:02:12+01:00",
+  "lastRunCount": 10,
   "pendingCount": 11,
   "policy": {
     "editorialChangesAutomatic": false,

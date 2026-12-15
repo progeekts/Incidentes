@@ -1,10 +1,10 @@
 {
-  "lastReview": "2026-12-14T15:21:20+01:00",
+  "lastReview": "2026-12-15T15:02:00+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": false,
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 10
     },
     "INCIBE-CERT": {
       "ok": true,
@@ -102,12 +102,28 @@
       "summary": "Chantajes de sextorsión a través de correos electrónicos Mar, 10/03/2026 - 09:35 Aviso Recursos Afectados Cualquier usuario que haya recibido un correo electrónico y haya seguido las instrucciones que indica el ciberdelincuente en el correo. Descripción Se ha detectado una campaña masiva de correos electrónicos de sextorsión que amenaza con difundir supuestos vídeos íntimos a los contactos del destinatario. Los estafadores exigen pagos en Bitcoin"
     },
     {
+      "id": "4bd97124bb8962d19fff",
+      "source": "INCIBE-CERT",
+      "title": "Evasión de autenticación en GX Works3 de Mitsubishi Electric",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric",
+      "published": "Tue, 15 Dec 2026 08:21:20 +0000",
+      "summary": "Evasión de autenticación en GX Works3 de Mitsubishi Electric Mar, 15/12/2026 - 09:21 Aviso SCI Recursos Afectados GX Works3, todas las versiones. Descripción Arnav Gavli ha informado sobre 1 vulnerabilidad de severidad crítica en la función Block Password de GX Works3. Un atacante local con acceso a los archivos del proyecto podría eludir la protección por contraseña y consultar, modificar, dañar o eliminar la información protegida de los program"
+    },
+    {
+      "id": "dd06adff2df5304d6e1a",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de Siemens",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-2",
+      "published": "Tue, 15 Dec 2026 08:21:18 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de Siemens Mar, 15/12/2026 - 09:21 Aviso SCI Recursos Afectados Las siguientes familias están afectadas por CVE-2026-142748 y CVE-2026-145705: Desigo CC, todas las versiones de las ramas V8, V9 y V10. SENTRON Powermanager, todas las versiones de las ramas V8, V9 y V10. SiPass, todas las versiones. Siveillance Video, todas las versiones. En SIPORT, todas las versiones están afectadas únicamente por CVE-2026-"
+    },
+    {
       "id": "38e359730ccf8f8cfa42",
       "source": "INCIBE-CERT",
-      "title": "Inyección de código en FactoryTalk Services Platform de Rockwell Automation",
+      "title": "[Actualización 15/12/2026] Inyección de código en FactoryTalk Services Platform de Rockwell Automation",
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-factorytalk-services-platform-de-rockwell-automation",
       "published": "Mon, 14 Dec 2026 08:26:54 +0000",
-      "summary": "Inyección de código en FactoryTalk Services Platform de Rockwell Automation Lun, 14/12/2026 - 09:26 Aviso SCI Recursos Afectados FactoryTalk Services Platform, versiones 6.60 y 17.00, cuando se haya instalado HistorianME Security Web Service o FactoryTalk System Status Portal y el sistema no disponga de la corrección de Microsoft .NET Framework. Descripción Rockwell Automation ha publicado 1 vulnerabilidad de severidad crítica en el componente Mi"
+      "summary": "[Actualización 15/12/2026] Inyección de código en FactoryTalk Services Platform de Rockwell Automation Lun, 14/12/2026 - 09:26 Aviso SCI Recursos Afectados FactoryTalk Services Platform, versiones 6.60 y 17.00, cuando se haya instalado HistorianME Security Web Service o FactoryTalk System Status Portal y el sistema no disponga de la corrección de Microsoft .NET Framework. [Actualización 15/12/2026] Rockwell Automation amplía el alcance a los sigu"
     },
     {
       "id": "4936b21d7e6a32cae0d7",
@@ -164,22 +180,6 @@
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-siemens",
       "published": "Wed, 09 Dec 2026 12:21:12 +0000",
       "summary": "Boletín de seguridad de Siemens: diciembre de 2026 Mié, 09/12/2026 - 13:21 Aviso SCI Recursos Afectados debsbom, versiones anteriores a V0.11.0. SIMATIC Drive Controller CPU 1504D TF y 1507D TF, todas las versiones. SIMATIC ET 200SP Open Controller CPU 1515SP PC, PC2 y PC3, incluidas las variantes SIPLUS, todas las versiones afectadas indicadas por el fabricante. SIMATIC S7-1200 G2 CPU 1212C, 1212FC, 1214C y 1214FC, versiones anteriores a V4.2. S"
-    },
-    {
-      "id": "a1d12e6fe72d5b94ef45",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de METZ CONNECT",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-metz-connect",
-      "published": "Wed, 09 Dec 2026 10:42:49 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de METZ CONNECT Mié, 09/12/2026 - 11:42 Aviso SCI Recursos Afectados EWIO2-BM (110904), EWIO2-M (110930) y EWIO2-M-BM (110935) con firmware anterior a 3.0.0. Descripción kta1kri ha informado sobre 8 vulnerabilidades, 4 de severidad crítica, 1 alta y 3 medias, en el firmware EWIO2 de METZ CONNECT, en coordinación con CERT@VDE. Un atacante podría eludir la autenticación, obtener credenciales, manipular las co"
-    },
-    {
-      "id": "66ac8227f1ae3e624960",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis-0",
-      "published": "Wed, 09 Dec 2026 10:21:28 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de Wiesemann &amp; Theis Mié, 09/12/2026 - 11:21 Aviso SCI Recursos Afectados Controladores con MariaDB instalado y las siguientes versiones de firmware . FTP Data Station 3 (50543), anteriores a 1.31. Motherbox 3 (50504), anteriores a 1.51. pure.box 3 (50518), Serial (50520), USB (50519) y Serial / USB (50521), anteriores a 1.84. pure.box 5 2xNW (50525), anteriores a 2.00. rule.box Digital (57920), Serial "
     },
     {
       "id": "ded8e2bcb331244d7e26",
@@ -275,7 +275,7 @@
       "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
       "published": "Thu, 10 Dec 26 12:00:00 +0000",
-      "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated"
+      "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised.&nbsp; Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET "
     },
     {
       "id": "dc2b27ca8faded0f6608",
