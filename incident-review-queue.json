@@ -1,7 +1,7 @@
 {
-  "lastGenerated": "2026-12-16T09:39:58+01:00",
-  "sourceReview": "2026-12-16T09:39:38+01:00",
-  "count": 49,
+  "lastGenerated": "2026-12-16T22:10:52+01:00",
+  "sourceReview": "2026-12-16T22:10:10+01:00",
+  "count": 50,
   "publicationPolicy": "Solo cola de revisión. Prohibida la incorporación automática a incidents.json, incidents.js o RSS editorial.",
   "items": [
     {
@@ -656,27 +656,6 @@
       ]
     },
     {
-      "id": "a62a7c820752dae4068c",
-      "title": "Boletín de seguridad de Siemens: diciembre de 2026",
-      "source": "INCIBE-CERT",
-      "sourceType": "official",
-      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-siemens",
-      "published": "2026-12-09",
-      "categoryHint": "otro",
-      "score": 43,
-      "reason": "Revisar el aviso y comprobar que describe un caso concreto, no una guía general.",
-      "status": "pendiente de verificación humana",
-      "evidenceCount": 1,
-      "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",
-      "requires": [
-        "Confirmar hecho y fecha con fuente primaria",
-        "Identificar organización y alcance real",
-        "Distinguir acceso, exposición y exfiltración",
-        "Añadir recomendaciones comprobables",
-        "Aprobar ficha editorial antes de publicar"
-      ]
-    },
-    {
       "id": "c7da010ead1f8a499c44",
       "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
       "source": "CISA",
@@ -1022,6 +1001,48 @@
       "categoryHint": "vulnerabilidad",
       "score": 43,
       "reason": "Puede describir una vulnerabilidad; normalmente debe permanecer en Security Advisories.",
+      "status": "pendiente de verificación humana",
+      "evidenceCount": 1,
+      "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",
+      "requires": [
+        "Confirmar hecho y fecha con fuente primaria",
+        "Identificar organización y alcance real",
+        "Distinguir acceso, exposición y exfiltración",
+        "Añadir recomendaciones comprobables",
+        "Aprobar ficha editorial antes de publicar"
+      ]
+    },
+    {
+      "id": "31a2999952bc2b350784",
+      "title": "Escritura fuera de límites en Smart Home Controller II de Bosch",
+      "source": "INCIBE-CERT",
+      "sourceType": "official",
+      "sourceUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-smart-home-controller-ii-de-bosch",
+      "published": "2026-12-16",
+      "categoryHint": "otro",
+      "score": 43,
+      "reason": "Revisar el aviso y comprobar que describe un caso concreto, no una guía general.",
+      "status": "pendiente de verificación humana",
+      "evidenceCount": 1,
+      "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",
+      "requires": [
+        "Confirmar hecho y fecha con fuente primaria",
+        "Identificar organización y alcance real",
+        "Distinguir acceso, exposición y exfiltración",
+        "Añadir recomendaciones comprobables",
+        "Aprobar ficha editorial antes de publicar"
+      ]
+    },
+    {
+      "id": "f16d50b928de957ee2ee",
+      "title": "Un anuncio malicioso en Instagram puede comprometer un iPhone sin actualizar",
+      "source": "INCIBE Ciudadanía",
+      "sourceType": "official",
+      "sourceUrl": "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
+      "published": "2026-12-16",
+      "categoryHint": "otro",
+      "score": 43,
+      "reason": "Revisar el aviso y comprobar que describe un caso concreto, no una guía general.",
       "status": "pendiente de verificación humana",
       "evidenceCount": 1,
       "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",

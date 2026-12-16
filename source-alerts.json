@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-16T09:39:38+01:00",
+  "lastReview": "2026-12-16T22:10:10+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
@@ -21,6 +21,14 @@
   },
   "disclaimer": "Avisos recopilados automáticamente de fuentes externas, sin validación editorial individual. No equivalen a incidentes confirmados por Alertas CiberSec.",
   "items": [
+    {
+      "id": "f16d50b928de957ee2ee",
+      "source": "INCIBE Ciudadanía",
+      "title": "Un anuncio malicioso en Instagram puede comprometer un iPhone sin actualizar",
+      "url": "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
+      "published": "Wed, 16 Dec 2026 16:31:57 +0000",
+      "summary": "Un anuncio malicioso en Instagram puede comprometer un iPhone sin actualizar Mié, 16/12/2026 - 17:31 Aviso Recursos Afectados Personas que utilicen dispositivos iPhone con versiones de iOS comprendidas entre la 18.4 y la 18.7, ambas incluidas, que no hayan instalado las actualizaciones de seguridad correspondientes. Descripción Desde INCIBE hemos tenido conocimiento de un nuevo fraude muy similar al aviso publicado hace unas semanas en este mismo"
+    },
     {
       "id": "d88e90fd82c805ab4f49",
       "source": "INCIBE Ciudadanía",
@@ -94,12 +102,12 @@
       "summary": "Desconfía de supuestas notificaciones de la Guardia Civil y Europol sobre la \"Operación Endgame\" Mié, 18/03/2026 - 09:24 Aviso Recursos Afectados Cualquier usuario que reciba el correo electrónico con el asunto \"CONVOCATORIA\", o similar, con el archivo adjunto denominado \"NOTIFICACION_EXP_217-124 (1).pdf\" y se haya puesto en contacto con el buzón indicado en el PDF. Descripción Se ha detectado una campaña de correos electrónicos fraudulentos, phi"
     },
     {
-      "id": "370642b1f396deeda14b",
-      "source": "INCIBE Ciudadanía",
-      "title": "Chantajes de sextorsión a través de correos electrónicos",
-      "url": "https://www.incibe.es/ciudadania/avisos/chantajes-de-sextorsion-traves-de-correos-electronicos",
-      "published": "Tue, 10 Mar 2026 08:35:59 +0000",
-      "summary": "Chantajes de sextorsión a través de correos electrónicos Mar, 10/03/2026 - 09:35 Aviso Recursos Afectados Cualquier usuario que haya recibido un correo electrónico y haya seguido las instrucciones que indica el ciberdelincuente en el correo. Descripción Se ha detectado una campaña masiva de correos electrónicos de sextorsión que amenaza con difundir supuestos vídeos íntimos a los contactos del destinatario. Los estafadores exigen pagos en Bitcoin"
+      "id": "31a2999952bc2b350784",
+      "source": "INCIBE-CERT",
+      "title": "Escritura fuera de límites en Smart Home Controller II de Bosch",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-smart-home-controller-ii-de-bosch",
+      "published": "Wed, 16 Dec 2026 09:07:31 +0000",
+      "summary": "Escritura fuera de límites en Smart Home Controller II de Bosch Mié, 16/12/2026 - 10:07 Aviso SCI Recursos Afectados Bosch Smart Home Controller II (BSHC2) con la función opcional Matter Bridge habilitada. El fabricante identifica versiones de firmware afectadas a partir de la 10.21, incluida la 10.37.6259-6144. Descripción Bosch ha publicado 1 vulnerabilidad de severidad crítica en el servicio Matter Bridge de Smart Home Controller II. Si esta f"
     },
     {
       "id": "4bd97124bb8962d19fff",
@@ -172,14 +180,6 @@
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hikcentral-professional-de-hikvision",
       "published": "Thu, 10 Dec 2026 09:04:54 +0000",
       "summary": "Múltiples vulnerabilidades en HikCentral Professional de Hikvision Jue, 10/12/2026 - 10:04 Aviso SCI Recursos Afectados Las versiones afectadas de HikCentral Professional dependen de la vulnerabilidad. Los intervalos incluyen ambos extremos. Desde V2.0 hasta V3.1.1 para CVE-2026-57591 y CVE-2026-57594. Desde V2.3.0 hasta V3.1.1 para CVE-2026-57593. Desde V2.6.0 hasta V3.1.1 para CVE-2026-57592. Descripción @quynv35 y @nhiephon, de Apex Orion, Pan"
-    },
-    {
-      "id": "a62a7c820752dae4068c",
-      "source": "INCIBE-CERT",
-      "title": "Boletín de seguridad de Siemens: diciembre de 2026",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-siemens",
-      "published": "Wed, 09 Dec 2026 12:21:12 +0000",
-      "summary": "Boletín de seguridad de Siemens: diciembre de 2026 Mié, 09/12/2026 - 13:21 Aviso SCI Recursos Afectados debsbom, versiones anteriores a V0.11.0. SIMATIC Drive Controller CPU 1504D TF y 1507D TF, todas las versiones. SIMATIC ET 200SP Open Controller CPU 1515SP PC, PC2 y PC3, incluidas las variantes SIPLUS, todas las versiones afectadas indicadas por el fabricante. SIMATIC S7-1200 G2 CPU 1212C, 1212FC, 1214C y 1214FC, versiones anteriores a V4.2. S"
     },
     {
       "id": "ded8e2bcb331244d7e26",

@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-16T09:39:58+01:00",
+  "lastReview": "2026-12-16T22:10:52+01:00",
   "sourceStatus": {
     "GitHub Advisory Database": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "CISA KEV": {
       "ok": true,
-      "count": 1828
+      "count": 1849
     }
   },
   "note": "Catálogo parcial y acumulativo: 300 advisories por consulta (máximo histórico local 1200). La ausencia en CISA KEV no implica ausencia de explotación.",
@@ -119,6 +119,78 @@
       "url": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
       "source": "Node.js Security",
       "highlight": true
+    },
+    {
+      "id": "GHSA-v267-gpq6-pvhv",
+      "cve": "CVE-2026-59719",
+      "title": "vllm: Oversized images can exhaust server memory and disrupt service",
+      "product": "vllm",
+      "ecosystem": "pip",
+      "severity": "high",
+      "cvss": 8.2,
+      "published": "2026-12-16",
+      "fixed": "0.25.0",
+      "affected": "< 0.25.0",
+      "summary": "## Summary  The vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.  ## Details  The loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing a vLLM pixel limit. Decoding can allocate substantially more memory than the encoded file occupies.  ## Impact  Exhausting host memory can terminate the API worker and interrupt service for other requests.  ## Affected versions  This affects `vllm` v",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-p4f5-76q4-ffq7",
+      "cve": "CVE-2026-140097",
+      "title": "Vite: Network-exposed development server permits remote code execution",
+      "product": "vite, vite-plus",
+      "ecosystem": "npm",
+      "severity": "critical",
+      "cvss": 9.1,
+      "published": "2026-12-16",
+      "fixed": "1.5.1, 6.4.6, 7.3.8, 8.1.7, 8.2.5",
+      "affected": "< 1.5.1, >= 4.0.0, < 6.4.6, >= 7.0.0, < 7.3.8, >= 8.0.0, < 8.1.7, >= 8.2.0, < 8.2.5",
+      "summary": "### Summary  By sending an HTTP request to the dev server, a arbitrary code execution was possible.  ### Impact  Only apps that match the following condition are affected:  - explicitly exposes the Vite dev server to the network (using `--host` or [`server.host` config option](https://vitejs.dev/config/server-options.html#server-host))  ### Details  Vite's resolver plugin has `__vite-browser-external:<suffix>` virtual module and `__vite-optional-peer-dep:<suffix>` virtual module. These modules embedded the module ID, which is derived from the U",
+      "exploited": true,
+      "exploitationStatus": "Incluida en CISA KEV",
+      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-jrxx-w2m8-5hf5",
+      "cve": "CVE-2026-69209",
+      "title": "http4s: Unbounded WebSocket message buffering enables denial of service",
+      "product": "org.http4s:http4s-ember-core_2.12, org.http4s:http4s-ember-core_2.13, org.http4s:http4s-ember-core_3",
+      "ecosystem": "maven",
+      "severity": "high",
+      "cvss": 7.5,
+      "published": "2026-12-16",
+      "fixed": "0.23.35, 1.0.0-M47",
+      "affected": "< 0.23.35, >= 1.0.0-M1, < 1.0.0-M47",
+      "summary": "Two related WebSocket buffering defects allow a client that completes the handshake to exhaust server memory:  - Defragmentation accumulates fragments into an unbounded accumulator. - The frame transcoder accepts any declared length up to `Int.MaxValue`  ## Impact  Unauthenticated (post-handshake) remote denial of service via memory exhaustion on any server exposing a WebSocket endpoint.  The issues are in the core shared websocket model shared by http4s-blaze-server and http4s-ember-server.  ## Preconditions  - Server exposes a WebSocket endpo",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-984c-w4rc-mv87",
+      "cve": "CVE-2026-59718",
+      "title": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+      "product": "vllm",
+      "ecosystem": "pip",
+      "severity": "medium",
+      "cvss": 6.5,
+      "published": "2026-12-16",
+      "fixed": "0.25.0",
+      "affected": ">= 0.22.0, < 0.25.0",
+      "summary": "## Summary  An explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.  ## Details  The frontend performed truncation after tokenization when a request selected a truncation side explicitly. That path skipped an earlier text-length check, leaving the amount of tokenizer work dependent on the full prompt text.  ## Impact  Excessive tokenizer work can consume frontend CPU and memory and delay or interrupt other requests.  ## Affected versions  This affects `vllm` versions `>= 0.22.0,",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+      "source": "GitHub Advisory Database",
+      "highlight": false
     },
     {
       "id": "GHSA-vp5h-xh25-44wf",
