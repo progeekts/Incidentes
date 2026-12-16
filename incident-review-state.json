@@ -44,8 +44,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-14T15:22:24+01:00",
-      "nextCheck": "2026-12-15T15:22:24+01:00",
+      "lastChecked": "2026-12-16T09:39:58+01:00",
+      "nextCheck": "2026-12-17T09:39:58+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -92,8 +92,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-14T15:22:24+01:00",
-      "nextCheck": "2026-12-15T15:22:24+01:00",
+      "lastChecked": "2026-12-16T09:39:58+01:00",
+      "nextCheck": "2026-12-17T09:39:58+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -149,8 +149,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-14T15:22:24+01:00",
-      "nextCheck": "2026-12-15T15:22:24+01:00",
+      "lastChecked": "2026-12-16T09:39:58+01:00",
+      "nextCheck": "2026-12-17T09:39:58+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -169,8 +169,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-13T05:35:24+01:00",
-      "nextCheck": "2026-12-16T05:35:24+01:00",
+      "lastChecked": "2026-12-16T09:39:58+01:00",
+      "nextCheck": "2026-12-19T09:39:58+01:00",
       "pendingEvidence": [
         "https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8153669&companycode=services&lang=en-GB"
       ],
@@ -180,7 +180,7 @@
           "changed": false,
           "etag": "",
           "httpStatus": 200,
-          "lastModified": "Sun, 13 Dec 2026 04:35:25 GMT",
+          "lastModified": "Wed, 16 Dec 2026 08:40:03 GMT",
           "ok": true,
           "sha256": "39bff9c3464f32468b194cec6a45b6e6e74b4d6c30e8b4f652d532312d47eb2e",
           "url": "https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8153669&companycode=services&lang=en-GB"
@@ -218,8 +218,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-14T15:22:24+01:00",
-      "nextCheck": "2026-12-15T15:22:24+01:00",
+      "lastChecked": "2026-12-16T09:39:58+01:00",
+      "nextCheck": "2026-12-17T09:39:58+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -233,8 +233,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-14T15:22:24+01:00",
-      "nextCheck": "2026-12-15T15:22:24+01:00",
+      "lastChecked": "2026-12-16T09:39:58+01:00",
+      "nextCheck": "2026-12-17T09:39:58+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -336,20 +336,20 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-13T05:35:24+01:00",
-      "nextCheck": "2026-12-16T05:35:24+01:00",
+      "lastChecked": "2026-12-16T09:39:58+01:00",
+      "nextCheck": "2026-12-19T09:39:58+01:00",
       "pendingEvidence": [
         "https://workos.com/security/bulletins/october-30th-2026-data-security-incident"
       ],
       "sources": [
         {
           "baseline": false,
-          "changed": false,
+          "changed": true,
           "etag": "",
           "httpStatus": 200,
-          "lastModified": "Fri, 11 Dec 2026 15:03:36 GMT",
+          "lastModified": "Tue, 15 Dec 2026 18:07:21 GMT",
           "ok": true,
-          "sha256": "ebfc4c395187118ec218691fbf21cb8f7adc6467abd85404973c87b72dd96715",
+          "sha256": "86cf9eba72d6df511cab17fb4f60686afa4e84675d356c29bc9bc9780ee8a362",
           "url": "https://workos.com/security/bulletins/october-30th-2026-data-security-incident"
         }
       ]
@@ -358,8 +358,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-13T05:35:24+01:00",
-      "nextCheck": "2026-12-16T05:35:24+01:00",
+      "lastChecked": "2026-12-16T09:39:58+01:00",
+      "nextCheck": "2026-12-19T09:39:58+01:00",
       "pendingEvidence": [
         "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/",
         "https://www.cyberdaily.au/security/14410-digicert-discloses-security-event-says-customer-data-exposed"
@@ -372,7 +372,7 @@
           "httpStatus": 200,
           "lastModified": "Thu, 05 Nov 2026 16:12:46 GMT",
           "ok": true,
-          "sha256": "e5a8dfc0521a12051c508b2805efb973d06bf70413ee3439de6ac34f582138b1",
+          "sha256": "8e6b83148d3c5168e1b168a8afcda1d9c44d91349e56fb70a81af7978fd3e68f",
           "url": "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/"
         },
         {
@@ -382,7 +382,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "46bb6d589a5a9d0335ec9fe41dc30ceb26028862c3034d6253928643418fd6bd",
+          "sha256": "104b9a3125226e2e12502c8a2828587b7bbfd5c6de694f32c8016d6b11e8780b",
           "url": "https://www.cyberdaily.au/security/14410-digicert-discloses-security-event-says-customer-data-exposed"
         }
       ]
@@ -391,8 +391,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-13T05:35:24+01:00",
-      "nextCheck": "2026-12-16T05:35:24+01:00",
+      "lastChecked": "2026-12-16T09:39:58+01:00",
+      "nextCheck": "2026-12-19T09:39:58+01:00",
       "pendingEvidence": [
         "https://support.msecure.com/en/support/discussions/topics/36000038998/page/1?url_locale=en",
         "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
@@ -405,7 +405,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "4867a97e7db818e9fac0c01b013b4fa14a657a52525e7bf79857b00bf2a03480",
+          "sha256": "e5448fbee2be8476e6aac2cffae6445c13593e4ea855a3aa819f454d63e15579",
           "url": "https://support.msecure.com/en/support/discussions/topics/36000038998/page/1?url_locale=en"
         },
         {
@@ -415,7 +415,7 @@
           "httpStatus": 200,
           "lastModified": "Wed, 04 Nov 2026 16:00:19 GMT",
           "ok": true,
-          "sha256": "fadd8347967b2565df47da7ec790b6296091b94f241a2f24aaf4e790c34cedb9",
+          "sha256": "e5474bceedaed5ee72f85925d843c086acdf07e3423e93f8e6a96d2667f0b96d",
           "url": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
         }
       ]
@@ -451,8 +451,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-14T15:22:24+01:00",
-      "nextCheck": "2026-12-15T15:22:24+01:00",
+      "lastChecked": "2026-12-16T09:39:58+01:00",
+      "nextCheck": "2026-12-17T09:39:58+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -468,7 +468,7 @@
       ]
     }
   },
-  "lastRun": "2026-12-15T15:02:12+01:00",
+  "lastRun": "2026-12-16T09:39:58+01:00",
   "lastRunCount": 10,
   "pendingCount": 11,
   "policy": {
