@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-17T14:18:53+01:00",
+  "lastReview": "2026-12-17T23:11:17+01:00",
   "sourceStatus": {
     "GitHub Advisory Database": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "CISA KEV": {
       "ok": true,
-      "count": 1850
+      "count": 1853
     }
   },
   "note": "Catálogo parcial y acumulativo: 300 advisories por consulta (máximo histórico local 1200). La ausencia en CISA KEV no implica ausencia de explotación.",
@@ -119,6 +119,60 @@
       "url": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
       "source": "Node.js Security",
       "highlight": true
+    },
+    {
+      "id": "GHSA-v8x5-rchq-jr47",
+      "cve": "CVE-2026-68540",
+      "title": "fulgur denial of service via quadratic style processing",
+      "product": "fulgur",
+      "ecosystem": "rust",
+      "severity": "high",
+      "cvss": 7.5,
+      "published": "2026-12-17",
+      "fixed": "0.33.0",
+      "affected": ">= 0.6.0, < 0.33.0",
+      "summary": "`fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that processes input supplied by many tenants. In versions from 0.6.0 up to (but not including) the patched release, resolving the containing block for absolutely-positioned `::before` / `::after` pseudo-elements walked positioned ancestors and, at each match plus the body fallback, invoked the full visual-style extractor (`extract_block_style`) just to read four border-width scalars. That extractor also clones and iterates the element's `box-shadow` list, allocates one `BoxSha",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-rhpm-4qpj-gpx6",
+      "cve": "",
+      "title": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+      "product": "j0k3r/graby",
+      "ecosystem": "composer",
+      "severity": "medium",
+      "cvss": 6.5,
+      "published": "2026-12-17",
+      "fixed": "2.5.2",
+      "affected": "< 2.5.2",
+      "summary": "### Summary  `Graby::cleanupXss()` (`src/Graby.php:1038-1048`) configures htmLawed with `'deny_attribute' => 'style srcdoc'` (space-separated).  htmLawed's config parser splits `deny_attribute` on commas only, after first stripping all whitespace. So this value collapses into the single, non-matching token `'stylesrcdoc'`.  Neither `style` nor `srcdoc` is ever added to htmLawed's deny-list. Both attributes survive `safe` mode completely unfiltered.  ### Details  htmLawed's config-normalization step (`htmLawed.php`, around lines 91-103):  ```php",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-fr98-mjq9-7jmj",
+      "cve": "",
+      "title": "AVideo: SSRF in encoder URL fetch after incomplete fix",
+      "product": "wwbn/avideo",
+      "ecosystem": "composer",
+      "severity": "medium",
+      "cvss": 6.4,
+      "published": "2026-12-17",
+      "fixed": "29.1.0",
+      "affected": "< 29.1.0",
+      "summary": "## Summary AVideo's encoder download-by-URL flow was hardened for SSRF (CVE-2026-27732 -> CVE-2026-39370) by adding an unconditional `isSSRFSafeURL()` check and a DNS-pinned, per-redirect-validated fetch (`ssrfPinnedFetchToFile`). However, a fallback added in the same hardening retries the fetch **without the DNS pin** when the pinned attempt fails. The unpinned call routes into `ssrfPinnedFetchToFile`'s \"same-origin/loopback\" fast path, which sets `CURLOPT_FOLLOWLOCATION = true` and performs **no SSRF re-validation and no IP pinning**. An auth",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj",
+      "source": "GitHub Advisory Database",
+      "highlight": false
     },
     {
       "id": "GHSA-v267-gpq6-pvhv",
