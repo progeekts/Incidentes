@@ -1,14 +1,14 @@
 {
-  "lastReview": "2026-12-17T06:59:57+01:00",
+  "lastReview": "2026-12-17T14:18:23+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 10
     },
     "INCIBE-CERT": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 10
     },
     "CERT-EU": {
       "ok": true,
@@ -102,6 +102,22 @@
       "summary": "Desconfía de supuestas notificaciones de la Guardia Civil y Europol sobre la \"Operación Endgame\" Mié, 18/03/2026 - 09:24 Aviso Recursos Afectados Cualquier usuario que reciba el correo electrónico con el asunto \"CONVOCATORIA\", o similar, con el archivo adjunto denominado \"NOTIFICACION_EXP_217-124 (1).pdf\" y se haya puesto en contacto con el buzón indicado en el PDF. Descripción Se ha detectado una campaña de correos electrónicos fraudulentos, phi"
     },
     {
+      "id": "e7c294af28d43ca1a992",
+      "source": "INCIBE-CERT",
+      "title": "Protección insuficiente de la contraseña de administrador en productos de Econolite",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/proteccion-insuficiente-de-la-contrasena-de-administrador-en-productos-de",
+      "published": "Thu, 17 Dec 2026 11:28:08 +0000",
+      "summary": "Protección insuficiente de la contraseña de administrador en productos de Econolite Jue, 17/12/2026 - 12:28 Aviso SCI Recursos Afectados Controladores de tráfico Econolite Cobalt, 2070-LX y 2070-LX+ con versiones de EBOS anteriores a 06.19.00. Descripción Matt Wiseman, de Cisco Talos, ha informado sobre 1 vulnerabilidad de severidad crítica en los controladores de tráfico de Econolite. Un atacante que ya dispusiera de privilegios elevados en un e"
+    },
+    {
+      "id": "07f7063404fc2fe8ce2f",
+      "source": "INCIBE-CERT",
+      "title": "Uso de credenciales codificadas en SICAM FSI Manager de Siemens",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-codificadas-en-sicam-fsi-manager-de-siemens",
+      "published": "Thu, 17 Dec 2026 10:21:37 +0000",
+      "summary": "Uso de credenciales codificadas en SICAM FSI Manager de Siemens Jue, 17/12/2026 - 11:21 Aviso SCI Recursos Afectados SICAM FSI Manager, todas las versiones anteriores a V1.5.0. Esta aplicación integra los sensores SICAM FSI V2.0 en sistemas SCADA. Descripción Siemens ha publicado 1 vulnerabilidad de severidad crítica en SICAM FSI Manager. Su explotación permitiría a un atacante remoto sin autenticar eludir el control de acceso y ejecutar código a"
+    },
+    {
       "id": "31a2999952bc2b350784",
       "source": "INCIBE-CERT",
       "title": "Escritura fuera de límites en Smart Home Controller II de Bosch",
@@ -166,20 +182,20 @@
       "summary": "Múltiples vulnerabilidades en SureLine de Sunhillo Vie, 11/12/2026 - 10:14 Aviso SCI Recursos Afectados Sunhillo SureLine, todas las versiones anteriores a la 9.1.5. Descripción Ian Brenner, Shannon Francis y Brian O'Hare, de FAA AIS, han informado a CISA sobre 3 de las 6 vulnerabilidades que afectan a SureLine de Sunhillo. Bruno Alvarenga, Rafael Salema, Allan Victor, Mateus Romão y Ewerton Reis han identificado las otras 3. De las 6 vulnerabili"
     },
     {
-      "id": "5783b6efaf24724c7f00",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de Janitza",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-janitza",
-      "published": "Fri, 11 Dec 2026 09:01:17 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de Janitza Vie, 11/12/2026 - 10:01 Aviso SCI Recursos Afectados Serie UMG 500 PRO, modelos UMG 509-PRO y UMG 512-PRO, con firmware r5.030 o anterior. Serie UMG 600 PRO, modelos UMG 604-PRO y UMG 605-PRO, con firmware r5.030 o anterior. Descripción Janitza, en coordinación con CERT@VDE, ha publicado 2 vulnerabilidades de severidad crítica en los analizadores de redes eléctricas de las series UMG 500 PRO y UM"
+      "id": "5db657a8c1033d4b99a3",
+      "source": "CERT-EU",
+      "title": "2026-029: Critical Vulnerability in Keycloak",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+      "published": "Thu, 17 Dec 2026 11:31:50 CET",
+      "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible."
     },
     {
-      "id": "ff277b8ca618f207539d",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en HikCentral Professional de Hikvision",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hikcentral-professional-de-hikvision",
-      "published": "Thu, 10 Dec 2026 09:04:54 +0000",
-      "summary": "Múltiples vulnerabilidades en HikCentral Professional de Hikvision Jue, 10/12/2026 - 10:04 Aviso SCI Recursos Afectados Las versiones afectadas de HikCentral Professional dependen de la vulnerabilidad. Los intervalos incluyen ambos extremos. Desde V2.0 hasta V3.1.1 para CVE-2026-57591 y CVE-2026-57594. Desde V2.3.0 hasta V3.1.1 para CVE-2026-57593. Desde V2.6.0 hasta V3.1.1 para CVE-2026-57592. Descripción @quynv35 y @nhiephon, de Apex Orion, Pan"
+      "id": "2f24cb4523cd71812545",
+      "source": "CERT-EU",
+      "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+      "published": "Thu, 17 Dec 2026 11:31:02 CET",
+      "summary": "On 16 December 2026, Cisco published a security advisory addressing a critical vulnerability affecting Cisco Secure Firewall Adaptive Security Appliance (ASA) and Firewall Threat Defense (FTD) software. The vulnerability could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. According to Cisco, the vulnerability was fixed in the first fixed releases that are listed in the security hardening advisory publi"
     },
     {
       "id": "ded8e2bcb331244d7e26",
@@ -244,22 +260,6 @@
       "url": "https://cert.europa.eu/publications/security-advisories/2026-020/",
       "published": "Thu, 12 Nov 2026 18:20:53 CET",
       "summary": "On 12 November 2026, the Cloud Software Group published security bulletins for its Citrix products addressing 28 memory flaws in Citrix NetScaler ADC and Citrix NetScaler Gateway. One of these vulnerabilities, CVE-2026-120868, affects every deployment, including those using the default configuration. The vendor bulletin describes the impact as unpredictable behaviour and denial of service. Citrix reports no exploitation, and no public proof-of-co"
-    },
-    {
-      "id": "8fde712f184127a7e0e1",
-      "source": "CERT-EU",
-      "title": "2026-018: Critical Vulnerabilities in PHP",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-018/",
-      "published": "Fri, 23 Oct 2026 16:36:26 CEST",
-      "summary": "On 20 October 2026, the PHP project announced an upcoming security release addressing two critical vulnerabilities in PHP. Public reports indicated that these vulnerabilities could lead to remote code execution (RCE). The PHP team released the fixes today, 21 October 2026 at 13:30 UTC, in PHP versions 8.5.12, 8.4.27, 8.3.36 and 8.2.35. Both vulnerabilities can allow unauthenticated remote code execution. Technical details are now being discussed "
-    },
-    {
-      "id": "63f327cd92a64f81958c",
-      "source": "CERT-EU",
-      "title": "2026-019: Critical Vulnerability in GitLab Community and Enterprise Editions",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-019/",
-      "published": "Thu, 22 Oct 2026 11:14:22 CEST",
-      "summary": "On 21 October 2026, GitLab published a security advisory addressing several vulnerabilities among which a critical flaw that could allow an unauthenticated user to execute arbitrary code on a GitLab server. CERT-EU recommends organisations to update affected assets as soon as possible, prioritising internet facing assets, and to run an assessment to identify compromised assets."
     },
     {
       "id": "5d490b5b0726077fa822",
