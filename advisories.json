@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-16T22:10:52+01:00",
+  "lastReview": "2026-12-17T07:01:04+01:00",
   "sourceStatus": {
     "GitHub Advisory Database": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "CISA KEV": {
       "ok": true,
-      "count": 1849
+      "count": 1850
     }
   },
   "note": "Catálogo parcial y acumulativo: 300 advisories por consulta (máximo histórico local 1200). La ausencia en CISA KEV no implica ausencia de explotación.",
@@ -135,6 +135,24 @@
       "exploited": false,
       "exploitationStatus": "No confirmado por este catálogo",
       "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-qc22-rmgc-vg94",
+      "cve": "CVE-2026-133968",
+      "title": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+      "product": "monailabel",
+      "ecosystem": "pip",
+      "severity": "critical",
+      "cvss": 9.3,
+      "published": "2026-12-16",
+      "fixed": "0.8.6",
+      "affected": "< 0.8.6",
+      "summary": "Originally reported by @aws-sec-vdp at https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622  Solved here (https://github.com/Project-MONAI/MONAILabel/pull/1915) and re-reported to generate CVE in the correct repository.  ### Impact  The `PUT /datastore/image` endpoint accepts a caller-controlled `image` query parameter that is used as the image ID without validation. `LocalDatastore.add_image()` appends the file extension to this ID, joins it onto the datastore image directory, and writes the uploaded file to the resul",
+      "exploited": true,
+      "exploitationStatus": "Incluida en CISA KEV",
+      "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
       "source": "GitHub Advisory Database",
       "highlight": false
     },
