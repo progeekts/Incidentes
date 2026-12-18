@@ -1,10 +1,10 @@
 {
-  "lastReview": "2026-12-18T06:31:00+01:00",
+  "lastReview": "2026-12-18T13:55:03+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": false,
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 10
     },
     "INCIBE-CERT": {
       "ok": true,
@@ -102,6 +102,38 @@
       "summary": "Desconfía de supuestas notificaciones de la Guardia Civil y Europol sobre la \"Operación Endgame\" Mié, 18/03/2026 - 09:24 Aviso Recursos Afectados Cualquier usuario que reciba el correo electrónico con el asunto \"CONVOCATORIA\", o similar, con el archivo adjunto denominado \"NOTIFICACION_EXP_217-124 (1).pdf\" y se haya puesto en contacto con el buzón indicado en el PDF. Descripción Se ha detectado una campaña de correos electrónicos fraudulentos, phi"
     },
     {
+      "id": "ca81e94a653341db9e97",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de Siemens",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-3",
+      "published": "Fri, 18 Dec 2026 09:28:25 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de Siemens Vie, 18/12/2026 - 10:28 Aviso SCI Recursos Afectados Productos afectados por las 3 vulnerabilidades SIMATIC PCS 7 V9.1 y V10.0, todas las versiones. Familia SIMATIC IPC, todas las versiones de los siguientes modelos. IPC127E, IPC227E, IPC277E, IPC227G, IPC277G, IPC277G PRO, IPC327G, IPC377G, IPC327E, IPC347E, IPC347G, IPC377E, IPC427E, IPC477E, IPC477E PRO, IPC527G, IPC547J, IPC627E, IPC627E-5, I"
+    },
+    {
+      "id": "930a9b514508dbad1998",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems",
+      "published": "Fri, 18 Dec 2026 09:16:43 +0000",
+      "summary": "Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems Vie, 18/12/2026 - 10:16 Aviso SCI Recursos Afectados TPDIN-SC48-20 V3 con firmware de la placa de conmutación anterior a 3.2.0. En el caso de CVE-2026-149937 , el intervalo se limita a las versiones 3.0.8 a 3.1.1, ambas incluidas. La placa del regulador de carga MPPT dispone de un firmware independiente. Descripción Abdiwelli Guled y Tycon Systems han informado a CISA sobre 6 vulnerabil"
+    },
+    {
+      "id": "360d8281d829edc4f14f",
+      "source": "INCIBE-CERT",
+      "title": "Escritura fuera de límites en productos de Sprecher Automation",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-productos-de-sprecher-automation",
+      "published": "Fri, 18 Dec 2026 09:06:02 +0000",
+      "summary": "Escritura fuera de límites en productos de Sprecher Automation Vie, 18/12/2026 - 10:06 Aviso SCI Recursos Afectados SPRECON-E REP Server, hasta la versión 1.22 SP2 inclusive, sin la compilación corregida. SPRECON-E REP Client, hasta la versión 1.04 SP4 inclusive, sin la compilación corregida. El fallo se produce en la rutina acelerada de descodificación Base64 de la máquina virtual de Java en procesadores x86-64 compatibles con AVX-512-VBMI. Desc"
+    },
+    {
+      "id": "aba465f811603c19ba03",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en HG15 de Tenda Technology Co.",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hg15-de-tenda-technology-co",
+      "published": "Fri, 18 Dec 2026 09:06:00 +0000",
+      "summary": "Múltiples vulnerabilidades en HG15 de Tenda Technology Co. Vie, 18/12/2026 - 10:06 Aviso SCI Recursos Afectados Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT con firmware 4.0.0-260302 o anterior. Descripción Jithin Nambiar J ha informado a CISA sobre 2 vulnerabilidades en el terminal óptico HG15 de Tenda Technology Co., 1 de severidad crítica y 1 alta. Un atacante podría obtener el control administrativo del dispositivo, modificar las reglas del cortafue"
+    },
+    {
       "id": "e7c294af28d43ca1a992",
       "source": "INCIBE-CERT",
       "title": "Protección insuficiente de la contraseña de administrador en productos de Econolite",
@@ -148,38 +180,6 @@
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-factorytalk-services-platform-de-rockwell-automation",
       "published": "Mon, 14 Dec 2026 08:26:54 +0000",
       "summary": "[Actualización 15/12/2026] Inyección de código en FactoryTalk Services Platform de Rockwell Automation Lun, 14/12/2026 - 09:26 Aviso SCI Recursos Afectados FactoryTalk Services Platform, versiones 6.60 y 17.00, cuando se haya instalado HistorianME Security Web Service o FactoryTalk System Status Portal y el sistema no disponga de la corrección de Microsoft .NET Framework. [Actualización 15/12/2026] Rockwell Automation amplía el alcance a los sigu"
-    },
-    {
-      "id": "4936b21d7e6a32cae0d7",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en PowerPanel Business Edition de CyberPower",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-powerpanel-business-edition-de-cyberpower",
-      "published": "Fri, 11 Dec 2026 09:29:43 +0000",
-      "summary": "Múltiples vulnerabilidades en PowerPanel Business Edition de CyberPower Vie, 11/12/2026 - 10:29 Aviso SCI Recursos Afectados CyberPower PowerPanel Business Edition (PPBE), versión 4.12.4. Descripción Nathe ha informado a CyberPower Systems y a CISA sobre 2 vulnerabilidades en PowerPanel Business Edition (PPBE), 1 de severidad crítica y 1 alta. Un usuario autenticado podría cargar archivos de cualquier tipo en el sistema. En Windows, un administra"
-    },
-    {
-      "id": "b87cb7fcf4d3ea72bf57",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en SkyView HDX EFIS de Dynon",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-skyview-hdx-efis-de-dynon",
-      "published": "Fri, 11 Dec 2026 09:25:04 +0000",
-      "summary": "Múltiples vulnerabilidades en SkyView HDX EFIS de Dynon Vie, 11/12/2026 - 10:25 Aviso SCI Recursos Afectados SkyView HDX SV-HDX1100, versión 16.7.2.12073 y anteriores. SkyView HDX SV-HDX800, versión 16.7.2.12073 y anteriores. Descripción Dolev Aviv, de CYVIATION, ha informado a CISA sobre 4 vulnerabilidades de severidad alta en el sistema electrónico de instrumentos de vuelo SkyView HDX de Dynon. Un atacante con acceso local o a la red adyacente "
-    },
-    {
-      "id": "bab3472dd7a60fdf45aa",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en Logger1000A de Sungrow",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-logger1000a-de-sungrow",
-      "published": "Fri, 11 Dec 2026 09:19:40 +0000",
-      "summary": "Múltiples vulnerabilidades en Logger1000A de Sungrow Vie, 11/12/2026 - 10:19 Aviso SCI Recursos Afectados Sungrow Logger1000A con versiones de firmware anteriores a LOGGER-SV300.001.00.P065B002. Descripción Sungrow ha publicado 4 vulnerabilidades en el registrador de datos Logger1000A, 3 de severidad crítica y 1 alta según los vectores CVSS 4.0 de CISA. Un investigador anónimo informó de los fallos a esta agencia. Un atacante podría acceder sin a"
-    },
-    {
-      "id": "5d71a963972515722570",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en SureLine de Sunhillo",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-sureline-de-sunhillo",
-      "published": "Fri, 11 Dec 2026 09:14:00 +0000",
-      "summary": "Múltiples vulnerabilidades en SureLine de Sunhillo Vie, 11/12/2026 - 10:14 Aviso SCI Recursos Afectados Sunhillo SureLine, todas las versiones anteriores a la 9.1.5. Descripción Ian Brenner, Shannon Francis y Brian O'Hare, de FAA AIS, han informado a CISA sobre 3 de las 6 vulnerabilidades que afectan a SureLine de Sunhillo. Bruno Alvarenga, Rafael Salema, Allan Victor, Mateus Romão y Ewerton Reis han identificado las otras 3. De las 6 vulnerabili"
     },
     {
       "id": "5db657a8c1033d4b99a3",
