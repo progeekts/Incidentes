@@ -1,6 +1,6 @@
 {
-  "lastGenerated": "2026-12-18T13:55:32+01:00",
-  "sourceReview": "2026-12-18T13:55:03+01:00",
+  "lastGenerated": "2026-12-18T23:06:20+01:00",
+  "sourceReview": "2026-12-18T23:06:04+01:00",
   "count": 52,
   "disclaimer": "Candidatos encontrados en fuentes externas. No son incidentes confirmados ni exfiltraciones demostradas.",
   "items": [
@@ -15,7 +15,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-18T13:55:32+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "aba465f811603c19ba03",
@@ -28,7 +28,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-18T13:55:32+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "930a9b514508dbad1998",
@@ -41,7 +41,20 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-18T13:55:32+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
+    },
+    {
+      "id": "74d895ac5f3515e825d3",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "published": "2026-12-18",
+      "categoryHint": "vulnerabilidad",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type",
+      "status": "pendiente",
+      "verification": "No verificado individualmente",
+      "firstSeen": "2026-12-18T23:06:20+01:00",
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "360d8281d829edc4f14f",
@@ -54,7 +67,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-18T13:55:32+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "e7c294af28d43ca1a992",
@@ -67,7 +80,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-17T14:18:53+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "07f7063404fc2fe8ce2f",
@@ -80,7 +93,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-17T14:18:53+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "0470f8104bff0f2eda47",
@@ -93,7 +106,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-17T14:18:53+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "03aed0cdb631e15f5c53",
@@ -106,7 +119,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-17T14:18:53+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "00298a31d02f46a7d75f",
@@ -119,7 +132,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-17T23:11:17+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "f16d50b928de957ee2ee",
@@ -132,7 +145,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-16T22:10:52+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "5d490b5b0726077fa822",
@@ -145,7 +158,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-17T07:01:04+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "31a2999952bc2b350784",
@@ -158,7 +171,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-16T22:10:52+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "dd06adff2df5304d6e1a",
@@ -171,7 +184,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-15T15:02:12+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "4c54a2c7e8508ba133b5",
@@ -184,7 +197,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-16T09:39:58+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "4bd97124bb8962d19fff",
@@ -197,7 +210,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-15T15:02:12+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "38e359730ccf8f8cfa42",
@@ -210,7 +223,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-14T15:22:24+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "747319368ff03fcda81b",
@@ -223,7 +236,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-12T10:42:52+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "dc2b27ca8faded0f6608",
@@ -236,7 +249,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-10T23:58:07+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "dbb53dc85fcc30d5cefa",
@@ -249,7 +262,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-09T12:35:26+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "cc403c986b315675c906",
@@ -262,7 +275,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-10T23:58:07+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "523ccae46c240b1aaee5",
@@ -275,7 +288,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-10T23:58:07+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "507423f05a0cbf790ed8",
@@ -288,7 +301,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-12T10:42:52+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "2e6b2b76825afe6d7ee2",
@@ -301,7 +314,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-10T23:58:07+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "c7da010ead1f8a499c44",
@@ -314,7 +327,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-10T04:14:30+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "5c361243f35c9adfa931",
@@ -327,7 +340,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-08T03:12:20+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "0e3642a4ec95bde4f42a",
@@ -340,7 +353,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-08T03:12:20+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "b9e90edbbeed782f4681",
@@ -353,7 +366,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-04T21:56:47+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "d76a77e192dd094aa812",
@@ -366,7 +379,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-04T09:00:16+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "1a4a41cfd9dea6d0b71b",
@@ -379,7 +392,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-01T03:23:29+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "0b0740aaeb421a037419",
@@ -392,7 +405,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-12-01T03:23:29+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "a939823268298b2351a6",
@@ -405,7 +418,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-27T22:24:30+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "c0fdeca5bfd2c130fa49",
@@ -418,7 +431,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-25T22:46:34+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "165729c3cbfbb2e3eb18",
@@ -431,7 +444,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-24T23:31:46+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "75ea09ea3e752e0248bf",
@@ -444,7 +457,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-24T00:58:56+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "b22eec5809ce5c9c44d6",
@@ -457,7 +470,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-20T21:28:51+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "3f2768aeffe25faeeca9",
@@ -470,7 +483,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T21:38:48+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "3c0757dea93563cf21aa",
@@ -483,7 +496,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T21:38:48+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "2bf6e3b53184cd104c37",
@@ -496,7 +509,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T21:38:48+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "37902359fb183e156991",
@@ -509,7 +522,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-17T22:00:47+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "2b90ef71fb0880376bf8",
@@ -522,7 +535,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-18T08:37:57+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "7b5dacba886b8db54898",
@@ -535,7 +548,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-14T07:34:40+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "19fffa6cad9e873bd6ac",
@@ -548,7 +561,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-12T21:00:41+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "f4b34728a6f8e3261976",
@@ -561,7 +574,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-11T07:36:01+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "b13d0e78edd1a3e70a4e",
@@ -574,7 +587,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T23:27:25+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "2e68c4969154600586c3",
@@ -587,7 +600,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "c5bfeedc9f8814604d6b",
@@ -600,7 +613,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "53ca9309f14b041c6790",
@@ -613,7 +626,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "f635e51b46992649ab09",
@@ -626,7 +639,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "e24342c52a0b2ee1fe64",
@@ -639,7 +652,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "22d2ccd53543886c59b8",
@@ -652,20 +665,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
-    },
-    {
-      "id": "f7763a757c0c37e729db",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA",
-      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/10/27/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "published": "2026-10-27",
-      "categoryHint": "vulnerabilidad",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-48356 Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-111497 Google Brotli Unchecked Return Value Vulnerability These types of vulnerabilities are a freque",
-      "status": "pendiente",
-      "verification": "No verificado individualmente",
-      "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     },
     {
       "id": "d88e90fd82c805ab4f49",
@@ -678,7 +678,7 @@
       "status": "pendiente",
       "verification": "No verificado individualmente",
       "firstSeen": "2026-11-09T10:15:49+01:00",
-      "lastSeen": "2026-12-18T13:55:32+01:00"
+      "lastSeen": "2026-12-18T23:06:20+01:00"
     }
   ]
 }

@@ -44,8 +44,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-17T14:18:53+01:00",
-      "nextCheck": "2026-12-18T14:18:53+01:00",
+      "lastChecked": "2026-12-18T23:06:20+01:00",
+      "nextCheck": "2026-12-19T23:06:20+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -59,8 +59,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-15T15:02:12+01:00",
-      "nextCheck": "2026-12-18T15:02:12+01:00",
+      "lastChecked": "2026-12-18T23:06:20+01:00",
+      "nextCheck": "2026-12-21T23:06:20+01:00",
       "pendingEvidence": [
         "https://corp.helpfeel.com/en/news/news-20260916",
         "https://corp.helpfeel.com/en/news/news-20260925"
@@ -73,7 +73,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "36cde13d89a965d5a63b1b739f5d5083c56545b7eecf8da4fa97e49940152344",
+          "sha256": "51dac5b8ed385de0eb280bfa852d0705b6654cc6720791b14cf4066651ca937a",
           "url": "https://corp.helpfeel.com/en/news/news-20260916"
         },
         {
@@ -83,7 +83,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "44b335d068f26b66c68a4b880c8da972814d6771b8d0b24d0e0ae11e4b6a4f2c",
+          "sha256": "5b8b7248b9199c5957dc6e094fb2610bd9a798ac8c9d51b4887212e7fc67ad57",
           "url": "https://corp.helpfeel.com/en/news/news-20260925"
         }
       ]
@@ -92,8 +92,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-17T14:18:53+01:00",
-      "nextCheck": "2026-12-18T14:18:53+01:00",
+      "lastChecked": "2026-12-18T23:06:20+01:00",
+      "nextCheck": "2026-12-19T23:06:20+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -149,8 +149,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-17T14:18:53+01:00",
-      "nextCheck": "2026-12-18T14:18:53+01:00",
+      "lastChecked": "2026-12-18T23:06:20+01:00",
+      "nextCheck": "2026-12-19T23:06:20+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -218,8 +218,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-17T14:18:53+01:00",
-      "nextCheck": "2026-12-18T14:18:53+01:00",
+      "lastChecked": "2026-12-18T23:06:20+01:00",
+      "nextCheck": "2026-12-19T23:06:20+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -233,8 +233,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-17T14:18:53+01:00",
-      "nextCheck": "2026-12-18T14:18:53+01:00",
+      "lastChecked": "2026-12-18T23:06:20+01:00",
+      "nextCheck": "2026-12-19T23:06:20+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -451,8 +451,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-17T14:18:53+01:00",
-      "nextCheck": "2026-12-18T14:18:53+01:00",
+      "lastChecked": "2026-12-18T23:06:20+01:00",
+      "nextCheck": "2026-12-19T23:06:20+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -468,8 +468,8 @@
       ]
     }
   },
-  "lastRun": "2026-12-18T13:55:32+01:00",
-  "lastRunCount": 0,
+  "lastRun": "2026-12-18T23:06:20+01:00",
+  "lastRunCount": 7,
   "pendingCount": 11,
   "policy": {
     "editorialChangesAutomatic": false,
