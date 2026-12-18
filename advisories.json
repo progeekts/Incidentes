@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-17T23:11:17+01:00",
+  "lastReview": "2026-12-18T06:31:58+01:00",
   "sourceStatus": {
     "GitHub Advisory Database": {
       "ok": true,
@@ -119,6 +119,24 @@
       "url": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
       "source": "Node.js Security",
       "highlight": true
+    },
+    {
+      "id": "GHSA-w8m6-r35w-9xrq",
+      "cve": "CVE-2026-59872",
+      "title": "baserCMS Admin API SQL injection via unvalidated query conditions",
+      "product": "baserproject/basercms",
+      "ecosystem": "composer",
+      "severity": "high",
+      "cvss": 8.6,
+      "published": "2026-12-17",
+      "fixed": "5.2.10",
+      "affected": ">= 5.0.0, <= 5.2.9",
+      "summary": "## Affected versions  - baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05) - Likely affects all 5.x versions  ## Vulnerability Description  `UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and passes it directly to CakePHP's `Query::where()` without any allowlist validation or escaping.  **Endpoint:** `GET /baser/api/admin/bc-uploader/uploader_files/index.json`  ### Vulnerable code path  **File:** `plugins/bc-uploader/src/Service/UploaderFilesService.php`  ```",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
+      "source": "GitHub Advisory Database",
+      "highlight": false
     },
     {
       "id": "GHSA-v8x5-rchq-jr47",
