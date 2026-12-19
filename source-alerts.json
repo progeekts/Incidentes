@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-19T18:12:40+01:00",
+  "lastReview": "2026-12-19T22:26:02+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
@@ -11,8 +11,8 @@
       "count": 10
     },
     "CERT-EU": {
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "HTTP Error 502: Bad Gateway"
     },
     "CISA": {
       "ok": true,
