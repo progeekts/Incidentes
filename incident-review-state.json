@@ -44,8 +44,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-18T23:06:20+01:00",
-      "nextCheck": "2026-12-19T23:06:20+01:00",
+      "lastChecked": "2026-12-20T06:12:15+01:00",
+      "nextCheck": "2026-12-21T06:12:15+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -92,13 +92,18 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-18T23:06:20+01:00",
-      "nextCheck": "2026-12-19T23:06:20+01:00",
+      "lastChecked": "2026-12-20T06:12:15+01:00",
+      "nextCheck": "2026-12-21T06:12:15+01:00",
       "pendingEvidence": [],
       "sources": [
         {
-          "ok": false,
-          "reason": "Contenido demasiado grande para comparación",
+          "baseline": true,
+          "changed": false,
+          "etag": "",
+          "httpStatus": 202,
+          "lastModified": "",
+          "ok": true,
+          "sha256": "cebe7e048bc81aa904a437e89a5c52de392b0e489469070754cac37f20012410",
           "url": "https://idscan.net/press-release/notification-of-data-security-incident/"
         },
         {
@@ -150,8 +155,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-18T23:06:20+01:00",
-      "nextCheck": "2026-12-19T23:06:20+01:00",
+      "lastChecked": "2026-12-20T06:12:15+01:00",
+      "nextCheck": "2026-12-21T06:12:15+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -219,8 +224,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-18T23:06:20+01:00",
-      "nextCheck": "2026-12-19T23:06:20+01:00",
+      "lastChecked": "2026-12-20T06:12:15+01:00",
+      "nextCheck": "2026-12-21T06:12:15+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -234,8 +239,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-18T23:06:20+01:00",
-      "nextCheck": "2026-12-19T23:06:20+01:00",
+      "lastChecked": "2026-12-20T06:12:15+01:00",
+      "nextCheck": "2026-12-21T06:12:15+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -452,8 +457,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-18T23:06:20+01:00",
-      "nextCheck": "2026-12-19T23:06:20+01:00",
+      "lastChecked": "2026-12-20T06:12:15+01:00",
+      "nextCheck": "2026-12-21T06:12:15+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -469,8 +474,8 @@
       ]
     }
   },
-  "lastRun": "2026-12-19T22:26:24+01:00",
-  "lastRunCount": 0,
+  "lastRun": "2026-12-20T06:12:15+01:00",
+  "lastRunCount": 6,
   "pendingCount": 11,
   "policy": {
     "editorialChangesAutomatic": false,
