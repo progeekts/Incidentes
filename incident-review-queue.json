@@ -1,7 +1,7 @@
 {
-  "lastGenerated": "2026-12-20T13:29:35+01:00",
-  "sourceReview": "2026-12-20T13:29:14+01:00",
-  "count": 52,
+  "lastGenerated": "2026-12-20T22:42:42+01:00",
+  "sourceReview": "2026-12-20T22:42:13+01:00",
+  "count": 51,
   "publicationPolicy": "Solo cola de revisión. Prohibida la incorporación automática a incidents.json, incidents.js o RSS editorial.",
   "items": [
     {
@@ -14,27 +14,6 @@
       "categoryHint": "vulnerabilidad",
       "score": 60,
       "reason": "Puede describir una vulnerabilidad; normalmente debe permanecer en Security Advisories.",
-      "status": "pendiente de verificación humana",
-      "evidenceCount": 1,
-      "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",
-      "requires": [
-        "Confirmar hecho y fecha con fuente primaria",
-        "Identificar organización y alcance real",
-        "Distinguir acceso, exposición y exfiltración",
-        "Añadir recomendaciones comprobables",
-        "Aprobar ficha editorial antes de publicar"
-      ]
-    },
-    {
-      "id": "d88e90fd82c805ab4f49",
-      "title": "Un falso concurso de baile permite a los ciberdelincuentes utilizar tu cuenta de WhatsApp",
-      "source": "INCIBE Ciudadanía",
-      "sourceType": "official",
-      "sourceUrl": "https://www.incibe.es/ciudadania/avisos/un-falso-concurso-de-baile-permite-los-ciberdelincuentes-utilizar-tu-cuenta-de",
-      "published": "2026-10-21",
-      "categoryHint": "otro",
-      "score": 43,
-      "reason": "Revisar el aviso y comprobar que describe un caso concreto, no una guía general.",
       "status": "pendiente de verificación humana",
       "evidenceCount": 1,
       "duplicateCheck": "sin coincidencia exacta por URL, título o CVE; no descarta duplicados semánticos",
