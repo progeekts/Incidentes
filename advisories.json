@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-21T06:49:53+01:00",
+  "lastReview": "2026-12-21T16:38:50+01:00",
   "sourceStatus": {
     "GitHub Advisory Database": {
       "ok": true,
@@ -119,6 +119,42 @@
       "url": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
       "source": "Node.js Security",
       "highlight": true
+    },
+    {
+      "id": "GHSA-v4w4-w6jm-frqw",
+      "cve": "CVE-2024-52808",
+      "title": "Minder emails have HTML injection through organization names",
+      "product": "github.com/mindersec/minder",
+      "ecosystem": "go",
+      "severity": "medium",
+      "cvss": 5.3,
+      "published": "2026-12-21",
+      "fixed": "0.0.73",
+      "affected": "< 0.0.73",
+      "summary": "Issue: Details of following issue where attackers are able to inject HTML into the organization field at https://cloud.stacklok.com/  Steps to reproduce: Register at https://cloud.stacklok.com/  Inject the organization with fake login  HTML payload. Open the victim's test email, HTML will be rendered. <img width=\"977\" alt=\"Screenshot 2024-08-20 at 2 39 31 AM\" src=\"https://github.com/user-attachments/assets/ef7fa19d-eadf-4ac2-bc15-17a5e16611bc\">   Fake login page in the email template.  FIX: please encode and validate input fields.  Severity: hi",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-22pj-m7g6-rh43",
+      "cve": "CVE-2026-59182",
+      "title": "ShellHub passes untrusted environment variables into SSH sessions",
+      "product": "github.com/shellhub-io/shellhub",
+      "ecosystem": "go",
+      "severity": "medium",
+      "cvss": 5.3,
+      "published": "2026-12-21",
+      "fixed": "0.26.0-rc.1",
+      "affected": "< 0.26.0-rc.1",
+      "summary": "## Summary  ShellHub SSH server is vulnerable to environment variable injection attacks, allowing authenticated users to set dangerous environment variables that can expose sensitive system information and potentially compromise security.  ## Vulnerability Details  - **Type:** Environment Variable Injection [CWE-454](https://cwe.mitre.org/data/definitions/454.html) - **Impact:** Information Disclosure, Potential System Compromise - **Affected Component:** SSH Session Handler - **CVSS:** Medium-High (depending on deployment context)  ## Descript",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-22pj-m7g6-rh43",
+      "source": "GitHub Advisory Database",
+      "highlight": false
     },
     {
       "id": "GHSA-w2xj-4v44-6rqr",
