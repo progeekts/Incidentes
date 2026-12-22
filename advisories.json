@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-22T01:43:45+01:00",
+  "lastReview": "2026-12-22T15:15:22+01:00",
   "sourceStatus": {
     "GitHub Advisory Database": {
       "ok": true,
@@ -171,6 +171,24 @@
       "exploited": false,
       "exploitationStatus": "No confirmado por este catálogo",
       "url": "https://github.com/advisories/GHSA-hcrc-q55c-m29x",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-g2p2-75pc-2pm6",
+      "cve": "CVE-2026-149638",
+      "title": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+      "product": "com.vaadin:flow-server, com.vaadin:vaadin, com.vaadin:vaadin-core",
+      "ecosystem": "maven",
+      "severity": "high",
+      "cvss": 8.2,
+      "published": "2026-12-22",
+      "fixed": "14.14.12, 2.13.11, 23.6.19, 23.6.22, 24.10.16",
+      "affected": ">= 1.0.18, <= 1.0.23, >= 10.0.22, <= 10.0.26, >= 14.10.0, <= 14.10.12, >= 14.11.0, <= 14.11.14, >= 14.12.0, <= 14.12.8",
+      "summary": "### Summary  The request size, file size and file count limits that a Vaadin Flow application configures for an upload, on an `UploadHandler` or on the legacy `StreamReceiver`, were only enforced for `multipart/form-data` requests. An upload sent as the raw request body was not checked against them.  ### Impact  Only applications that configure upload limits are affected. A user who can reach a view containing an upload can send a body of any size, which exhausts memory or disk, and several concurrent requests are enough to make the server unav",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
       "source": "GitHub Advisory Database",
       "highlight": false
     },

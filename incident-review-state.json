@@ -44,8 +44,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-21T06:49:54+01:00",
-      "nextCheck": "2026-12-22T06:49:54+01:00",
+      "lastChecked": "2026-12-22T15:15:22+01:00",
+      "nextCheck": "2026-12-23T15:15:22+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -92,8 +92,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-21T06:49:54+01:00",
-      "nextCheck": "2026-12-22T06:49:54+01:00",
+      "lastChecked": "2026-12-22T15:15:22+01:00",
+      "nextCheck": "2026-12-23T15:15:22+01:00",
       "pendingEvidence": [
         "https://idscan.net/press-release/notification-of-data-security-incident/"
       ],
@@ -104,7 +104,8 @@
           "etag": "",
           "httpStatus": 202,
           "lastModified": "",
-          "ok": true,
+          "ok": false,
+          "reason": "Contenido demasiado grande para comparación",
           "sha256": "719b3b9f11092e03efc3b47a5ba199803fb13c20d53fe5e41d7fe6a1bb5810e7",
           "url": "https://idscan.net/press-release/notification-of-data-security-incident/"
         },
@@ -156,8 +157,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-21T06:49:54+01:00",
-      "nextCheck": "2026-12-22T06:49:54+01:00",
+      "lastChecked": "2026-12-22T15:15:22+01:00",
+      "nextCheck": "2026-12-23T15:15:22+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -176,8 +177,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-19T13:23:41+01:00",
-      "nextCheck": "2026-12-22T13:23:41+01:00",
+      "lastChecked": "2026-12-22T15:15:22+01:00",
+      "nextCheck": "2026-12-25T15:15:22+01:00",
       "pendingEvidence": [
         "https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8153669&companycode=services&lang=en-GB"
       ],
@@ -187,7 +188,7 @@
           "changed": false,
           "etag": "",
           "httpStatus": 200,
-          "lastModified": "Sat, 19 Dec 2026 12:23:41 GMT",
+          "lastModified": "Tue, 22 Dec 2026 14:15:26 GMT",
           "ok": true,
           "sha256": "39bff9c3464f32468b194cec6a45b6e6e74b4d6c30e8b4f652d532312d47eb2e",
           "url": "https://tools.euroland.com/tools/PressReleases/GetPressRelease/?ID=8153669&companycode=services&lang=en-GB"
@@ -225,8 +226,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-21T06:49:54+01:00",
-      "nextCheck": "2026-12-22T06:49:54+01:00",
+      "lastChecked": "2026-12-22T15:15:22+01:00",
+      "nextCheck": "2026-12-23T15:15:22+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -240,8 +241,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-21T06:49:54+01:00",
-      "nextCheck": "2026-12-22T06:49:54+01:00",
+      "lastChecked": "2026-12-22T15:15:22+01:00",
+      "nextCheck": "2026-12-23T15:15:22+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -343,18 +344,18 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-19T13:23:41+01:00",
-      "nextCheck": "2026-12-22T13:23:41+01:00",
+      "lastChecked": "2026-12-22T15:15:22+01:00",
+      "nextCheck": "2026-12-25T15:15:22+01:00",
       "pendingEvidence": [
         "https://workos.com/security/bulletins/october-30th-2026-data-security-incident"
       ],
       "sources": [
         {
           "baseline": false,
-          "changed": true,
+          "changed": false,
           "etag": "",
           "httpStatus": 200,
-          "lastModified": "Thu, 17 Dec 2026 19:42:55 GMT",
+          "lastModified": "Tue, 22 Dec 2026 03:33:23 GMT",
           "ok": true,
           "sha256": "2d1ff40d44fe25f50df7d992b6f48badfd90f4df41c93624511e008d7f2b13ea",
           "url": "https://workos.com/security/bulletins/october-30th-2026-data-security-incident"
@@ -365,8 +366,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-19T13:23:41+01:00",
-      "nextCheck": "2026-12-22T13:23:41+01:00",
+      "lastChecked": "2026-12-22T15:15:22+01:00",
+      "nextCheck": "2026-12-25T15:15:22+01:00",
       "pendingEvidence": [
         "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/",
         "https://www.cyberdaily.au/security/14410-digicert-discloses-security-event-says-customer-data-exposed"
@@ -379,7 +380,7 @@
           "httpStatus": 200,
           "lastModified": "Thu, 05 Nov 2026 16:12:46 GMT",
           "ok": true,
-          "sha256": "569ff92fe194c7f5cc99329b2ba7c5dcf9637342541904cd215580ac868f352a",
+          "sha256": "bb2988b17ecdb93094d581714b6d0a370bd327e85199209f3ecc7cc3a7886e56",
           "url": "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/"
         },
         {
@@ -387,9 +388,9 @@
           "changed": true,
           "etag": "",
           "httpStatus": 200,
-          "lastModified": "Sat, 19 Dec 2026 10:31:22 GMT",
+          "lastModified": "",
           "ok": true,
-          "sha256": "96b8f25a976fb91c7bee194123d510781595d275f1cd19848a01f55bc9e28e5f",
+          "sha256": "96850ceb2831d05f850450a7778566eeccbe35983c7329a78021a553751b4e33",
           "url": "https://www.cyberdaily.au/security/14410-digicert-discloses-security-event-says-customer-data-exposed"
         }
       ]
@@ -398,8 +399,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-19T13:23:41+01:00",
-      "nextCheck": "2026-12-22T13:23:41+01:00",
+      "lastChecked": "2026-12-22T15:15:22+01:00",
+      "nextCheck": "2026-12-25T15:15:22+01:00",
       "pendingEvidence": [
         "https://support.msecure.com/en/support/discussions/topics/36000038998/page/1?url_locale=en",
         "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
@@ -412,7 +413,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "c21bf54df6deb558d96141a1e0dc2a7de6dcaaebefb8c42ed8dfb93ef737708c",
+          "sha256": "423fe4f8156c4ec44de11362fd51ad8616752492d1113fc6294e1274cc4df266",
           "url": "https://support.msecure.com/en/support/discussions/topics/36000038998/page/1?url_locale=en"
         },
         {
@@ -422,7 +423,7 @@
           "httpStatus": 200,
           "lastModified": "Wed, 04 Nov 2026 16:00:19 GMT",
           "ok": true,
-          "sha256": "b4191d8e46ab397fcc23fd14020240f6c8e68fa9799e944245f5308745a974c4",
+          "sha256": "2afb1822806c8c9dd40f9251b7ec51d9bedd80f6fa448390ab296ef6aa5b44fe",
           "url": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
         }
       ]
@@ -458,8 +459,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-21T06:49:54+01:00",
-      "nextCheck": "2026-12-22T06:49:54+01:00",
+      "lastChecked": "2026-12-22T15:15:22+01:00",
+      "nextCheck": "2026-12-23T15:15:22+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -475,8 +476,8 @@
       ]
     }
   },
-  "lastRun": "2026-12-22T01:43:46+01:00",
-  "lastRunCount": 1,
+  "lastRun": "2026-12-22T15:15:22+01:00",
+  "lastRunCount": 10,
   "pendingCount": 12,
   "policy": {
     "editorialChangesAutomatic": false,
