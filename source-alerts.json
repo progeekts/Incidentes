@@ -1,10 +1,10 @@
 {
-  "lastReview": "2026-12-22T15:13:48+01:00",
+  "lastReview": "2026-12-23T00:13:49+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": false,
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 10
     },
     "INCIBE-CERT": {
       "ok": true,
@@ -21,6 +21,14 @@
   },
   "disclaimer": "Avisos recopilados automáticamente de fuentes externas, sin validación editorial individual. No equivalen a incidentes confirmados por Alertas CiberSec.",
   "items": [
+    {
+      "id": "e0e0417021c11ed283d0",
+      "source": "INCIBE Ciudadanía",
+      "title": "Recomendaciones de ciberseguridad ante ciberincidentes",
+      "url": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
+      "published": "Tue, 22 Dec 2026 13:15:24 +0000",
+      "summary": "Recomendaciones de ciberseguridad ante ciberincidentes Mar, 22/12/2026 - 14:15 Aviso Recursos Afectados Cualquier persona que reciba una comunicación sobre un supuesto incidente, especialmente si utiliza los servicios de la entidad suplantada o si esta le ha informado de que sus datos han quedado expuestos. Descripción Ante los recientes ciberataques a empresas y organismos públicos, desde INCIBE te recordamos que los ciberdelincuentes pueden apr"
+    },
     {
       "id": "f16d50b928de957ee2ee",
       "source": "INCIBE Ciudadanía",
@@ -92,14 +100,6 @@
       "url": "https://www.incibe.es/ciudadania/avisos/suplantan-al-lidl-traves-de-tiendas-online-fraudulentas",
       "published": "Wed, 06 May 2026 11:32:10 +0000",
       "summary": "Suplantan al LIDL a través de tiendas online fraudulentas Mié, 06/05/2026 - 13:32 Aviso Recursos Afectados Cualquier usuario que realice una búsqueda o reciba un mensaje con un enlace que redirija a las páginas fraudulentas y realice una compra. Descripción Se ha detectado una campaña de anuncios fraudulentos, que suplantan al supermercado, LIDL. Los anuncios se muestras en la zona de productos promocionados de los buscadores o se difunden a trav"
-    },
-    {
-      "id": "2704737837d85e4747ce",
-      "source": "INCIBE Ciudadanía",
-      "title": "Desconfía de supuestas notificaciones de la Guardia Civil y Europol sobre la \"Operación Endgame\"",
-      "url": "https://www.incibe.es/ciudadania/avisos/desconfia-de-supuestas-notificaciones-de-la-guardia-civil-y-europol-sobre-la",
-      "published": "Wed, 18 Mar 2026 08:24:19 +0000",
-      "summary": "Desconfía de supuestas notificaciones de la Guardia Civil y Europol sobre la \"Operación Endgame\" Mié, 18/03/2026 - 09:24 Aviso Recursos Afectados Cualquier usuario que reciba el correo electrónico con el asunto \"CONVOCATORIA\", o similar, con el archivo adjunto denominado \"NOTIFICACION_EXP_217-124 (1).pdf\" y se haya puesto en contacto con el buzón indicado en el PDF. Descripción Se ha detectado una campaña de correos electrónicos fraudulentos, phi"
     },
     {
       "id": "89cec613571fe852ca31",
@@ -262,6 +262,14 @@
       "summary": "On 12 November 2026, the Cloud Software Group published security bulletins for its Citrix products addressing 28 memory flaws in Citrix NetScaler ADC and Citrix NetScaler Gateway. One of these vulnerabilities, CVE-2026-120868, affects every deployment, including those using the default configuration. The vendor bulletin describes the impact as unpredictable behaviour and denial of service. Citrix reports no exploitation, and no public proof-of-co"
     },
     {
+      "id": "a05aa314a345085b0625",
+      "source": "CISA",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "published": "Tue, 22 Dec 26 12:00:00 +0000",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 2"
+    },
+    {
       "id": "74d895ac5f3515e825d3",
       "source": "CISA",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -350,20 +358,20 @@
       "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulner"
     },
     {
-      "id": "0b0740aaeb421a037419",
-      "source": "CISA",
-      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "published": "Mon, 30 Nov 26 12:00:00 +0000",
-      "summary": "Update December 15, 2026:&nbsp; CISA has updated this Alert to provide a SIGMA detection rule to help identify potentially suspicious activity. &nbsp; Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity.&nbsp; Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrus"
-    },
-    {
       "id": "1a4a41cfd9dea6d0b71b",
       "source": "CISA",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "published": "Mon, 30 Nov 26 12:00:00 +0000",
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the fe"
+    },
+    {
+      "id": "0b0740aaeb421a037419",
+      "source": "CISA",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "published": "Mon, 30 Nov 26 12:00:00 +0000",
+      "summary": "Update December 15, 2026:&nbsp; CISA has updated this Alert to provide a SIGMA detection rule to help identify potentially suspicious activity. &nbsp; Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity.&nbsp; Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrus"
     },
     {
       "id": "a939823268298b2351a6",
@@ -492,14 +500,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/10/29/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "published": "Thu, 29 Oct 26 12:00:00 +0000",
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-97229 GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound vulnerability CVE-2026-76418 Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability These types of vulnerabilities are a frequent attack vector f"
-    },
-    {
-      "id": "22d2ccd53543886c59b8",
-      "source": "CISA",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/10/28/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "published": "Wed, 28 Oct 26 12:00:00 +0000",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-41709 Broadcom VMWare ESX Insufficient Logging Vulnerability CVE-2026-46300 Linux Kernel Missing Initialization of a Variable Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp; Binding Operationa"
     }
   ]
 }
