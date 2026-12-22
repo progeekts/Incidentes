@@ -59,8 +59,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-18T23:06:20+01:00",
-      "nextCheck": "2026-12-21T23:06:20+01:00",
+      "lastChecked": "2026-12-22T01:43:46+01:00",
+      "nextCheck": "2026-12-25T01:43:46+01:00",
       "pendingEvidence": [
         "https://corp.helpfeel.com/en/news/news-20260916",
         "https://corp.helpfeel.com/en/news/news-20260925"
@@ -73,7 +73,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "51dac5b8ed385de0eb280bfa852d0705b6654cc6720791b14cf4066651ca937a",
+          "sha256": "231ff146190df210b04c26acc3c461eb95b5c3b1c5430a6b56f6a7646cc3f089",
           "url": "https://corp.helpfeel.com/en/news/news-20260916"
         },
         {
@@ -83,7 +83,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "5b8b7248b9199c5957dc6e094fb2610bd9a798ac8c9d51b4887212e7fc67ad57",
+          "sha256": "f3e82dbfbab2bbd6eb74c27cd3919092e968c10696d2dc122c3312ba4c807b38",
           "url": "https://corp.helpfeel.com/en/news/news-20260925"
         }
       ]
@@ -475,8 +475,8 @@
       ]
     }
   },
-  "lastRun": "2026-12-21T16:38:50+01:00",
-  "lastRunCount": 9,
+  "lastRun": "2026-12-22T01:43:46+01:00",
+  "lastRunCount": 1,
   "pendingCount": 12,
   "policy": {
     "editorialChangesAutomatic": false,

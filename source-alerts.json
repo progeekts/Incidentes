@@ -1,14 +1,14 @@
 {
-  "lastReview": "2026-12-21T16:38:12+01:00",
+  "lastReview": "2026-12-22T01:43:33+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
-      "ok": false,
-      "error": "Feed sin entradas utilizables"
+      "ok": true,
+      "count": 10
     },
     "INCIBE-CERT": {
-      "ok": false,
-      "error": "Feed sin entradas utilizables"
+      "ok": true,
+      "count": 10
     },
     "CERT-EU": {
       "ok": true,
@@ -102,6 +102,22 @@
       "summary": "Desconfía de supuestas notificaciones de la Guardia Civil y Europol sobre la \"Operación Endgame\" Mié, 18/03/2026 - 09:24 Aviso Recursos Afectados Cualquier usuario que reciba el correo electrónico con el asunto \"CONVOCATORIA\", o similar, con el archivo adjunto denominado \"NOTIFICACION_EXP_217-124 (1).pdf\" y se haya puesto en contacto con el buzón indicado en el PDF. Descripción Se ha detectado una campaña de correos electrónicos fraudulentos, phi"
     },
     {
+      "id": "89cec613571fe852ca31",
+      "source": "INCIBE-CERT",
+      "title": "Inyección de código en productos de Schneider Electric",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-productos-de-schneider-electric",
+      "published": "Mon, 21 Dec 2026 08:57:14 +0000",
+      "summary": "Inyección de código en productos de Schneider Electric Lun, 21/12/2026 - 09:57 Aviso SCI Recursos Afectados Schneider Electric recomienda revisar los sistemas Windows que utilizan IIS y ASP.NET sobre .NET Framework 3.5 o 4.x en los siguientes productos, en todas sus versiones: EcoStruxure Power Operations, EcoStruxure Power Monitoring Expert y EcoStruxure Site Server. EcoStruxure Foxboro DCS Maintenance Advisor y EcoStruxure Foxboro DCS Batch Man"
+    },
+    {
+      "id": "9030adb47fe1aa4ab48b",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de Bosch",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-bosch-3",
+      "published": "Mon, 21 Dec 2026 08:42:32 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de Bosch Lun, 21/12/2026 - 09:42 Aviso SCI Recursos Afectados Bosch BIS 360, basado en Advancis WinGuard X5: BIS 360 Lite Grundpaket (QMG-B360LIT-BASE). BIS 360 Plus Grundpaket (QMG-B360PLU-BASE). BIS 360 Professional (QMG-B360PRO-BASE). En estas ediciones, la exposición depende de los componentes instalados: .NET 8 y 10, ASP.NET Core 8 y 10 o Node.js: cualquier versión de BIS 360 que conserve una extensión"
+    },
+    {
       "id": "ca81e94a653341db9e97",
       "source": "INCIBE-CERT",
       "title": "Múltiples vulnerabilidades en productos de Siemens",
@@ -166,27 +182,11 @@
       "summary": "Omisión de autenticación en GX Works3 de Mitsubishi Electric Mar, 15/12/2026 - 09:21 Aviso SCI Recursos Afectados GX Works3, todas las versiones. Descripción Arnav Gavli ha informado sobre 1 vulnerabilidad de severidad crítica en la función Block Password de GX Works3. Un atacante local con acceso a los archivos del proyecto podría eludir la protección por contraseña y consultar, modificar, dañar o eliminar la información protegida de los program"
     },
     {
-      "id": "dd06adff2df5304d6e1a",
-      "source": "INCIBE-CERT",
-      "title": "Múltiples vulnerabilidades en productos de Siemens",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-2",
-      "published": "Tue, 15 Dec 2026 08:21:18 +0000",
-      "summary": "Múltiples vulnerabilidades en productos de Siemens Mar, 15/12/2026 - 09:21 Aviso SCI Recursos Afectados Las siguientes familias están afectadas por CVE-2026-142748 y CVE-2026-145705: Desigo CC, todas las versiones de las ramas V8, V9 y V10. SENTRON Powermanager, todas las versiones de las ramas V8, V9 y V10. SiPass, todas las versiones. Siveillance Video, todas las versiones. En SIPORT, todas las versiones están afectadas únicamente por CVE-2026-"
-    },
-    {
-      "id": "38e359730ccf8f8cfa42",
-      "source": "INCIBE-CERT",
-      "title": "[Actualización 15/12/2026] Inyección de código en FactoryTalk Services Platform de Rockwell Automation",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-factorytalk-services-platform-de-rockwell-automation",
-      "published": "Mon, 14 Dec 2026 08:26:54 +0000",
-      "summary": "[Actualización 15/12/2026] Inyección de código en FactoryTalk Services Platform de Rockwell Automation Lun, 14/12/2026 - 09:26 Aviso SCI Recursos Afectados FactoryTalk Services Platform, versiones 6.60 y 17.00, cuando se haya instalado HistorianME Security Web Service o FactoryTalk System Status Portal y el sistema no disponga de la corrección de Microsoft .NET Framework. [Actualización 15/12/2026] Rockwell Automation amplía el alcance a los sigu"
-    },
-    {
       "id": "5db657a8c1033d4b99a3",
       "source": "CERT-EU",
       "title": "2026-029: Critical Vulnerability in Keycloak",
       "url": "https://cert.europa.eu/publications/security-advisories/2026-029/",
-      "published": "Thu, 17 Dec 2026 11:31:50 CET",
+      "published": "Mon, 21 Dec 2026 16:48:57 CET",
       "summary": "On 15 December 2026, RedHat published an advisory addressing a critical authentication bypass affecting Keycloak deployments configured with external identity brokering. An attacker could exploit this vulnerability to impersonate local users, including realm administrators. CERT-EU recommends updating affected deployments as soon as possible."
     },
     {
