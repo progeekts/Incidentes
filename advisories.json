@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-23T14:56:59+01:00",
+  "lastReview": "2026-12-24T00:07:52+01:00",
   "sourceStatus": {
     "GitHub Advisory Database": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "CISA KEV": {
       "ok": true,
-      "count": 1863
+      "count": 1867
     }
   },
   "note": "Catálogo parcial y acumulativo: 300 advisories por consulta (máximo histórico local 1200). La ausencia en CISA KEV no implica ausencia de explotación.",
@@ -119,6 +119,60 @@
       "url": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
       "source": "Node.js Security",
       "highlight": true
+    },
+    {
+      "id": "GHSA-wppr-qmp4-w627",
+      "cve": "CVE-2026-112148",
+      "title": "line/liff: DOM-based cross-site scripting",
+      "product": "@line/liff",
+      "ecosystem": "npm",
+      "severity": "medium",
+      "cvss": 5.1,
+      "published": "2026-12-23",
+      "fixed": "2.31.1",
+      "affected": ">= 2.20.0, < 2.31.1",
+      "summary": "### Summary  LIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may execute in the origin of the affected LIFF application's endpoint.  ### Impact  Depending on the application's state and implementation, an attacker may be able to: - Read authentication tokens or other sensitive data accessible to JavaScript in the application's origin. - Read localStorage data or cookies accessible to JavaScript. Cookies mark",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-wppr-qmp4-w627",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-wm65-64rq-rh8r",
+      "cve": "CVE-2026-55560",
+      "title": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+      "product": "wsgidav",
+      "ecosystem": "pip",
+      "severity": "high",
+      "cvss": 7.4,
+      "published": "2026-12-23",
+      "fixed": "4.3.5",
+      "affected": "< 4.3.5",
+      "summary": "WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbolic link. If the shared tree already contains an intermediate directory symlink that points outside the configured root, a WebDAV client can request a non-link descendant so the leaf-only guard and lexical containment check both pass, allowing the client to read, wri",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-f37j-mqhm-fvh9",
+      "cve": "",
+      "title": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+      "product": "@novu/application-generic",
+      "ecosystem": "npm",
+      "severity": "medium",
+      "cvss": 4.3,
+      "published": "2026-12-23",
+      "fixed": "Consultar fuente",
+      "affected": "<= 0.24.2",
+      "summary": "### Summary An environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and does not apply the environment-scope guard that the integrations endpoints enforce. So a Development key can read a Production workflow's full configuration. The 3.17.0 hardening added that guard to integrations, environment variables, and environments, but the workflow",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
+      "source": "GitHub Advisory Database",
+      "highlight": false
     },
     {
       "id": "GHSA-xq25-2x9w-94w9",
@@ -1329,8 +1383,8 @@
     {
       "id": "GHSA-8g3h-c45c-7pg3",
       "cve": "CVE-2026-145573",
-      "title": "ultrajson leaks objects returned by a recursive `default` handler",
-      "product": "ultrajson",
+      "title": "ujson leaks objects returned by a recursive `default` handler",
+      "product": "ujson",
       "ecosystem": "pip",
       "severity": "low",
       "cvss": 3.7,
