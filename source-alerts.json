@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-23T07:09:35+01:00",
+  "lastReview": "2026-12-23T14:56:48+01:00",
   "timezone": "Europe/Madrid",
   "status": {
     "INCIBE Ciudadanía": {
@@ -102,6 +102,22 @@
       "summary": "Suplantan al LIDL a través de tiendas online fraudulentas Mié, 06/05/2026 - 13:32 Aviso Recursos Afectados Cualquier usuario que realice una búsqueda o reciba un mensaje con un enlace que redirija a las páginas fraudulentas y realice una compra. Descripción Se ha detectado una campaña de anuncios fraudulentos, que suplantan al supermercado, LIDL. Los anuncios se muestras en la zona de productos promocionados de los buscadores o se difunden a trav"
     },
     {
+      "id": "fd2b94a961c0657443d0",
+      "source": "INCIBE-CERT",
+      "title": "Uso de credenciales débiles en supervisores boss de CAREL",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-debiles-en-supervisores-boss-de-carel",
+      "published": "Wed, 23 Dec 2026 08:56:48 +0000",
+      "summary": "Uso de credenciales débiles en supervisores boss de CAREL Mié, 23/12/2026 - 09:56 Aviso SCI Recursos Afectados Supervisores CAREL de la rama 1.x: boss, boss one y boss micro: versiones anteriores a Service Pack 1.15.0. boss mini: versiones anteriores a Service Pack 1.15.0 hotfix 20260501. La rama 2.x no está afectada. Descripción CAREL ha publicado, en coordinación con CSIRT Italia, 1 vulnerabilidad de severidad crítica en los supervisores de la "
+    },
+    {
+      "id": "b16667253d629b7fe721",
+      "source": "INCIBE-CERT",
+      "title": "Múltiples vulnerabilidades en productos de Beckhoff",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-beckhoff-1",
+      "published": "Wed, 23 Dec 2026 08:45:18 +0000",
+      "summary": "Múltiples vulnerabilidades en productos de Beckhoff Mié, 23/12/2026 - 09:45 Aviso SCI Recursos Afectados Beckhoff Device Manager UI en equipos IPC y CX ( CVE-2026-93557 ). Versiones afectadas de las imágenes de sistema operativo, con ambos extremos incluidos: Windows CE 6.0 con TwinCAT 3.1, compilación 4024 (CX50x0, CBxx53, CB3052 y CB3054): de v400a a v410c. Windows Embedded Compact 7 con TwinCAT 3.1, compilación 4024 (CX20x0, CBxx55, CBxx56, CX"
+    },
+    {
       "id": "89cec613571fe852ca31",
       "source": "INCIBE-CERT",
       "title": "Inyección de código en productos de Schneider Electric",
@@ -164,22 +180,6 @@
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-codificadas-en-sicam-fsi-manager-de-siemens",
       "published": "Thu, 17 Dec 2026 10:21:37 +0000",
       "summary": "Uso de credenciales codificadas en SICAM FSI Manager de Siemens Jue, 17/12/2026 - 11:21 Aviso SCI Recursos Afectados SICAM FSI Manager, todas las versiones anteriores a V1.5.0. Esta aplicación integra los sensores SICAM FSI V2.0 en sistemas SCADA. Descripción Siemens ha publicado 1 vulnerabilidad de severidad crítica en SICAM FSI Manager. Su explotación permitiría a un atacante remoto sin autenticar eludir el control de acceso y ejecutar código a"
-    },
-    {
-      "id": "31a2999952bc2b350784",
-      "source": "INCIBE-CERT",
-      "title": "Escritura fuera de límites en Smart Home Controller II de Bosch",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-smart-home-controller-ii-de-bosch",
-      "published": "Wed, 16 Dec 2026 09:07:31 +0000",
-      "summary": "Escritura fuera de límites en Smart Home Controller II de Bosch Mié, 16/12/2026 - 10:07 Aviso SCI Recursos Afectados Bosch Smart Home Controller II (BSHC2) con la función opcional Matter Bridge habilitada. El fabricante identifica versiones de firmware afectadas a partir de la 10.21, incluida la 10.37.6259-6144. Descripción Bosch ha publicado 1 vulnerabilidad de severidad crítica en el servicio Matter Bridge de Smart Home Controller II. Si esta f"
-    },
-    {
-      "id": "4bd97124bb8962d19fff",
-      "source": "INCIBE-CERT",
-      "title": "Omisión de autenticación en GX Works3 de Mitsubishi Electric",
-      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric",
-      "published": "Tue, 15 Dec 2026 08:21:20 +0000",
-      "summary": "Omisión de autenticación en GX Works3 de Mitsubishi Electric Mar, 15/12/2026 - 09:21 Aviso SCI Recursos Afectados GX Works3, todas las versiones. Descripción Arnav Gavli ha informado sobre 1 vulnerabilidad de severidad crítica en la función Block Password de GX Works3. Un atacante local con acceso a los archivos del proyecto podría eludir la protección por contraseña y consultar, modificar, dañar o eliminar la información protegida de los program"
     },
     {
       "id": "5db657a8c1033d4b99a3",
