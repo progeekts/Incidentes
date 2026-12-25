@@ -44,8 +44,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-24T00:07:53+01:00",
-      "nextCheck": "2026-12-25T00:07:53+01:00",
+      "lastChecked": "2026-12-25T07:16:57+01:00",
+      "nextCheck": "2026-12-26T07:16:57+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -59,8 +59,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-22T01:43:46+01:00",
-      "nextCheck": "2026-12-25T01:43:46+01:00",
+      "lastChecked": "2026-12-25T07:16:57+01:00",
+      "nextCheck": "2026-12-28T07:16:57+01:00",
       "pendingEvidence": [
         "https://corp.helpfeel.com/en/news/news-20260916",
         "https://corp.helpfeel.com/en/news/news-20260925"
@@ -73,7 +73,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "231ff146190df210b04c26acc3c461eb95b5c3b1c5430a6b56f6a7646cc3f089",
+          "sha256": "6a9ef171b814296a0c016a7401c450bc98e03bf01888f840d78e1600bff5bdb1",
           "url": "https://corp.helpfeel.com/en/news/news-20260916"
         },
         {
@@ -83,7 +83,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "f3e82dbfbab2bbd6eb74c27cd3919092e968c10696d2dc122c3312ba4c807b38",
+          "sha256": "cae35c7db649ccb5a47af8ba50e58bd2e7da4eb9b080f93a103c898bc503b733",
           "url": "https://corp.helpfeel.com/en/news/news-20260925"
         }
       ]
@@ -92,8 +92,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-24T00:07:53+01:00",
-      "nextCheck": "2026-12-25T00:07:53+01:00",
+      "lastChecked": "2026-12-25T07:16:57+01:00",
+      "nextCheck": "2026-12-26T07:16:57+01:00",
       "pendingEvidence": [
         "https://idscan.net/press-release/notification-of-data-security-incident/"
       ],
@@ -104,9 +104,8 @@
           "etag": "",
           "httpStatus": 202,
           "lastModified": "",
-          "ok": false,
-          "reason": "Contenido demasiado grande para comparación",
-          "sha256": "719b3b9f11092e03efc3b47a5ba199803fb13c20d53fe5e41d7fe6a1bb5810e7",
+          "ok": true,
+          "sha256": "d5831b9c07bb75a3404998aa0bc06124fc26a48dffafbbb3d71c779081d990f0",
           "url": "https://idscan.net/press-release/notification-of-data-security-incident/"
         },
         {
@@ -157,8 +156,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-24T00:07:53+01:00",
-      "nextCheck": "2026-12-25T00:07:53+01:00",
+      "lastChecked": "2026-12-25T07:16:57+01:00",
+      "nextCheck": "2026-12-26T07:16:57+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -226,8 +225,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-24T00:07:53+01:00",
-      "nextCheck": "2026-12-25T00:07:53+01:00",
+      "lastChecked": "2026-12-25T07:16:57+01:00",
+      "nextCheck": "2026-12-26T07:16:57+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -241,8 +240,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-24T00:07:53+01:00",
-      "nextCheck": "2026-12-25T00:07:53+01:00",
+      "lastChecked": "2026-12-25T07:16:57+01:00",
+      "nextCheck": "2026-12-26T07:16:57+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -459,8 +458,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-24T00:07:53+01:00",
-      "nextCheck": "2026-12-25T00:07:53+01:00",
+      "lastChecked": "2026-12-25T07:16:57+01:00",
+      "nextCheck": "2026-12-26T07:16:57+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -476,8 +475,8 @@
       ]
     }
   },
-  "lastRun": "2026-12-25T00:02:36+01:00",
-  "lastRunCount": 0,
+  "lastRun": "2026-12-25T07:16:57+01:00",
+  "lastRunCount": 7,
   "pendingCount": 12,
   "policy": {
     "editorialChangesAutomatic": false,
