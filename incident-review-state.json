@@ -44,13 +44,13 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-25T07:16:57+01:00",
-      "nextCheck": "2026-12-26T07:16:57+01:00",
+      "lastChecked": "2026-12-26T14:19:24+01:00",
+      "nextCheck": "2026-12-27T14:19:24+01:00",
       "pendingEvidence": [],
       "sources": [
         {
           "ok": false,
-          "reason": "Contenido demasiado grande para comparación",
+          "reason": "The read operation timed out",
           "url": "https://www.incibe.es/ciudadania/avisos/correos-y-sms-suplantan-la-dgt-para-robar-tus-datos-con-falsas-multas"
         }
       ]
@@ -92,8 +92,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-25T07:16:57+01:00",
-      "nextCheck": "2026-12-26T07:16:57+01:00",
+      "lastChecked": "2026-12-26T14:19:24+01:00",
+      "nextCheck": "2026-12-27T14:19:24+01:00",
       "pendingEvidence": [
         "https://idscan.net/press-release/notification-of-data-security-incident/"
       ],
@@ -104,7 +104,8 @@
           "etag": "",
           "httpStatus": 202,
           "lastModified": "",
-          "ok": true,
+          "ok": false,
+          "reason": "Contenido demasiado grande para comparación",
           "sha256": "d5831b9c07bb75a3404998aa0bc06124fc26a48dffafbbb3d71c779081d990f0",
           "url": "https://idscan.net/press-release/notification-of-data-security-incident/"
         },
@@ -156,8 +157,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-25T07:16:57+01:00",
-      "nextCheck": "2026-12-26T07:16:57+01:00",
+      "lastChecked": "2026-12-26T14:19:24+01:00",
+      "nextCheck": "2026-12-27T14:19:24+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -225,8 +226,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-25T07:16:57+01:00",
-      "nextCheck": "2026-12-26T07:16:57+01:00",
+      "lastChecked": "2026-12-26T14:19:24+01:00",
+      "nextCheck": "2026-12-27T14:19:24+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -240,8 +241,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-25T07:16:57+01:00",
-      "nextCheck": "2026-12-26T07:16:57+01:00",
+      "lastChecked": "2026-12-26T14:19:24+01:00",
+      "nextCheck": "2026-12-27T14:19:24+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -458,8 +459,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-25T07:16:57+01:00",
-      "nextCheck": "2026-12-26T07:16:57+01:00",
+      "lastChecked": "2026-12-26T14:19:24+01:00",
+      "nextCheck": "2026-12-27T14:19:24+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -475,8 +476,8 @@
       ]
     }
   },
-  "lastRun": "2026-12-26T07:04:45+01:00",
-  "lastRunCount": 0,
+  "lastRun": "2026-12-26T14:19:24+01:00",
+  "lastRunCount": 6,
   "pendingCount": 12,
   "policy": {
     "editorialChangesAutomatic": false,
