@@ -4,8 +4,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-27T23:24:14+01:00",
-      "nextCheck": "2026-12-28T23:24:14+01:00",
+      "lastChecked": "2026-12-28T23:36:04+01:00",
+      "nextCheck": "2026-12-29T23:36:04+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -19,8 +19,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-27T23:24:14+01:00",
-      "nextCheck": "2026-12-28T23:24:14+01:00",
+      "lastChecked": "2026-12-28T23:36:04+01:00",
+      "nextCheck": "2026-12-29T23:36:04+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -92,8 +92,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-27T14:29:12+01:00",
-      "nextCheck": "2026-12-28T14:29:12+01:00",
+      "lastChecked": "2026-12-28T23:36:04+01:00",
+      "nextCheck": "2026-12-29T23:36:04+01:00",
       "pendingEvidence": [
         "https://idscan.net/press-release/notification-of-data-security-incident/"
       ],
@@ -120,8 +120,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-27T23:24:14+01:00",
-      "nextCheck": "2026-12-28T23:24:14+01:00",
+      "lastChecked": "2026-12-28T23:36:04+01:00",
+      "nextCheck": "2026-12-29T23:36:04+01:00",
       "pendingEvidence": [
         "https://cert.europa.eu/publications/security-advisories/2026-014/"
       ],
@@ -133,7 +133,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "c9fc84c2698b5191ac58846c2f93369d3a2ec9b3231a1be15bf50e1fa7b0a54a",
+          "sha256": "d0330355ceb49101812eb4cce7d00c08798bc33e9e1335930f2366f2686593b0",
           "url": "https://cert.europa.eu/publications/security-advisories/2026-014/"
         }
       ]
@@ -142,8 +142,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-27T23:24:14+01:00",
-      "nextCheck": "2026-12-28T23:24:14+01:00",
+      "lastChecked": "2026-12-28T23:36:04+01:00",
+      "nextCheck": "2026-12-29T23:36:04+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -199,8 +199,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-27T23:24:14+01:00",
-      "nextCheck": "2026-12-28T23:24:14+01:00",
+      "lastChecked": "2026-12-28T23:36:04+01:00",
+      "nextCheck": "2026-12-29T23:36:04+01:00",
       "pendingEvidence": [
         "https://cert.europa.eu/publications/security-advisories/2026-017/"
       ],
@@ -212,7 +212,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "0e8f157e4958d75327ab6379da24077769b7bc9eb097c5f2fd2001b84054ea62",
+          "sha256": "2f2e3964abf551f501dcad8f088ee979c9c03b2a8363f0a866393121269b8fd7",
           "url": "https://cert.europa.eu/publications/security-advisories/2026-017/"
         },
         {
@@ -256,8 +256,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-27T23:24:14+01:00",
-      "nextCheck": "2026-12-28T23:24:14+01:00",
+      "lastChecked": "2026-12-28T23:36:04+01:00",
+      "nextCheck": "2026-12-29T23:36:04+01:00",
       "pendingEvidence": [
         "https://cert.europa.eu/publications/security-advisories/2026-019/",
         "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-5-1-released/"
@@ -270,7 +270,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "b22b9be368eef141938a1232de587fca98cf051961b58d91cb1d0a0e097b0068",
+          "sha256": "f559ba8b70c028f2f961a8b62ec423e001172d2d71d3f2e9f16e58124ff8beab",
           "url": "https://cert.europa.eu/publications/security-advisories/2026-019/"
         },
         {
@@ -289,8 +289,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-27T23:24:14+01:00",
-      "nextCheck": "2026-12-28T23:24:14+01:00",
+      "lastChecked": "2026-12-28T23:36:04+01:00",
+      "nextCheck": "2026-12-29T23:36:04+01:00",
       "pendingEvidence": [
         "https://cert.europa.eu/publications/security-advisories/2026-016/"
       ],
@@ -302,7 +302,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "e81e8e84dce4abb24ea50c3b11157c80100cf9a1c21b14667c74e06537d81abb",
+          "sha256": "a068c532fed524de466436a536ad85113f1e69b3888f032544a131ca6fc8ce20",
           "url": "https://cert.europa.eu/publications/security-advisories/2026-016/"
         }
       ]
@@ -311,8 +311,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-27T23:24:14+01:00",
-      "nextCheck": "2026-12-28T23:24:14+01:00",
+      "lastChecked": "2026-12-28T23:36:04+01:00",
+      "nextCheck": "2026-12-29T23:36:04+01:00",
       "pendingEvidence": [
         "https://cert.europa.eu/publications/security-advisories/2026-018/",
         "https://www.php.net/archive/2026.php#2026-10-20-1"
@@ -325,7 +325,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "a4c99454b67471f87dc5b86bc1c20ee682493654d6098b1a51144adb4d80e909",
+          "sha256": "2f28061de116d3f21e6d6496e4fcbd3e121d34f6dad9240062bbe390a5e2222a",
           "url": "https://cert.europa.eu/publications/security-advisories/2026-018/"
         },
         {
@@ -432,8 +432,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-27T23:24:14+01:00",
-      "nextCheck": "2026-12-28T23:24:14+01:00",
+      "lastChecked": "2026-12-28T23:36:04+01:00",
+      "nextCheck": "2026-12-29T23:36:04+01:00",
       "pendingEvidence": [
         "https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/"
       ],
@@ -450,7 +450,7 @@
           "httpStatus": 200,
           "lastModified": "Fri, 06 Nov 2026 14:09:58 GMT",
           "ok": true,
-          "sha256": "8310bd6a033421b3b7fa46d613b2c147b21f8db2105fc69ff041c6e5ddae665e",
+          "sha256": "0fd46c75afa64fac1ad772febd5ee21b860860ebcb105907ec3ff965096f6403",
           "url": "https://www.bleepingcomputer.com/news/security/nikke-pc-game-launcher-hacked-to-spread-remote-access-data-stealing-malware/"
         }
       ]
@@ -476,8 +476,8 @@
       ]
     }
   },
-  "lastRun": "2026-12-28T07:49:25+01:00",
-  "lastRunCount": 1,
+  "lastRun": "2026-12-28T23:36:04+01:00",
+  "lastRunCount": 10,
   "pendingCount": 12,
   "policy": {
     "editorialChangesAutomatic": false,
@@ -486,6 +486,6 @@
     "maxSourcesPerIncident": 2,
     "note": "Las señales por cambios remotos requieren verificación; no actualizan los incidentes."
   },
-  "remainingDue": 0,
+  "remainingDue": 5,
   "version": 1
 }
