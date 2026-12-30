@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-12-30T07:41:48+01:00",
+  "lastReview": "2026-12-30T20:39:43+01:00",
   "sourceStatus": {
     "GitHub Advisory Database": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "CISA KEV": {
       "ok": true,
-      "count": 1874
+      "count": 1882
     }
   },
   "note": "Catálogo parcial y acumulativo: 300 advisories por consulta (máximo histórico local 1200). La ausencia en CISA KEV no implica ausencia de explotación.",
@@ -243,6 +243,24 @@
       "exploited": false,
       "exploitationStatus": "No confirmado por este catálogo",
       "url": "https://github.com/advisories/GHSA-rhj3-8v7v-9x9v",
+      "source": "GitHub Advisory Database",
+      "highlight": false
+    },
+    {
+      "id": "GHSA-rc5x-vh5v-473f",
+      "cve": "CVE-2026-64625",
+      "title": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+      "product": "wwbn/avideo",
+      "ecosystem": "composer",
+      "severity": "critical",
+      "cvss": 9.3,
+      "published": "2026-12-30",
+      "fixed": "29.1.0",
+      "affected": "<= 29.0",
+      "summary": "# Responsible-disclosure draft — AVideo  **Title:** Incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"` re-enables OS command injection via `$()`/backtick despite `escapeshellarg()`  **Summary**  The remediation for CVE-2026-45578 (GHSA-xw67-cg5f-4m2r) replaced unsafe single-quote interpolation in `plugin/Live/on_publish.php` with `escapeshellarg()` per token — the primitive the advisory recommended and that the project already uses in ~137 places. However, the patched code forwards the assembled command to the shared he",
+      "exploited": false,
+      "exploitationStatus": "No confirmado por este catálogo",
+      "url": "https://github.com/advisories/GHSA-rc5x-vh5v-473f",
       "source": "GitHub Advisory Database",
       "highlight": false
     },
@@ -21591,24 +21609,6 @@
       "exploited": false,
       "exploitationStatus": "No confirmado por este catálogo",
       "url": "https://github.com/advisories/GHSA-hqq3-7jhf-c5jx",
-      "source": "GitHub Advisory Database",
-      "highlight": false
-    },
-    {
-      "id": "GHSA-hff9-5pqw-6w9f",
-      "cve": "",
-      "title": "imgproxy has integer overflow in imgproxy ICO loader that causes denial of service and may permit remote code execution",
-      "product": "github.com/imgproxy/imgproxy, github.com/imgproxy/imgproxy/v2, github.com/imgproxy/imgproxy/v3",
-      "ecosystem": "go",
-      "severity": "critical",
-      "cvss": 9.8,
-      "published": "2026-10-30",
-      "fixed": "4.0.16",
-      "affected": ">= 4.0.0, < 4.0.16",
-      "summary": "## Summary  The ICO loader allocates `data_size + BMP_FILE_HEADER_LEN` bytes after reading a 32-bit attacker-controlled `data_size`. For `data_size > UINT32_MAX - BMP_FILE_HEADER_LEN`, the addition wraps before allocation. imgproxy then writes the ICO prefix and reads up to the original declared size starting 14 bytes into the undersized allocation. A network client can turn this heap overflow into remote denial of service or remote code execution.  ## Technical details  The vulnerable path is in [`vips/icoload.c` at commit `f4fedbb`](https://g",
-      "exploited": false,
-      "exploitationStatus": "No confirmado por este catálogo",
-      "url": "https://github.com/advisories/GHSA-hff9-5pqw-6w9f",
       "source": "GitHub Advisory Database",
       "highlight": false
     }
