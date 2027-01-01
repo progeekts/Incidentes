@@ -44,13 +44,13 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-30T20:39:43+01:00",
-      "nextCheck": "2026-12-31T20:39:43+01:00",
+      "lastChecked": "2027-01-01T08:05:28+01:00",
+      "nextCheck": "2027-01-02T08:05:28+01:00",
       "pendingEvidence": [],
       "sources": [
         {
           "ok": false,
-          "reason": "The read operation timed out",
+          "reason": "<urlopen error timed out>",
           "url": "https://www.incibe.es/ciudadania/avisos/correos-y-sms-suplantan-la-dgt-para-robar-tus-datos-con-falsas-multas"
         }
       ]
@@ -59,8 +59,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-28T07:49:25+01:00",
-      "nextCheck": "2026-12-31T07:49:25+01:00",
+      "lastChecked": "2027-01-01T08:05:28+01:00",
+      "nextCheck": "2027-01-04T08:05:28+01:00",
       "pendingEvidence": [
         "https://corp.helpfeel.com/en/news/news-20260916",
         "https://corp.helpfeel.com/en/news/news-20260925"
@@ -73,7 +73,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "eeadc4477f480f3e7effa9bd3cccc8b50ff3671a4cbf3a9d2e128d998e261f4d",
+          "sha256": "9c3a780ab46860d1d4c06bce1916305b0b63a0fa829e47126ddf615076ef0ab1",
           "url": "https://corp.helpfeel.com/en/news/news-20260916"
         },
         {
@@ -83,7 +83,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "c765c7be6dff9d66329f20a679da9919e9f3553d1f35dba30659c39dfc2a5836",
+          "sha256": "b8b046ee6cb5784de57c427f7a88f083889dbb73ceb9dfc4e1084bb2c52f0f75",
           "url": "https://corp.helpfeel.com/en/news/news-20260925"
         }
       ]
@@ -157,8 +157,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-30T20:39:43+01:00",
-      "nextCheck": "2026-12-31T20:39:43+01:00",
+      "lastChecked": "2027-01-01T08:05:28+01:00",
+      "nextCheck": "2027-01-02T08:05:28+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -226,8 +226,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-30T20:39:43+01:00",
-      "nextCheck": "2026-12-31T20:39:43+01:00",
+      "lastChecked": "2027-01-01T08:05:28+01:00",
+      "nextCheck": "2027-01-02T08:05:28+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -241,8 +241,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-30T20:39:43+01:00",
-      "nextCheck": "2026-12-31T20:39:43+01:00",
+      "lastChecked": "2027-01-01T08:05:28+01:00",
+      "nextCheck": "2027-01-02T08:05:28+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -459,8 +459,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "not_requested",
-      "lastChecked": "2026-12-30T20:39:43+01:00",
-      "nextCheck": "2026-12-31T20:39:43+01:00",
+      "lastChecked": "2027-01-01T08:05:28+01:00",
+      "nextCheck": "2027-01-02T08:05:28+01:00",
       "pendingEvidence": [],
       "sources": [
         {
@@ -476,8 +476,8 @@
       ]
     }
   },
-  "lastRun": "2026-12-31T20:56:37+01:00",
-  "lastRunCount": 10,
+  "lastRun": "2027-01-01T08:05:28+01:00",
+  "lastRunCount": 6,
   "pendingCount": 12,
   "policy": {
     "editorialChangesAutomatic": false,
@@ -486,6 +486,6 @@
     "maxSourcesPerIncident": 2,
     "note": "Las señales por cambios remotos requieren verificación; no actualizan los incidentes."
   },
-  "remainingDue": 6,
+  "remainingDue": 0,
   "version": 1
 }
