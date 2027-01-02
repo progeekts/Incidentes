@@ -92,8 +92,8 @@
       "checkResult": "partial_or_failed",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-31T20:56:37+01:00",
-      "nextCheck": "2027-01-01T20:56:37+01:00",
+      "lastChecked": "2027-01-02T07:37:46+01:00",
+      "nextCheck": "2027-01-03T07:37:46+01:00",
       "pendingEvidence": [
         "https://idscan.net/press-release/notification-of-data-security-incident/"
       ],
@@ -344,18 +344,18 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-29T08:18:12+01:00",
-      "nextCheck": "2027-01-01T08:18:12+01:00",
+      "lastChecked": "2027-01-02T07:37:46+01:00",
+      "nextCheck": "2027-01-05T07:37:46+01:00",
       "pendingEvidence": [
         "https://workos.com/security/bulletins/october-30th-2026-data-security-incident"
       ],
       "sources": [
         {
           "baseline": false,
-          "changed": true,
+          "changed": false,
           "etag": "",
           "httpStatus": 200,
-          "lastModified": "Mon, 28 Dec 2026 21:00:12 GMT",
+          "lastModified": "Thu, 31 Dec 2026 11:26:52 GMT",
           "ok": true,
           "sha256": "9099a0c6f36d217a3d97d2a6679ca0bf1e46cda09c59d2b7ad682995a2a72d7c",
           "url": "https://workos.com/security/bulletins/october-30th-2026-data-security-incident"
@@ -366,8 +366,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-29T08:18:12+01:00",
-      "nextCheck": "2027-01-01T08:18:12+01:00",
+      "lastChecked": "2027-01-02T07:37:46+01:00",
+      "nextCheck": "2027-01-05T07:37:46+01:00",
       "pendingEvidence": [
         "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/",
         "https://www.cyberdaily.au/security/14410-digicert-discloses-security-event-says-customer-data-exposed"
@@ -380,7 +380,7 @@
           "httpStatus": 200,
           "lastModified": "Thu, 05 Nov 2026 16:12:46 GMT",
           "ok": true,
-          "sha256": "d4f9fe74e9ebefb2f26ca6ae854c22bfc324b9afdfc17cc5ddbd275fc055c720",
+          "sha256": "452caf7f2d9e58f6ac82d8bbc42106e3bae0497af8badabd87e77cccfacc7ae7",
           "url": "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/"
         },
         {
@@ -390,7 +390,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "f6b7cc9e040b844bbf31e225c86be4ba04234de2c0584b52398728151e8e37fd",
+          "sha256": "87b7478973f284d303942ebe7e9a16e4243619dfa191dc14dd51526806cbee65",
           "url": "https://www.cyberdaily.au/security/14410-digicert-discloses-security-event-says-customer-data-exposed"
         }
       ]
@@ -399,8 +399,8 @@
       "checkResult": "checked",
       "editorialNote": "Cambios en páginas externas sin validar; no implican actualización del incidente.",
       "editorialReview": "pending",
-      "lastChecked": "2026-12-29T08:18:12+01:00",
-      "nextCheck": "2027-01-01T08:18:12+01:00",
+      "lastChecked": "2027-01-02T07:37:46+01:00",
+      "nextCheck": "2027-01-05T07:37:46+01:00",
       "pendingEvidence": [
         "https://support.msecure.com/en/support/discussions/topics/36000038998/page/1?url_locale=en",
         "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
@@ -413,7 +413,7 @@
           "httpStatus": 200,
           "lastModified": "",
           "ok": true,
-          "sha256": "189e973e7839ae2277437f7a716ca1165cdd876833d7ba25e07c4ed6301bbd83",
+          "sha256": "55b4109bde7fb4c8ead69c2f3225ddba066f1c0a1f9d5c75606c0ea011fa2a95",
           "url": "https://support.msecure.com/en/support/discussions/topics/36000038998/page/1?url_locale=en"
         },
         {
@@ -423,7 +423,7 @@
           "httpStatus": 200,
           "lastModified": "Wed, 04 Nov 2026 16:00:19 GMT",
           "ok": true,
-          "sha256": "1c40881918bc0ecd6069f95f2e378543062c473f6d0e13be0ea3cd010ea02115",
+          "sha256": "9db5b3fab4919f13ae6b0c43dbe6e8d5010cb0d73f7312ddf68e8b4d8d097ded",
           "url": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
         }
       ]
@@ -476,8 +476,8 @@
       ]
     }
   },
-  "lastRun": "2027-01-01T20:57:24+01:00",
-  "lastRunCount": 10,
+  "lastRun": "2027-01-02T07:37:46+01:00",
+  "lastRunCount": 4,
   "pendingCount": 12,
   "policy": {
     "editorialChangesAutomatic": false,
@@ -486,6 +486,6 @@
     "maxSourcesPerIncident": 2,
     "note": "Las señales por cambios remotos requieren verificación; no actualizan los incidentes."
   },
-  "remainingDue": 4,
+  "remainingDue": 0,
   "version": 1
 }
